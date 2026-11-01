@@ -47,7 +47,7 @@ CSS = """
   --border: #DCD9D2; --thin: #908D87;
   --text: #15171C; --dim: #676B75;
   --ink: #1E3A5F; --inkSoft: #E8EDF4;
-  --amber: #E0892E; --amberSoft: #FBEEDC; --amberInk: #9F6121;
+  --amber: #E0892E; --amberSoft: #FBEEDC; --amberInk: #955B1E;
   --good: #2E7D5B;
 }
 * { box-sizing: border-box; }

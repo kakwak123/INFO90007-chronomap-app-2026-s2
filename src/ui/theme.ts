@@ -28,9 +28,11 @@ export const C = {
   amberSoft: '#FBEEDC',
   // `amber` is 2.47:1 on the paper ground, so it is a fill only: it sits behind dark text and
   // never carries any. Where amber itself has to be read - an icon, a word, a number - use this
-  // darker cast instead, which clears 4.5:1. Darkening `amber` was rejected because it is the
-  // brand colour and appears on every screen.
-  amberInk: '#9F6121',
+  // darker cast instead. It clears 4.5:1 on every ground in the system, not just the paper
+  // one: the first value chosen passed on `bg` and failed at 4.19 on `surfaceAlt`, which is
+  // exactly where the first thing built with it landed. Darkening `amber` itself was rejected
+  // because it is the brand colour and appears on every screen.
+  amberInk: '#955B1E',
 
   success: '#2E7D5B',
   successSoft: '#E3F1EA',

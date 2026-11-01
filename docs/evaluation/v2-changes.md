@@ -841,7 +841,7 @@ so keeps the design recognisable. No hue was changed and no new colour family wa
 | `text/dim` | `#6B6F7A` | `#676B75` | `bg/surfaceAlt` | 4.5 text | 4.22 to **4.50** |
 | `state/live` | `#D94C3D` | `#C34437` | `bg/base` | 4.5 text | 3.81 to **4.56** |
 | `accent/location` | `#007AFF` | `#0071ED` | `bg/surface` | 4.5 text | 4.02 to **4.56** |
-| `accent/amberInk` | *(new)* | `#9F6121` | `bg/base` | 4.5 text | **4.57** |
+| `accent/amberInk` | *(new)* | `#955B1E` | every ground | 4.5 text | **4.65** |
 | `state/thin` | *(new)* | `#908D87` | `bg/base` | 3.0 non-text | **3.02** |
 | `line/strong` | `#C3BFB6` | *unchanged* | `bg/base` | none | 1.68 |
 
@@ -859,7 +859,7 @@ rebound to it. Counted before the change: 25 stroke bindings, 10 fill bindings.
 margin. It is also the brand colour, it appears on every screen, and in every current use it is a
 *fill* sitting behind dark text, which WCAG does not govern. Darkening it would change the
 identity of the whole prototype to fix a problem it does not have. Instead **`accent/amberInk`**
-was added at 4.57:1, for the cases where amber itself has to be read: an icon, a word, a number.
+was added for the cases where amber itself has to be read: an icon, a word, a number.
 The token's description in Figma says so, so the next person does not have to rediscover it.
 
 ## 7.3 Both sides of the mirror
@@ -884,3 +884,28 @@ Stated plainly so it is not mistaken for a complete pass.
   five more pairs after that sentence was written. It needs rewriting against the table above.
 - **`line/strong` still measures 1.68:1** and that is the intended end state, not an outstanding
   item. If a future screen uses it to carry meaning, that use needs `state/thin`.
+
+## 7.5 A correction to 7.2, found by building something with it
+
+`accent/amberInk` was first set to `#9F6121` and recorded above as clearing 4.5:1. That
+measurement was taken against `bg/base` alone, which is the mistake: a token is only safe if it
+clears its threshold on **every** ground it can land on.
+
+The first element built with it, the reply confirmation on `14c v2`, sits on `bg/surfaceAlt`,
+where `#9F6121` measures **4.19:1** and fails. The pack cards rendered for the appendix put the
+same colour on `accent/amberSoft`, where it measures **4.37:1** and also fails. Both were shipped
+believing the token had passed.
+
+The token is now `#955B1E`, measured against all four grounds it can appear on:
+
+| Ground | Ratio |
+| --- | --- |
+| `bg/surface` | 5.54 |
+| `bg/base` | 5.08 |
+| `accent/amberSoft` | 4.84 |
+| `bg/surfaceAlt` | **4.65** |
+
+Worth carrying into the report's limitations rather than hiding: the audit in 7.2 was run
+pair by pair against the ground each colour happened to be on at the time, which is why this
+survived it. A token-level audit asks a different question, which is the one that matters: what
+is the worst ground this can land on.
