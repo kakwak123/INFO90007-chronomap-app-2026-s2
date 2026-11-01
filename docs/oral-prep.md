@@ -42,6 +42,12 @@ account, five by our run sheet, so prepare for five. It moderates the 50% projec
 > section 4 below. Know the weaknesses in section 6 before someone else finds them for you.
 >
 > Thursday 5 November, Melbourne Connect. Bring student ID.
+>
+> **Last thing, and the one worth sitting with: four people walk into that room with the same
+> report and they do not all walk out with the same multiplier.** Some get a 1.0. Some get a 0.
+> Same project, same four names on the title page, and it still comes down to what each person
+> can say when they are asked about a section they did not write. A zero multiplier on a 50 mark
+> assessment is the whole assessment. Please do not let that be any of us.
 
 The examiner is checking two things: that you contributed, and that you can explain what is in the
 report. Not that you can recite it.
