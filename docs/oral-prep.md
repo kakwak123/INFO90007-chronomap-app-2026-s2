@@ -226,6 +226,13 @@ benchmark around 68 that lets us say where we sit rather than just reporting a n
 reference. Writing our own ten items would have produced a score that means nothing outside this
 report.
 
+*Useful to know:* SUS was shown in the week 9 evaluation lecture as an example of a standardised
+questionnaire, and the lecturer said explicitly **"I'm not telling you to use this one
+specifically"**. So this was a choice we made from an option offered, not compliance. He also
+said there is "a very specific way of calculating the score" without walking through it, so being
+able to actually do the arithmetic is above the baseline expectation. It is: odd items score minus
+one, even items five minus the score, add the ten, multiply by 2.5.
+
 **19. Why add six custom items?**
 
 Because SUS measures usability and says nothing about the two things this concept actually
@@ -393,8 +400,17 @@ examiner both numbers is the point.
 
 PQ-7 agreed that the system is both easy to use and cumbersome, and that they felt confident and
 also needed to learn a great deal. That is a straight-line response pattern rather than a
-judgement, and it raises the mean. We kept it because excluding responses you dislike is worse
-practice than disclosing them, and we report that the other five average 58.5 without it.
+judgement. We kept it because excluding responses you dislike is worse practice than disclosing
+them, and we report that the other five average 58.5 without it.
+
+**The strongest version of this answer uses the arithmetic.** In the week 9 lecture the reason
+given for the reversed items was to stop people "just putting 10 to everything" when they are not
+paying attention. That is exactly what the scoring does here. Answer 5 to all ten items and the
+odd ones contribute 4 each and the even ones 0 each, totalling 20, which scales to **exactly 50**.
+Answer 3 to everything and you get 10 and 10, also 20, also **exactly 50**. **PQ-7 scored exactly
+50.** Any uniform response lands there regardless of what it was, so that score carries no
+usability information at all. The instrument detected the problem it was designed to detect, and
+we reported it rather than quietly dropping the response.
 
 **40. One session ran three minutes forty against a twenty-five minute protocol. Does it count?**
 
