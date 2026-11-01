@@ -284,7 +284,7 @@ change, because the two extremes of the sample differed most on exactly that ite
 No. The published average is around 68, so we are below it. But with six responses and a spread
 that wide the mean is close to meaningless on its own, which is why we report the range beside it.
 I would also say what moves it: without the straight-lining respondent the other five average
-58.5, and without the two moderator-entered responses the remaining four average 66.2. A
+58.5, and without the two moderator-entered responses the remaining four average 66.3. A
 below-average score on a first prototype that produced nine actionable findings is a working
 evaluation, not a failure.
 
@@ -393,7 +393,7 @@ count them.
 
 Not the same instrument, no. A questionnaire mediated by a moderator is different from one filled
 in alone, because the moderator's phrasing shapes the answers. We count them, we flag them, and we
-report the effect: without those two the remaining four average 66.2 rather than 57.1. Giving the
+report the effect: without those two the remaining four average 66.3 rather than 57.1. Giving the
 examiner both numbers is the point.
 
 **39. One respondent answered 4 or 5 to everything. Why is it still in your data?**

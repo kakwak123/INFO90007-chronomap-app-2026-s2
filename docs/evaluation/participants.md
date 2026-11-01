@@ -30,17 +30,18 @@ record.
 
 | | |
 | --- | --- |
-| Think-aloud participants | **5** (PT-1 to PT-5) |
-| Questionnaire responses received | **6** |
-| Questionnaire responses counted | **6** (all of them, decided 1 Nov) |
-| **Distinct people** | **11**, or **9** if PQ-1 and PQ-2 are PT-1 and PT-2 |
+| Think-aloud participants | **6** (PT-1 to PT-6; PT-6 ran on 1 Nov) |
+| Questionnaire responses received | **8**, of which 2 were team test submissions and were removed |
+| Questionnaire responses counted | **6** (all six participant responses, decided 1 Nov) |
+| **Distinct people** | **12**. Confirmed 1 Nov: PQ-1 and PQ-2 are two other people, not PT-1 and PT-2 |
 | **Still needed** | nothing, on the counts |
 
-The target of 10 participants with 5 per technique is met: 5 think-aloud and 6 questionnaire.
-It is met on the count alone, though. Three things below have to be disclosed in the report
-rather than left for a marker to find: PQ-1 and PQ-2 were entered from spoken debriefs instead
-of being completed by the respondent, PQ-7 is a straight-line response, and PT-5 is a 3:40
-partial run. All three are defensible once stated and damaging if not.
+The target of 10 participants with 5 per technique is met: 6 think-aloud and 6 questionnaire,
+twelve different people. It is met on the count alone, though. Three things below have to be
+disclosed in the report rather than left for a marker to find: PQ-1 and PQ-2 answered in person,
+a team member reading the items aloud and typing the answers, instead of completing the form
+themselves; PQ-7 is a straight-line response; and PT-5 is a 3:40 partial run on an earlier build.
+All three are defensible once stated and damaging if not.
 
 ---
 
@@ -72,8 +73,8 @@ It earned its place regardless: it surfaced the "station" word collision, which 
 anyone else sat down.
 
 The laptop point is not unique to PT-5, and it is worse than the earlier draft assumed. With the
-device column now complete, PT-1, PT-3 and PT-5 ran on laptops and only PT-2 and PT-4 on phones:
-**three of the five think-aloud sessions ran on a laptop**, a majority of the observation half.
+device column now complete, PT-1, PT-3 and PT-5 ran on laptops and PT-2, PT-4 and PT-6 on phones:
+**three of the six think-aloud sessions ran on a laptop**, half of the observation half.
 The design assumes one-handed outdoor use at a landmark, so the report should carry this as a
 count and a limitation rather than treating PT-5 as the lone exception.
 
@@ -122,10 +123,10 @@ its hyphen, the same slip that produced PT3 and PT4.
 | Set | Mean SUS |
 | --- | --- |
 | All six, the reported figure | **57.1** |
-| The four not entered from debriefs | 66.2 |
+| The four self-completed responses | 66.25 |
 
 57.1 is the number the report carries, and it sits well below the usual 68 benchmark. Counting
-all six lowers the mean by 9.1 points, because PQ-1 at 35 and PQ-2 at 42.5 are two of the three
+all six lowers the mean by 9.2 points, because PQ-1 at 35 and PQ-2 at 42.5 are two of the three
 lowest scores. Including them is the conservative choice, not a flattering one.
 
 More useful than either mean is the **spread: 35 to 92.5 on the same prototype**. The draft
@@ -133,37 +134,24 @@ review asked for spread rather than means, and this is why.
 
 ### The caveat on PQ-1 and PQ-2
 
-Both are counted, decided 1 Nov. What has to travel with them is how they were collected: a team
-member entered each from a spoken debrief rather than the respondent completing the form. Their
-open answers carry quoted speech throughout: "no context for any background. I was asked to do
-something.", "the yellow thing", "I do not like people". The report already observed that they
-"repeat wording taken from the think-aloud debriefs".
+Both are counted, decided 1 Nov. **Confirmed by the team on 1 Nov: PQ-1 and PQ-2 are two other
+people, not PT-1 and PT-2**, so the two technique groups do not overlap and the distinct-person
+count is twelve. The earlier worry about overlap, which rested on quoted speech in the open
+answers ("no context for any background. I was asked to do something.", "the yellow thing",
+"I do not like people"), is closed.
 
-Two consequences for the write-up:
+What still has to travel with them is how they were collected. They answered in person on
+31 October: a team member read the items aloud and entered the answers and the open responses
+from what was said, without first explaining what ChronoMap 3D is for. Their device and time
+fields are therefore the moderator's record, and they carry the superscript d in the report.
 
-- **They are transcribed, not self-completed.** A questionnaire mediated by a team member is a
-  different instrument from one filled in alone, and the moderator's phrasing can shape the
-  answers. Say so in the limitations paragraph.
-- **They may not be independent people.** If the speakers were PT-1 and PT-2, those two sit in
-  both technique groups, which the handout forbids. The distinct-person count is 11 if they are
-  other people and 9 if they are not, which is why both figures appear in the headline table.
+The consequence for the write-up: **they are transcribed, not self-completed.** A questionnaire
+mediated by a team member is a different instrument from one filled in alone, and the moderator's
+phrasing can shape the answers. The report says so in the limitations paragraph and gives the
+effect on the mean above.
 
-The PT-1 and PT-2 details recorded on 1 Nov are partly consistent with that reading. PQ-2 is an
-18-to-24 scientist and PT-2 is an 18-to-24 science student, and both PQ rows answer No to
-INFO90007 and No to prior 3D apps exactly as both PT rows do. Two fields pull the other way:
-PQ-1 is a student who also works as a student experience manager, which neither matches nor
-contradicts PT-1's commerce and marketing study, and PQ-1 and PQ-2 both say Phone while PT-1 ran
-on a laptop.
-
-So the demographics neither confirm nor rule out the overlap. The independence problem stands on
-its own evidence, which is the quoted speech in the open answers, and it is disclosed rather than
-resolved.
-
-**Needed from the team:** confirmation of whose debriefs these were. If they were two other
-people, the overlap problem disappears and only the collection-method caveat remains.
-
-The content does double duty either way: it is usable as think-aloud debrief evidence as well as
-questionnaire data, and the open answers are quoted in the findings on that basis.
+Two further form entries were test submissions made by the team while checking the form. They
+were removed before analysis and are decision 43 in the report's decision log.
 
 ### The caveat on PQ-7
 
@@ -191,8 +179,7 @@ Appendix C.
    participants completed all five tasks unaided, and PT-5's own transcript at 2:26 says they
    abandoned task 2. F8's severity 3 currently rests on that incomplete task. See the override
    note in [`participant-results.md`](participant-results.md).
-3. **Whose debriefs became PQ-1 and PQ-2.** The demographics are a partial match to PT-1 and PT-2,
-   not a decisive one, so this still needs someone on the team to say.
+4. ~~Whose answers became PQ-1 and PQ-2.~~ Closed 1 Nov: two other people (see the caveat section).
 Closed on 1 Nov: **PT-2's device** (phone), **PT-5's two screening fields** (does not study
 INFO90007, had never used a 3D scanning or photogrammetry app), and **PT-3 and PT-4's background,
 device and both screening fields**. None of these came from a form; all came from the team.

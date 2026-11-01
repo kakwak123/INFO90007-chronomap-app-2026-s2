@@ -124,7 +124,7 @@ thing, which is worth a sentence in the report.
 | Set | Mean SUS |
 | --- | --- |
 | **All six, the figure the report carries** | **57.1** |
-| The four not entered from debriefs | 66.2 |
+| The four not entered from debriefs | 66.3 |
 
 Standard deviation across all six is **23.4**, range **35 to 92.5**. The published average is 68.
 

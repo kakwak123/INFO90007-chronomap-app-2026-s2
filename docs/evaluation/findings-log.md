@@ -74,7 +74,7 @@ is not, which is the same shape as F7.
 Two caveats travel with every number above, and both belong in the limitations paragraph:
 **PQ-1 and PQ-2 were entered from spoken debriefs** rather than completed by the respondent, and
 **PQ-7 straight-lined**, agreeing that the system is both easy to use (5) and cumbersome (5).
-Without PQ-7 the other five average 58.5; without the two debriefs the remaining four average 66.2.
+Without PQ-7 the other five average 58.5; without the two debriefs the remaining four average 66.3.
 
 SUS per-item means, raw 1 to 5 scale:
 
