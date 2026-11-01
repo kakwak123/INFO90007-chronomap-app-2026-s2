@@ -20,6 +20,19 @@ account, five by our run sheet, so prepare for five. It moderates the 50% projec
 > not to stress **if you did the work**. Both halves of that are true. The second half is only
 > reassuring if the first one is covered.
 >
+> **Contribution is checked twice, by two separate mechanisms, and both act on you
+> individually.** The oral is one. FeedbackFruits is the other, and the lecturer has said plainly
+> that it exists to catch groups where someone did not contribute, and that marks within a group
+> can be adjusted after talking to everyone involved. A group mark is not a shield. If someone
+> cannot show they did the work and cannot speak to it on Thursday, the floor on what they keep
+> is zero, and nothing the other three say changes that.
+>
+> **"I did not write that part" is not an answer.** You will be asked about sections you did not
+> personally write. That is the design of the thing, not bad luck. Contributing on the evaluation
+> rather than the writing is completely fine and the report credits it, but it does not exempt
+> anyone from having read the rest. Four hours with the report this week is cheap insurance on a
+> mark we have all spent a semester earning.
+>
 > What he actually asks about is two things: **what you contributed**, and **whether you can
 > explain the report in your own words**. Not recite it. Explain it. Assume you will be handed a
 > paragraph you did not write.
