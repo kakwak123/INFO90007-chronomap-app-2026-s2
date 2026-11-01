@@ -40,7 +40,10 @@ pre { background: #f2f2f0; padding: 8pt; border-radius: 4px; overflow-x: auto;
 pre code { background: none; padding: 0; }
 blockquote { margin: 8pt 0; padding: 6pt 12pt; border-left: 3px solid #c8c4bc; background: #faf9f7;
              page-break-inside: avoid; }
-blockquote p { margin: 2pt 0; }
+blockquote p { margin: 0 0 6pt; }
+blockquote p:last-child { margin-bottom: 0; }
+blockquote h2, blockquote h3, blockquote h4 { margin: 0 0 6pt; font-size: 12pt;
+       border: 0; padding: 0; }
 table { border-collapse: collapse; width: 100%; margin: 8pt 0; font-size: 9.5pt;
         page-break-inside: avoid; }
 th, td { border: 1px solid #ccc8c0; padding: 4pt 6pt; text-align: left; vertical-align: top; }
@@ -137,11 +140,34 @@ def convert(md):
 
         if stripped.startswith(">"):
             close_lists()
-            buf = []
+            raw = []
             while i < n and lines[i].strip().startswith(">"):
-                buf.append(inline(lines[i].strip().lstrip(">").strip()))
+                raw.append(re.sub(r"^\s*>\s?", "", lines[i]).rstrip())
                 i += 1
-            out.append("<blockquote><p>%s</p></blockquote>" % "<br>".join(buf))
+            # A blockquote is a document in its own right: blank lines separate paragraphs and a
+            # leading # is a heading. Joining every source line with <br> instead would hard-wrap
+            # the callout at whatever width the Markdown happens to be wrapped to.
+            parts, para = [], []
+
+            def flush_quote():
+                text = " ".join(x.strip() for x in para if x.strip())
+                del para[:]
+                if not text:
+                    return
+                hm = re.match(r"^(#{1,6})\s+(.*)$", text)
+                if hm:
+                    lvl = min(len(hm.group(1)) + 1, 6)
+                    parts.append("<h%d>%s</h%d>" % (lvl, inline(hm.group(2)), lvl))
+                else:
+                    parts.append("<p>%s</p>" % inline(text))
+
+            for ln in raw:
+                if ln.strip():
+                    para.append(ln)
+                else:
+                    flush_quote()
+            flush_quote()
+            out.append("<blockquote>%s</blockquote>" % "".join(parts))
             continue
 
         m = re.match(r"^\s*[-*+]\s+(.*)$", line)
