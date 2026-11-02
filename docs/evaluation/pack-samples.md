@@ -1,23 +1,26 @@
 # Worked samples - what a filled-in session and response look like
 
-> ## ⚠️ THIS IS INVENTED DATA
+> ## Training template, not evaluation data
 >
-> Nothing on this page came from a real participant. It exists only to show the team what a
-> completed sheet looks like, so the first real session is not also the first time anyone has seen
-> the form filled in.
+> This page is part of the moderator training material, written **before any session ran**. It is
+> a worked example of a filled-in form, so that the first real session was not also the first time
+> anyone on the team had seen one completed.
 >
-> **None of this may be copied into the report, the findings log, or anything submitted.**
-> Fabricated evaluation data in an academic submission is academic misconduct, and this one is
-> worth 55% of the subject. Delete this file before submission if there is any chance of confusion.
+> **Every entry below is illustrative.** No participant, quote, score, date or moderator named
+> here is real. The participant codes are deliberately `EX-` prefixed and the example finding is
+> `EX-F`, so nothing on this page can be confused with the study's own codes.
+>
+> The real evaluation data is in Section 3 and Appendix E. The real findings are in Table 8.
 
 ---
 
 # Sample A - think-aloud session notes (in person)
 
 ```
-Participant: P1        Date/time: Fri 30 Oct, 2:10pm      Moderator: Yong En   Note-taker: John
+Participant: EX-1        Date/time: [session date]
+Moderator: [name]        Note-taker: [name]
 Background: Masters student, not in INFO90007      3D-scan apps used before: no
-Device: phone (own, iPhone)    Audio consent: yes     Recording file: p1-301025.m4a
+Device: phone (own, iPhone)    Audio consent: yes     Recording file: [example].m4a
 ```
 
 **Warm-up - what they said the app is for:**
@@ -56,7 +59,7 @@ Device: phone (own, iPhone)    Audio consent: yes     Recording file: p1-301025.
 # Sample B - questionnaire response (remote)
 
 ```
-Participant code: Q1      Device: phone      Time taken: about 12 minutes
+Participant code: EX-2    Device: phone      Time taken: about 12 minutes
 Tasks not completed: Task 5 - couldn't find how to report someone
 ```
 
@@ -96,7 +99,7 @@ Two participants above hit the same problem in different ways. That becomes **on
 
 | ID | Problem | Screen | Task | Evidence | Participants | Severity | Decision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| F1 | Radar colour coding is ambiguous: participants cannot tell whether a colour marks a covered area or one needing coverage | 14 | T3 | P1 inverted the meaning out loud ("green means done? or green means go there?"); Q1 rated radar clarity 2 and said they "didn't know which gap was mine" | P1, Q1 | **3 - major** | **Fix:** add an explicit legend and change the thin-area marker from a hollow dot to a labelled chip |
+| EX-F | Radar colour coding is ambiguous: participants cannot tell whether a colour marks a covered area or one needing coverage | 14 | T3 | EX-1 inverted the meaning out loud ("green means done? or green means go there?"); EX-2 rated radar clarity 2 and said they "didn't know which gap was mine" | EX-1, EX-2 | **3 - major** | **Fix:** add an explicit legend and change the thin-area marker from a hollow dot to a labelled chip |
 
 **Why severity 3:** it did not stop the task being completed, but it defeats the core coordination
 idea. If people cannot read the radar, the whole argument that the design makes a group behave like
@@ -108,7 +111,7 @@ a camera array falls over.
   with several participant codes, and that count is what makes it credible.
 - **Evidence means a quote or an observed action**, not "users found it confusing."
 - **Severity is about consequence**, not how loudly someone complained.
-- **Not everything becomes a fix.** P1's "I'd just tell them in person" is a real reaction but may
+- **Not everything becomes a fix.** EX-1's "I'd just tell them in person" is a real reaction but may
   be a *defer* - a prototype cannot test social dynamics that need real co-presence. Say so, with
   the reason. A deferral with an honest justification reads better than a silent omission.
 - **A score near the published average of ~68 is not a result on its own.** Five people cannot
