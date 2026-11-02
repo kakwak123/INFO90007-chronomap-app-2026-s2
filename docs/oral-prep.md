@@ -62,7 +62,41 @@ Every number here comes from the submitted report. If the report and this file e
 
 ---
 
-## 3. What will almost certainly be asked
+## 3. Explain any section in one sentence
+
+**This is the real test.** They will open the report, point at something, and ask what it says.
+Assume it is a part you did not write. One sentence each is enough - they are checking you know
+the argument, not that you memorised the prose.
+
+| Section | What it argues |
+| --- | --- |
+| **1 Introduction** | 3D models of places are locked behind expensive kit and platforms that choose what to cover, so we ask what a crowd of phones could do if it were organised on the day |
+| **1.1 Purpose** | Three choices define it: 3D because a model is viewpoint-independent, synchronous because moving people and light break feature matching, crowdsourced because the phones are already there |
+| **2.1 Ideation** | How the concept was developed, from paper sketches to a scenario storyboard |
+| **2.2 Prototyping techniques** | Which techniques were used at each stage and why each suited that stage |
+| **2.3 Design frameworks** | Four sources justify decisions: community heuristics, Nielsen, the 3C model, and WCAG plus the 44 point minimum, which we do not meet |
+| **2.4 Evaluation design** | Why think-aloud and a questionnaire, who the participants were, and what each one saw |
+| **3.1 A2 response** | What the previous marker said and what we changed because of it |
+| **3.2 Prototype evolution** | Paper, low fidelity, then high fidelity, and what moved between rounds |
+| **3.3 Features** | Every feature mapped to the social behaviour it supports, using the 3C model |
+| **3.4 Nielsen heuristics** | The prototype checked screen by screen against the ten heuristics; two failed in sessions |
+| **3.5 Findings** | Eleven problems with severity, evidence and a fix-or-defer decision for each |
+| **3.6 Version 2** | Seven changes the evaluation produced, each tied to the finding that caused it |
+| **4.1 Is it usable?** | Narrowly: tasks can be completed unaided, but people do not find it clear on first contact |
+| **4.2 Good for / falls down** | The strength is simultaneous viewpoints plus in-person coordination; the limits are connectivity, camera variation and untested geometry |
+| **4.3 Comparison** | Street View, Mapillary and scanning apps all capture alone; what we add is social organisation around an existing capability |
+| **4.4 What we would change** | Retest the renamed briefing, simplify the busy screens, fix the undersized controls |
+| **4.5 Limitations** | Small uneven sample, two mediated responses, one straight-liner, three laptop sessions, and staged peers |
+| **5 Conclusion** | What was built, what the evaluation showed, and what stays open |
+| **Appendix B** | Design and AI-assistance log, 45 entries, including the AI proposals we rejected |
+| **Appendix E** | Every participant and every per-item response, codes only |
+
+**If you genuinely do not know a section**, say so and say what you do know about the part next to
+it. Guessing is worse than an honest gap.
+
+---
+
+## 4. What will almost certainly be asked
 
 **What is ChronoMap 3D for?**
 - Anyone can request a place be photographed in a particular condition.
@@ -92,7 +126,7 @@ Every number here comes from the submitted report. If the report and this file e
 
 ---
 
-## 4. Design decisions
+## 5. Design decisions
 
 - **Dark capture screen** - darkness means you are looking at the thing itself. The viewfinder is
   the subject. Applied consistently, not decoration.
@@ -110,7 +144,7 @@ Every number here comes from the submitted report. If the report and this file e
 
 ---
 
-## 5. The weak spots - raise them first
+## 6. The weak spots - raise them first
 
 All of these are already disclosed in the report. Volunteering them reads as rigour.
 
@@ -126,28 +160,25 @@ All of these are already disclosed in the report. Volunteering them reads as rig
 
 ---
 
-## 6. AI use - highest risk
+## 7. AI use - short answers
 
-The lecturer tied this directly to your score.
+Four lines cover it. Do not over-explain; they will move on to the report itself.
 
-- **The statement declares "Yes"** and says writing and early design drafts were assisted.
-- **Appendix B is the design and AI-assistance log**, 45 numbered entries.
-- **Appendix G** holds four public session links, confirmed to open signed out.
-
-**The question that matters: "what did the AI get wrong?"**
-- "Nothing" is not believable. Have a real one ready.
-- Two true examples: a colour contrast value recorded as passing after being measured against
-  only one background, which failed on the surface it was actually used on; and an automated
-  audit that reported success while having found nothing, because it searched the wrong level of
-  the file.
-- Both were caught by looking at the output rather than trusting the report of it.
-
-**The real preparation:** pick three sections you did not write and practise saying what each one
-argues, in one sentence.
+- **Yes, declared.** The statement says writing and early design drafts were assisted. Appendix B
+  is the design and AI-assistance log, 45 entries. Appendix G has four session links that open
+  signed out.
+- **The evaluation was not AI-run.** Sessions were recruited, run and recorded by us. AI
+  transcribed the recordings and tabulated responses afterwards. Participants consented to
+  recording - say that plainly if asked.
+- **"What did it get wrong?"** Have one real example. A colour contrast value was recorded as
+  passing after being checked against only one background, and it failed on the surface it was
+  actually used on. We caught it by rendering the screen and looking.
+- **Who decided?** We did. The findings, the severity ratings and every fix-or-defer call were
+  team decisions. Appendix B records the AI proposals we rejected and why.
 
 ---
 
-## 7. You must fill these in
+## 8. You must fill these in
 
 Do not walk in with these blank. Nobody else can answer them for you.
 
@@ -161,7 +192,7 @@ Do not walk in with these blank. Nobody else can answer them for you.
 
 ---
 
-## 8. Three sentences cold
+## 9. Three sentences cold
 
 1. **What it is.** "A public request board for places, a co-located session where strangers are
    organised and positioned while they photograph one landmark inside a short window, and a
