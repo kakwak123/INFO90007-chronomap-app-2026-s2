@@ -1,6 +1,10 @@
-# Oral prep - Thu 5 Nov, 3pm, Melbourne Connect
+# Oral prep - Thu 5 Nov, 3:00pm
 
-Bring student ID. Individual, about 5 minutes each, a couple of questions.
+**Melbourne Connect, Level 5, Meeting Room 5211.** Confirmed by Cherie on 4 Nov; the booking
+page still says Room TBD, so this email is the only place the room number appears.
+
+Group 11, booked by Ashlesha. **20 minutes for the group**, one of us in the room at a time while
+the rest wait outside, **5 minutes each, 2 to 3 questions**. Bring student ID.
 
 Every number here comes from the submitted report. If the report and this file ever disagree,
 **the report wins** - that is the document they are holding.
