@@ -1,7 +1,7 @@
 # Oral prep - Thu 5 Nov, 3:00pm
 
 **Melbourne Connect, Level 5, Meeting Room 5211.** Confirmed by Cherie on 4 Nov; the booking
-page still says Room TBD, so this email is the only place the room number appears.
+page still says Room TBD, so that email is the only place the room number appears.
 
 Group 11, booked by Ashlesha. **20 minutes for the group**, one of us in the room at a time while
 the rest wait outside, **5 minutes each, 2 to 3 questions**. Bring student ID.
@@ -47,7 +47,15 @@ Every number here comes from the submitted report. If the report and this file e
 | Lowest custom items | voice comfort **2.67**, privacy trust **2.67** |
 | Highest custom items | radar clarity **3.50**, reward **3.50** |
 
-**No PQ-6 exists.** The codes skip it. Say so before they ask.
+**Three traps.** It is **12**, not 13 or 14. There is **no PT-7**. **PQ-7 is not any of us** - the
+report states that no participant was a member of the team.
+
+**Why there is no PQ-6.** Codes were allocated to moderators in blocks before sessions started,
+P1 to P10, to cover the minimum of ten. Some were spares that never got used. We did not renumber
+because the code is what links the report to the raw response sheet and the notes. Same reason
+**PT-5 is numbered 5 even though it ran first** - it was reclassified from pilot to participant
+and kept its code. Say this before they ask; it reads as someone who handled their own data
+carefully.
 
 ---
 
@@ -66,33 +74,90 @@ Every number here comes from the submitted report. If the report and this file e
 
 ---
 
-## 3. Explain any section in one sentence
+## 3. The five tasks
+
+As read to participants. Success criteria were **not** shown to them.
+
+1. A capture session is happening right now at the clock tower. **Join it.**
+2. The host has briefed everyone. **Find which position you have been given and where it is, then
+   let the host know you are ready.**
+3. Capture has started. The host asks you to move two metres left. **Respond to them. Then tell us
+   which side of the tower still needs photos.**
+4. The capture is finished. **Find the finished 3D model and share it to a story, without
+   revealing the exact location.**
+5. You notice another participant photographing strangers' faces. **Do something about it.**
+
+They were also told: the other people are **staged**, getting stuck is a **useful result**, and
+**move on** when stuck.
+
+**The sheet changed twice.** Task 2 lost "without speaking" after the first session; task 3 was
+rewritten after PT-1 and PT-2, which is F4. Table 2 states what each participant saw rather than
+pretending it was one condition.
+
+**Both severity 4s came from T2 and T4** - finding your position, and finding your model.
+
+---
+
+## 4. The eleven findings
+
+**Severity 4, stopped a task**
+
+| | What happened |
+| --- | --- |
+| **F8** | "Station" collided with a railway station name. PT-5, asked which station they had, named a landmark: *"Flinders Street Station is where I am."* Renamed to "position" **before the main sessions** |
+| **F10** | The finished model could not be found after capture ended, so PT-6 could not start the sharing task. The control said "Notify me when ready" and invited you to leave |
+
+**Severity 3**
+
+| | What happened |
+| --- | --- |
+| **F1** | No plain-language statement of what the app is for, before the first task |
+| **F2** | The one-tap replies did nothing when tapped. A **prototype fault**, not a design flaw |
+| **F3** | Too many controls on capture and briefing. PT-5 said it four times unprompted |
+| **F5** | Sharing unclear: who receives it, and where the location control is |
+
+**Severity 2**
+
+| | What happened |
+| --- | --- |
+| **F4** | Task 3's wording was unclear. A **test fault**, ours not the design's |
+| **F6** | Radar dots and colours meant nothing without context |
+| **F7** | Reluctance to join strangers. **Deferred** - no screen fixes it |
+| **F9** | Sharing a model and requesting a new capture look alike. **Deferred** - seen once, off the task path |
+| **F11** | After flagging someone, no sign of what the flag did |
+
+**The pattern worth naming:** F10 and F2 sit in the same stretch of the journey, between
+finishing a capture and having something to show for it. The report calls that the weakest part
+of the design. Better than reciting eleven items.
+
+---
+
+## 5. Explain any section in one sentence
 
 **This is the real test.** They will open the report, point at something, and ask what it says.
-Assume it is a part you did not write. One sentence each is enough - they are checking you know
-the argument, not that you memorised the prose.
+Assume it is a part you did not write.
 
 | Section | What it argues |
 | --- | --- |
-| **1 Introduction** | 3D models of places are locked behind expensive kit and platforms that choose what to cover, so we ask what a crowd of phones could do if it were organised on the day |
+| **1 Introduction** | 3D models of places are locked behind expensive kit and platforms that choose what to cover, so we ask what a crowd of phones could do if organised on the day |
 | **1.1 Purpose** | Three choices define it: 3D because a model is viewpoint-independent, synchronous because moving people and light break feature matching, crowdsourced because the phones are already there |
-| **2.1 Ideation** | How the concept was developed, from paper sketches to a scenario storyboard |
+| **2.1 Ideation** | How the concept developed, from paper sketches to a scenario storyboard |
 | **2.2 Prototyping techniques** | Which techniques were used at each stage and why each suited that stage |
 | **2.3 Design frameworks** | Four sources justify decisions: community heuristics, Nielsen, the 3C model, and WCAG plus the 44 point minimum, which we do not meet |
-| **2.4 Evaluation design** | Why think-aloud and a questionnaire, who the participants were, and what each one saw |
+| **2.4 Evaluation design** | Why think-aloud and a questionnaire, who the participants were, what each one saw |
 | **3.1 A2 response** | What the previous marker said and what we changed because of it |
 | **3.2 Prototype evolution** | Paper, low fidelity, then high fidelity, and what moved between rounds |
 | **3.3 Features** | Every feature mapped to the social behaviour it supports, using the 3C model |
-| **3.4 Nielsen heuristics** | The prototype checked screen by screen against the ten heuristics; two failed in sessions |
-| **3.5 Findings** | Eleven problems with severity, evidence and a fix-or-defer decision for each |
-| **3.6 Version 2** | Seven changes the evaluation produced, each tied to the finding that caused it |
+| **3.4 Nielsen heuristics** | The prototype checked screen by screen; two failed in sessions |
+| **3.5 Findings** | Eleven problems with severity, evidence and a fix-or-defer decision each |
+| **3.6 Version 2** | Seven changes the evaluation produced, each tied to its finding |
 | **4.1 Is it usable?** | Narrowly: tasks can be completed unaided, but people do not find it clear on first contact |
-| **4.2 Good for / falls down** | The strength is simultaneous viewpoints plus in-person coordination; the limits are connectivity, camera variation and untested geometry |
-| **4.3 Comparison** | Street View, Mapillary and scanning apps all capture alone; what we add is social organisation around an existing capability |
+| **4.2 Good for / falls down** | Strength is simultaneous viewpoints plus in-person coordination; limits are connectivity, camera variation, untested geometry |
+| **4.3 Comparison** | Street View, Mapillary and scanning apps all capture alone; we add social organisation around an existing capability |
 | **4.4 What we would change** | Retest the renamed briefing, simplify the busy screens, fix the undersized controls |
-| **4.5 Limitations** | Small uneven sample, two mediated responses, one straight-liner, three laptop sessions, and staged peers |
-| **5 Conclusion** | What was built, what the evaluation showed, and what stays open |
-| **Appendix B** | Design and AI-assistance log, 45 entries, including the AI proposals we rejected |
+| **4.5 Limitations** | Small uneven sample, two mediated responses, one straight-liner, three laptop sessions, staged peers |
+| **5 Conclusion** | What was built, what the evaluation showed, what stays open |
+| **Appendix B** | Design and AI-assistance log, 45 entries, including AI proposals we rejected |
 | **Appendix E** | Every participant and every per-item response, codes only |
 
 **If you genuinely do not know a section**, say so and say what you do know about the part next to
@@ -100,7 +165,7 @@ it. Guessing is worse than an honest gap.
 
 ---
 
-## 4. What will almost certainly be asked
+## 6. What will almost certainly be asked
 
 **What is ChronoMap 3D for?**
 - Anyone can request a place be photographed in a particular condition.
@@ -109,94 +174,88 @@ it. Guessing is worse than an honest gap.
 
 **Is 57.1 good?**
 - No. 68 is the benchmark, so we are below it.
-- With 6 responses and SD 23.4 the mean alone means little - **lead with the range, 35 to 92.5**.
+- With 6 responses and SD 23.4 the mean alone means little - **lead with the range**.
 - Below average on a first prototype that produced 11 findings is a working evaluation.
+- **Pick one position and hold it.** Do not say failure and then success.
 
-**Why these two methods?**
-- Brief requires one observation and one querying method.
-- They fail differently: think-aloud catches what people cannot articulate, the questionnaire
-  catches what they will not say to your face and gives a comparable number.
-- An interview was rejected as also retrospective; a 4-question debrief closed each session.
+**Why think-aloud and a questionnaire, and not the others?**
+- Observation options were **think-aloud, cooperative evaluation, post-task walkthrough**.
+  Querying options were **interview or questionnaire**.
+- Cooperative evaluation lets the moderator interact, which shapes what happens. We wanted
+  unaided struggle, because the struggle is the data.
+- Post-task walkthrough and the interview are both **retrospective**, so you lose the moment of
+  confusion.
+- The lecturer's own warning: *you do not want the same information from both.* The real
+  justification is that ours **do not overlap**.
+- We did use a **four-question debrief** at the end of each session, which is interview-shaped.
+  Several quotes come from it. It was just not the counted technique.
 
 **How do you know version 2 worked?**
 - **We do not.** Nothing in version 2 has been retested.
-- The evidence for the changes is design reasoning, not data.
-- First thing to retest would be the station-to-position rename.
+- The evidence is design reasoning, not data.
+- First thing to retest: the station-to-position rename.
 
 **What is the biggest reason this fails in the real world?**
 - Willingness. Strangers turning up and taking direction.
-- Join-strangers scored low, voice comfort 2.67, PQ-2 said "I do not like people".
+- Voice comfort 2.67, privacy trust 2.67, PQ-2 said "I do not like people".
 - Because peers were staged, **that is the one premise we could not test**.
 
 ---
 
-## 5. Design decisions
+## 7. Design decisions
 
-- **Dark capture screen** - darkness means you are looking at the thing itself. The viewfinder is
-  the subject. Applied consistently, not decoration.
+- **Dark capture screen** - darkness means you are looking at the thing itself. Applied
+  consistently, not decoration.
 - **Amber reserved** for the host and capture conditions - an accent used twice stops being a
   signal.
-- **Radar not a list or map** - shows coverage of the landmark's sides, which is what the group
-  is collectively completing.
+- **Radar not a list or map** - shows coverage of the landmark's sides, which is what the group is
+  collectively completing.
 - **Host assigns positions** - photogrammetry needs the sides covered, not the popular angles.
-  Left alone people cluster at the attractive face.
 - **Quorum before capture** - a reconstruction from two phones is not worth the trip.
-- **Location hidden by default** - the capture is co-located and synchronous, so a share reveals
-  that identifiable people stood somewhere at a known time.
-- **Worst screen?** Say screen 18 before they do. The app exists to produce a model and version 1
-  showed it as a thumbnail. Version 2 made it the whole screen.
+- **Location hidden by default** - a co-located synchronous share reveals that identifiable people
+  stood somewhere at a known time.
+- **Worst screen?** Say screen 18 before they do. Version 1 showed the model as a thumbnail;
+  version 2 made it the whole screen.
 
 ---
 
-## 6. The weak spots - raise them first
-
-All of these are already disclosed in the report. Volunteering them reads as rigour.
+## 8. The weak spots - raise them first
 
 | They might ask | The honest answer |
 | --- | --- |
-| Were two responses really questionnaires? | No. PQ-1 and PQ-2 were entered by a team member from spoken answers. Counted, flagged, and we report 66.3 without them. Without them the querying half would have been **one short of five** |
+| Were two responses really questionnaires? | No. PQ-1 and PQ-2 were entered by a team member from spoken answers. Counted, flagged, 66.3 without them. Without them the querying half would have been **one short of five** |
 | Why keep a straight-line response? | PQ-7 answered 4 or 5 to everything. Excluding responses you dislike is worse practice than disclosing them |
 | A 3:40 session counts? | PT-5 reached tasks 1 and 2 only. It is also our most productive session: **F8 and F3 both came from it** |
-| Laptops? | **3 of 6** ran on a laptop. The design assumes one-handed outdoor phone use, so that is untested |
-| Tap targets? | **114 of 161 controls are under 44 points.** We measured it rather than claimed it. Do not bluff this |
-| Recognition over recall? | We audited our own framework claims. The filming screen expected you to recall your position, so **we added a standing position line**. Better to say we checked and fixed it |
-| Study conditions? | 3 builds and 3 task sheets in 4 days. Table 2 states what each participant saw rather than pretending one condition |
+| Laptops? | **3 of 6**. The design assumes one-handed outdoor phone use, so that is untested |
+| Tap targets? | **114 of 161 controls under 44 points.** We measured it. Do not bluff this |
+| Recognition over recall? | We audited our own framework claims, found the filming screen expected recall, and **added a standing position line** |
+| Study conditions? | 3 builds and 3 task sheets in 4 days. Table 2 states what each participant saw |
 
 ---
 
-## 7. AI use - short answers
+## 9. AI use - short answers
 
-Four lines cover it. Do not over-explain; they will move on to the report itself.
-
-- **Yes, declared.** The statement says writing and early design drafts were assisted. Appendix B
-  is the design and AI-assistance log, 45 entries. Appendix G has four session links that open
-  signed out.
+- **Yes, declared.** Writing and early design drafts were assisted. Appendix B is the design and
+  AI-assistance log, 45 entries. Appendix G has four session links that open signed out.
 - **The evaluation was not AI-run.** Sessions were recruited, run and recorded by us. AI
-  transcribed the recordings and tabulated responses afterwards. Participants consented to
-  recording - say that plainly if asked.
-- **"What did it get wrong?"** Have one real example. A colour contrast value was recorded as
-  passing after being checked against only one background, and it failed on the surface it was
-  actually used on. We caught it by rendering the screen and looking.
-- **Who decided?** We did. The findings, the severity ratings and every fix-or-defer call were
-  team decisions. Appendix B records the AI proposals we rejected and why.
+  transcribed afterwards. Participants consented to recording.
+- **"What did it get wrong?"** A colour contrast value was recorded as passing after being checked
+  against only one background, and it failed on the surface it was actually used on. We caught it
+  by rendering the screen and looking.
+- **Who decided?** We did. Findings, severities and every fix-or-defer call were team decisions.
 
 ---
 
-## 8. You must fill these in
-
-Do not walk in with these blank. Nobody else can answer them for you.
+## 10. You must fill these in
 
 - What did **you** personally do?
 - Which part of the report did **you** write?
 - Which part would you have struggled to pick up if a teammate dropped out?
-- Would **you** use this? (Honest is fine. "With friends, not strangers" matches PT-5 and
-  supports F7.)
-- Consent and AI transcription: participants consented to audio recording, and the recordings
-  were transcribed with AI. Be ready to say that plainly.
+- Would **you** use this? ("With friends, not strangers" matches PT-5 and supports F7.)
 
 ---
 
-## 9. Three sentences cold
+## 11. Three sentences cold
 
 1. **What it is.** "A public request board for places, a co-located session where strangers are
    organised and positioned while they photograph one landmark inside a short window, and a
