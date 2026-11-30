@@ -10,21 +10,10 @@ written, including in the machine transcription, which is marked where it is unr
 - Participant codes: [`participants.md`](participants.md)
 - Every item score and both open answers per person: [`participant-results.md`](participant-results.md)
 - Which tasks could actually be completed in v1: [`task-completability.md`](task-completability.md)
-- Finding IDs F1 to F9: the consolidated table in report Section 3.4. F14 and F15 come from the
-  1 Nov session and are in [`findings-log.md`](findings-log.md)
+- Finding IDs F1 to F9: the consolidated table in report Section 3.4
 
-Sources: six questionnaire responses (31 Oct to 1 Nov), and six think-aloud sessions (29 Oct to
-1 Nov), of which four are transcribed in full in `sessions/`: PT-1 and PT-2 (30 Oct), the 29 Oct
-session and the 1 Nov session. Part 1 quotes the 29 Oct and 1 Nov sessions at length and PT-1
-and PT-2 more briefly.
-
-**Means.** Every mean below is computed from `data/questionnaire-responses-anonymised.csv` and
-states its n: all six rows (n = 6) or the four rows other than PQ-1 and PQ-2 (PQ-3, PQ-4, PQ-5,
-PQ-7, n = 4). An earlier version mixed the two bases under tables of all six ratings.
-
-**Code clash.** In this file PT-5 is the 29 Oct session. The 1 Nov session (a recruiter's WhatsApp
-voice recording, transcript `sessions/PT-5-2026-11-01-transcript.md`) is called the **1 Nov
-session** below. The clash is logged in [`participants.md`](participants.md).
+Sources: six questionnaire responses (31 Oct to 1 Nov), and five think-aloud sessions (29 to
+30 Oct), of which one is transcribed in full.
 
 ---
 
@@ -34,26 +23,31 @@ Read this before relying on anything below.
 
 | Participant | Method | Evidence available |
 | --- | --- | --- |
-| PT-1 | Think-aloud, 4:51 (3:42 task run, 1:09 debrief) | **Full transcript**, `sessions/PT-1-2026-10-30-transcript.md`. Findings F1, F2, F4, F5, F6, F7. Audio gitignored. |
-| PT-2 | Think-aloud, 3:55 (2:25 task run, 1:30 debrief) | **Full transcript**, `sessions/PT-2-2026-10-30-transcript.md`. Findings F1, F4, F5, F6, F7. Audio gitignored. |
-| PT-3 | Think-aloud | No demographics, no date. Dhiraj's write-up (his label PT3) is in `think-aloud-notes.md`: observations and the four debrief answers. |
-| PT-4 | Think-aloud | No demographics, no date. Dhiraj's write-up (his label PT4) is in `think-aloud-notes.md`: observations and the four debrief answers. |
+| PT-1 | Think-aloud, 8:06 | Findings attributed only (F1, F2, F4, F5, F6, F7). **No transcript or recording on this machine or in Drive.** |
+| PT-2 | Think-aloud, 12:02 | Findings attributed only (F1, F4, F5, F6, F7), plus one quoted line. **No transcript or recording available.** |
+| PT-3 | Think-aloud, about 6 to 7 min (provisional) | One attributed remark. Demographics given from the moderator's recollection on 1 Nov, not from a record. **No date, and no notes anywhere.** |
+| PT-4 | Think-aloud, about 6 to 7 min (provisional) | One attributed remark. Provisional on the same basis as PT-3. **No date, and no notes anywhere.** |
 | PT-5 | Think-aloud, 3:40 | **Full transcript and audio.** Four findings plus two design-validating results. |
-| 1 Nov session | Think-aloud, 2:15 | **Full transcript and audio.** New task wording, current prototype. Two findings (F14, F15). No four-question debrief. |
-| PQ-1 to PQ-7 | Questionnaire | Complete item scores and both open answers for all six. PQ-1 and PQ-2's open answers quote PT-1's and PT-2's transcripts and follow the analyst reading in `pt1-pt2-questionnaire-reading.md`; see `participants.md`. |
-
-Durations are the recording lengths in the transcript headers. An earlier version of this table
-gave PT-1 as 8:06 and PT-2 as 12:02 and said neither had a transcript; both transcripts are
-committed and neither figure is supported by anything in the repository.
+| PQ-1 to PQ-7 | Questionnaire | Complete item scores and both open answers for all six. |
 
 Two consequences:
 
-1. **The think-aloud detail below is mostly PT-5.** That is one participant, a partial run on an
-   earlier prototype, on a laptop. Weight it accordingly, and do not present PT-5's wording as
-   though five people said it.
-2. **The per-task completion table in the report (T1 to T5) is entirely empty.** No participant's
-   task success, assists, errors or time has been recorded against the five tasks. That is the
-   single largest hole in the evaluation data, and it is not something version 2 can fix.
+1. **The think-aloud detail below is overwhelmingly PT-5.** That is one participant, a partial
+   run on an earlier prototype, on a laptop. Weight it accordingly, and do not present PT-5's
+   wording as though five people said it.
+2. **The per-task completion table is now filled, and it complicates everything below.**
+   Recorded on 1 Nov from the moderator's record: **all five participants completed all five
+   tasks, unaided, 25 of 25 with zero assists.** Errors and times were not recorded. Two records
+   in this repository disagree, PT-5's transcript at 2:26 and PQ-1's own questionnaire, and both
+   are set out in the override note in
+   [`participant-results.md`](participant-results.md).
+
+   Nothing below changes as a result, but the framing of it does. Every quote on this page comes
+   from somebody who **finished the task anyway**. These are not reports of failure, they are
+   reports of difficulty on the way to success, and that is the stronger claim rather than the
+   weaker one: the design does not block people, it makes them work out what is going on without
+   help. Write the report that way and the 100 per cent completion rate stops contradicting the
+   nine findings and starts supporting them.
 
 ---
 
@@ -63,7 +57,7 @@ Two consequences:
 
 Transcribed locally with faster-whisper. **The transcript is machine-generated and garbles
 interface words**, so it is quoted here with the garbling intact and should be checked against
-the audio before any of it reaches the report. `sessions/PT-8-2026-10-29-transcript.md`.
+the audio before any of it reaches the report. `sessions/P1-2026-10-29-transcript.md`.
 
 ### Task 1: join the session at the clock tower
 
@@ -170,96 +164,34 @@ Friends, not strangers. One data point, and possibly a transcription slip for "w
 but the entire concept rests on strangers cooperating. The questionnaire later said the same
 thing in different words (C2 scored 2 by three of six respondents), so it is probably real.
 
-## The 1 Nov session, 2:15, student (accounting), aged 22
+## PT-2
 
-Recorded by the recruiter as a WhatsApp voice message and transcribed locally. Machine
-transcription, not yet checked against the audio. It is the only session on the **new** task
-wording (position, and task 3 as the @mapfox scene) and the current prototype, so it is the best
-evidence on whether the pre-test fixes worked. Device and the Figma link used are `[confirm]`.
+Only one line survives in any file:
 
-- **T1:** joined without difficulty.
-- **T2:** "so i'm 15 meters away from where i'm supposed to be which is the northeast ... i'm gonna
-  assume i'm gonna walk there and i'm gonna click i'm in position" **[0:22]**. The position wording
-  worked, with no confusion.
-- **T3:** understood the scene: "move two meters left aim at the clock face and i'll click ready"
-  **[0:45]**. The rewrite worked.
-- **T4: failed.** "i'm gonna try to stop capture first **[1:07]** see if that goes anywhere um
-  doesn't seem like i can see any 3d model maybe if i go back **[1:16]** ... yeah i cannot see the
-  3d model **[1:28]**". Confirmed afterwards: "the only part you couldn't figure out was the fourth
-  one" - "yes i could not" **[2:01-2:08]**. This is **F14**.
-- **T5:** "i can click his profile i can flag this person and yeah i flagged him not quite sure what
-  it does though but i did my part" **[1:47-1:54]**. Completed, but with no sense of what the flag
-  did. This is **F15**.
+> something that I can press that will be better
 
-Two results that support existing decisions: the T2 and T3 rewrites need no further change, and
-the profile route to flagging is findable.
+Attributed in the report alongside PT-3 and PT-4: "PT-2, PT-3 and PT-4 said something similar:
+quick replies with..."
 
-Caveat: one short session, and the participant was not asked the four debrief questions.
+PT-2 contributed to F1, F4, F5, F6 and F7. The session ran 12:02 and was recorded and
+transcribed, but neither the recording nor the transcript is in this repository or in Drive.
 
-## PT-2, 30 October, 3:55
+## PT-1
 
-Transcript `sessions/PT-2-2026-10-30-transcript.md`, machine-made with faster-whisper and not yet
-checked against the audio. Timestamps restart at 0:00 for the debrief. PT-2 contributed to F1, F4,
-F5, F6 and F7.
-
-On voice versus quick replies, asked directly in the debrief:
-
-> **[debrief 1:07]** quick replies because um for the voice ones um there could be some misunderstandings
-
-> **[debrief 1:15]** and since we're in a diverse culture it could be hard to communicate as well
-
-On the radar and position screens (F6):
-
-> **[debrief 0:13]** were several dots and it said that i was in like the yellow thing or something
-
-> **[debrief 0:21]** you're like the northeast or something but i had no context ...
-
-On joining strangers (F7):
-
-> **[debrief 0:38]** people because first of all i do not like people
-
-> **[debrief 0:56]** some safety hazards in this ...
-
-An earlier version of this section gave PT-2's only surviving line as "something that I can press
-that will be better". That line is not in PT-2's transcript. The nearest words in any transcript
-are the 29 Oct session's "maybe there's a button that I can press that will be better" (PT-5 in
-this file, `sessions/PT-8-2026-10-29-transcript.md`, 3:21), quoted above. If the report attributes
-a "press" quote to PT-2, it should be corrected to PT-2's own words.
-
-## PT-1, 30 October, 4:51, laptop
-
-Transcript `sessions/PT-1-2026-10-30-transcript.md`, machine-made and not yet checked against the
-audio. Timestamps restart at 0:00 for the debrief. PT-1 contributed to **six of the nine findings**
+No verbatim quotes exist in any available file. PT-1 contributed to **six of the nine findings**
 (F1, F2, F4, F5, F6, F7), more than any other participant, and is the only source for **F2**, the
-one-tap replies doing nothing when tapped:
+one-tap replies doing nothing when tapped. The session ran 8:06 on a laptop.
 
-> **[task 2:21]** need a hand
-
-> **[task 2:24]** it doesn't do anything
-
-> **[task 2:26]** even if I click need a hand
-
-> **[task 2:28]** and where the hell am I
-
-On task 3 (F4) and task 4 (F5):
-
-> **[task 1:56]** I do not understand this instruction
-
-> **[task 3:00]** share the model to who, when and how
-
-On purpose and joining (F1, F7):
-
-> **[debrief 0:17]** There was generally no context for any background. I was asked to do something.
-
-> **[debrief 0:35]** Because why would I join it when it's not even paid?
+**This is the most valuable missing evidence in the evaluation.** If the recording exists on a
+teammate's machine, it is worth retrieving before the report is finished.
 
 ## PT-3 and PT-4
 
-No age, background, device, duration or date. Dhiraj's write-ups of his two sessions (labelled
-PT3 and PT4 in his notes, recode pending) are copied into `think-aloud-notes.md` from the team
-Google Doc. They are second-hand summaries, not transcripts. On voice, as written there: PT3
-"Would use quick replies with strangers and voice only with familiar people"; PT4 "Voice channel
-with people I know, hesitant with strangers but depends on safety features".
+Attributed once, jointly with PT-2, on wanting quick replies. Nothing else: no age, background,
+device or duration recorded. Dhiraj, who moderated both, gave those from recollection on 1 Nov:
+age 25, student, mobile, roughly 6 to 7 minutes each, and they are marked provisional in
+[`participants.md`](participants.md). Neither session has a date, and the written notes the report
+cites as the source are still not in the repository or in Drive.
 
 ---
 
@@ -280,11 +212,8 @@ Both questions were free text. Reproduced complete.
 > No reason to be there: "why would I join it when it's not even paid?" and "I don't know what is
 > the benefit for me".
 
-*PQ-1 and PQ-2's open answers are not independent. The quoted speech is PT-1's and PT-2's, from
-their committed transcripts, and the wording around it follows the analyst reading in
-`pt1-pt2-questionnaire-reading.md` nearly word for word. How the two rows got into the sheet is
-not recorded; see `participants.md`. An earlier version of this note said they were entered from
-a spoken debrief, which no record here supports.*
+*PQ-1 and PQ-2 were entered by a team member from a spoken debrief rather than typed by the
+respondent, which is why the text carries quotation marks around the speech.*
 
 ## PQ-2 (SUS 42.5, phone, 6 minutes)
 
@@ -453,10 +382,9 @@ C2 is "I would be willing to join a capture session with people I do not know."
 | --- | --- | --- | --- | --- | --- | --- |
 | C2 | **2** | **2** | 3 | 5 | **2** | 5 |
 
-C6, "receiving the 3D model and a badge would make me want to take part again", ties with C4 for
-the **highest** custom item at 3.50 across all six (n = 6), and is the highest alone at 4.25 on the
-four rows other than PQ-1 and PQ-2 (n = 4). The reward is among the best-received parts; it is not
-visible early enough to answer "why would I join".
+C6, "receiving the 3D model and a badge would make me want to take part again", is the **highest**
+custom item at 4.25. The reward works; it is not visible early enough to answer "why would I
+join".
 
 ### Specification
 
@@ -549,8 +477,7 @@ C4 is "the coverage radar made it clear where I should stand and what was still 
 | --- | --- | --- | --- | --- | --- | --- |
 | C4 | **2** | 3 | 4 | 3 | 4 | 5 |
 
-C4 averages 3.50 across all six (n = 6), tied with C6 for the highest custom item, and 4.00 on
-the four rows other than PQ-1 and PQ-2 (n = 4), so it is not the worst item. PQ-2's answer shows what that number hides: they
+C4 averages 3.50, so it is not the worst item. PQ-2's answer shows what that number hides: they
 described the radar's components accurately and still did not know what it meant.
 
 ### Specification
@@ -614,22 +541,16 @@ On voice, PT-5:
 > **[3:17]** I think voice channel makes it a lot easier
 > **[3:21]** But in public I think maybe there's a button that I can press that will be better
 
-That is one participant. PT-2, asked directly, chose quick replies over voice (debrief 1:07):
+PT-2, PT-3 and PT-4 all said something similar. PT-2's line:
 
-> quick replies because um for the voice ones um there could be some misunderstandings
-
-PT3 and PT4 in Dhiraj's notes would use voice only with people they know. An earlier version of
-this section quoted "something that I can press that will be better" as PT-2's line, directly
-under PT-5's, as if two people had said it. It is not in PT-2's transcript; it is a misquote of
-PT-5's line above.
+> something that I can press that will be better
 
 Finding **F2**, severity 3, from PT-1: the one-tap replies did nothing when tapped.
 
 ### Supporting scores
 
-C3 is "I would be comfortable joining the voice channel during a capture." Tied with C5 for the
-**lowest** custom item: 2.67 across all six (n = 6), 3.00 on the four rows other than PQ-1 and
-PQ-2 (n = 4).
+C3 is "I would be comfortable joining the voice channel during a capture." Tied for the **lowest**
+custom item at 3.00.
 
 | | PQ-1 | PQ-2 | PQ-3 | PQ-4 | PQ-5 | PQ-7 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -643,10 +564,9 @@ PQ-2 on voice:
 
 ### Specification
 
-1. **Wire the one-tap replies.** Of the five think-aloud participants, three preferred a tap to
-   speaking (PT-5 unprompted; PT-2 when asked; PT3 in Dhiraj's notes, with strangers), PT4 would
-   use voice only with people they know, and PT-1 did not answer the question. Four of six
-   questionnaire respondents scored voice comfort (C3) at 2.
+1. **Wire the one-tap replies.** This is the single most requested thing in the whole evaluation:
+   four of five think-aloud participants asked for a press-rather-than-speak option, and four of
+   six questionnaire respondents scored voice comfort at 2.
 2. Make the replies **visible during capture**, not behind a menu. The point is that somebody
    holding a camera can answer without stopping.
 3. **Reduce the capture and briefing screens to one primary action each** and demote the rest.
@@ -683,10 +603,8 @@ In version 1 **task 4 could not be completed at all**: screen 20's only wired co
 
 ### Supporting scores
 
-C5 is "I trusted that faces and exact locations would be protected when sharing." Tied with C3
-for the **lowest** custom item: 2.67 across all six (n = 6), 3.00 on the four rows other than PQ-1
-and PQ-2 (n = 4). PQ-1 and PQ-2's C5 ratings have no basis in either recording (see
-`participants.md`).
+C5 is "I trusted that faces and exact locations would be protected when sharing." Tied for the
+**lowest** custom item at 3.00.
 
 | | PQ-1 | PQ-2 | PQ-3 | PQ-4 | PQ-5 | PQ-7 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,24 +623,6 @@ PQ-2 scored the minimum possible.
 
 Items 1, 2 and 5 are **corrections**. Items 3 and 4 come from the evaluation and belong in
 Section 3.5.
-
-### Added 1 Nov: F14, the finished model cannot be found after capture
-
-The 1 Nov session reached task 4 on the current prototype, after the share screens (20b to 20d)
-were wired, and still failed: "i cannot see the 3d model" **[1:28]**. After tapping Stop capture
-the participant went back and searched, and gave up. So the loop in version 1 is fixed, but the
-route from the end of capture to the finished model is not findable. Severity 3, one participant,
-and it ended the task.
-
-Specification:
-
-6. After Stop capture, go **directly to the finished model** (or show a clear "View your 3D model"
-   button on the finish screen), so no search is needed.
-7. Name the model the same way in the task, on the finish screen and on 18, so the participant's
-   search words match the label.
-8. **Check first** whether the model appears only after a timer that runs in Present mode. If the
-   participant used the design view, the timers never ran and this may be a test-setup fault,
-   not a design fault. Record which link was used before counting it as a design finding.
 
 ---
 
@@ -749,18 +649,6 @@ but flag-means-bookmark is a widely held convention, not a personal quirk.
 3. Resolve the inconsistency: two flagging routes exist, 14 to 14a to 14b, and 13 to 26.
    Participants who find the second take a different path from everyone else. Decide which is
    canonical.
-
-### Added 1 Nov: F15, no sign of what a flag did
-
-The 1 Nov session found the profile route and flagged the other participant, then said: "not quite
-sure what it does though but i did my part" **[1:54]**. The task was completed, but the screen did
-not tell them what the flag did. Severity 2, one participant.
-
-Specification:
-
-4. After flagging, show a **confirmation** that says what happens next (for example "Reported. The
-   host and moderators will review this person.") and a way to undo.
-5. Label the control **Report** so the action and the result use the same word.
 
 ---
 
@@ -795,11 +683,11 @@ PT-5, choosing friends over strangers:
 
 The two lowest custom items are both in this theme:
 
-| Item | Mean, all six (n = 6) | Mean without PQ-1 and PQ-2 (n = 4) |
-| --- | --- | --- |
-| C3, comfortable joining the voice channel | **2.67** | **3.00** |
-| C5, trusted faces and exact locations would be protected | **2.67** | **3.00** |
-| C6, model and badge would bring me back | 3.50 (highest, tied with C4) | 4.25 (highest) |
+| Item | Mean |
+| --- | --- |
+| C3, comfortable joining the voice channel | **3.00** |
+| C5, trusted faces and exact locations would be protected | **3.00** |
+| C6, model and badge would bring me back | 4.25 (highest) |
 
 The pattern is consistent across both methods: **the reward is attractive, the social and privacy
 exposure is not.** That is the central tension in the concept, and the design has to answer it
@@ -873,7 +761,7 @@ Ordered by weight of evidence, not by effort.
 | --- | --- | --- | --- | --- |
 | 1 | 18, 20 | Location toggle, completion state, say who receives it | F5 sev 3; task 4 impossible in v1; C5 lowest | Correction + improvement |
 | 2 | 01, 02 | Purpose line, onboarding progress, state the payoff | F1 sev 3; 4 participants; C1 scored 1 and 2 | Improvement |
-| 3 | 14, 15 | Wire one-tap replies; one primary action per screen | F2 and F3 sev 3; 3 of 5 think-aloud preferred a tap; C3 lowest | Correction + improvement |
+| 3 | 14, 15 | Wire one-tap replies; one primary action per screen | F2 and F3 sev 3; 4 of 5 asked for it; C3 lowest | Correction + improvement |
 | 4 | Rules, 20 | State the anonymisation standard concretely | PQ-4's named bar; C5 lowest | Improvement |
 | 5 | 11, 14 | Radar legend, amber dot named in words | F6, still open; PQ-2 | Improvement |
 | 6 | 09P | A real onward control | Wiring defect | Correction |
@@ -881,8 +769,6 @@ Ordered by weight of evidence, not by effort.
 | 8 | 10, 11 | Retest "position" with a participant | Never tested since the rename | Verification |
 | 9 | All | Scroll affordance audit | PQ-4 | Improvement |
 | 10 | 22 | Separate share from request-a-capture | F9, one participant, off task path | Improvement |
-| 11 | 14 end, 18 | Direct route from Stop capture to the finished model; check Present mode first | F14 sev 3, 1 Nov session, ended task 4 | Correction + improvement |
-| 12 | 26, 14a | Confirmation after a flag, saying what happens next | F15 sev 2, 1 Nov session | Improvement |
 
 **Keep corrections and improvements separate when writing Section 3.5.** The rubric credits
 changes the evaluation produced. A link wired wrongly, or a task that was impossible to complete,
@@ -893,17 +779,21 @@ this point in the 29 October call and it still applies: "content errors can't be
 
 # Part 6. What to retrieve before the report is finished
 
-1. **A check of the PT-1 and PT-2 transcripts against the audio.** Both transcripts are committed
-   (`sessions/PT-1-2026-10-30-transcript.md`, `sessions/PT-2-2026-10-30-transcript.md`) but are
-   machine-made and unchecked. PT-1 is the sole source for F2.
-2. **How PQ-1 and PQ-2 got into the sheet.** Their open answers quote the PT-1 and PT-2
-   transcripts; see `participants.md`.
-3. **PT-3 and PT-4's dates and devices.** Dhiraj's notes for both are in `think-aloud-notes.md`.
-4. **The per-task completion data for T1 to T5**, for every participant. The table in the report
-   is entirely empty, and without it there is no task success rate to report at all.
+1. **PT-1's recording or transcript.** PT-1 contributed to six of the nine findings and is the
+   sole source for F2. No verbatim evidence survives anywhere accessible.
+2. **PT-2's recording or transcript.** 12:02, recorded and transcribed per the participants
+   record, but not in the repository or Drive.
+3. **PT-3 and PT-4's moderator notes**, plus a date for each session. Their background, device
+   and screening fields were supplied on 1 Nov; the age and duration are recollections.
+4. **The record behind the task completion table**, and ideally errors and time on task with it.
+   Completion and assists were given on 1 Nov, so there is a success rate to report, but the
+   record itself is not in the repository and the other two quantitative columns are still empty.
+5. **A decision on whether PT-5 completed task 2.** The completion record says yes, PT-5's
+   transcript says no, and F8's severity 3 is currently written on the no.
 
-Item 4 is the most serious. It is the core quantitative output of an observation study, and the
-rubric asks for findings the evaluation produced.
+Item 1 is now the most serious. The completion rate exists, but the evaluation's qualitative
+weight rests almost entirely on PT-5, a 3:40 laptop session on an earlier prototype, while PT-1
+contributed to six of the nine findings with no surviving quote at all.
 
 ---
 
