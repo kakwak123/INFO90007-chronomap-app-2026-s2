@@ -12,6 +12,28 @@ The University of Melbourne
 
 Submission date: `[INSERT DATE]`
 
+> **SUPERSEDED DRAFT. Not a description of this repository (note added 30 Nov 2026).**
+> This is the first Assignment 3 draft. `INFO90007_Assignment_3_Report.md` replaced it. Several
+> statements below were never true of this repository at any commit in its history:
+>
+> - Section 6.1 and 6.2: a **zustand** store in `src/store`, the Expo modules `expo-camera`,
+>   `expo-location`, `expo-sensors`, haptics, clipboard and network status,
+>   `react-native-qrcode-svg`, a domain layer in `src/domain` (`session.ts`, `ring.ts`,
+>   `sync.ts`, `geo.ts`, `landmarks.ts`) and services in `src/services`. None of these packages
+>   is or was in `package.json`, and none of these folders exists or existed.
+> - Section 6.2: **"5 test suites, 35 tests" passing.** There are no test files, no test runner
+>   and no `test` script, and there never were.
+> - Section 1.1 and 6: **"a working Expo app that runs the capture flow"**, a demo-location
+>   switch, gyroscope sync scoring and a synchronised shutter sequence. The app in `src/app` is a
+>   visual-only click-through of hardcoded screens (shared mock data in `src/ui/mock.ts`); the shutter on the
+>   capture screen only navigates to the processing screen.
+> - Section 3.1 and 4.3: "none is a dead end" and "zero failures" are unverified here. See the
+>   notes on the same claims in `INFO90007_Assignment_3_Report.md`.
+>
+> What is true of the app: Expo SDK 57, React Native 0.86, TypeScript and Expo Router, with the
+> screens in `src/app` and the design tokens in `src/ui/theme.ts`. Do not cite this draft as
+> evidence of anything the repository contains.
+
 > **How to use this draft.** Everything in plain text is grounded in our Assignment 2 report, the Figma file and the app source. Anything in `[INSERT: …]` needs our real data (user test results, tutor and peer feedback, dates, figures). Do not submit placeholders. Remove this box before submitting.
 
 ---
@@ -35,7 +57,7 @@ The prototype addresses the three course requirements the same way Assignment 2 
 | After capture  | Result and share screen             | Capture-complete, processing timeline, artifact exhibit, and a social share screen                                                               |
 | Members        | Not designed                        | A profile screen with stats, badges and recent captures                                                                                          |
 | Flow           | Screens shown separately            | Every screen linked into a click-through prototype                                                                                               |
-| Implementation | None                                | A working Expo (React Native) app that runs the capture flow                                                                                     |
+| Implementation | None                                | ~~A working Expo (React Native) app that runs the capture flow~~ A visual-only Expo click-through of hardcoded screens (corrected 30 Nov, see the note at the top) |
 
 `[INSERT: one or two sentences on the specific tutor or peer feedback from Assignment 2 that drove these changes. See Section 2.]`
 
@@ -163,18 +185,22 @@ This extends Table 1 of Assignment 2 with heuristics the new screens address.
 
 ## 6. Working Implementation
 
+> **Correction (30 Nov 2026).** Sections 6.1 to 6.4 below were written for code that is not in
+> this repository. Struck-through text was never true here. The app in `src/app` is a visual-only
+> click-through of the Figma screens with hardcoded data, no device features and no tests.
+
 The prototype also exists as a runnable mobile app in this repository, so the interactions in the Figma prototype are exercised in code.
 
 ### 6.1 Stack
 
 - **Expo SDK 57** with **React Native 0.86**, TypeScript, and **Expo Router** for file-based navigation (`src/app`).
-- State in a **zustand** store (`src/store`).
-- Device capabilities through Expo modules: camera (`expo-camera`), location (`expo-location`), motion sensors (`expo-sensors`), haptics, clipboard, and network status.
-- A QR code is generated for rally posters and invitations (`react-native-qrcode-svg`).
+- ~~State in a **zustand** store (`src/store`).~~
+- ~~Device capabilities through Expo modules: camera (`expo-camera`), location (`expo-location`), motion sensors (`expo-sensors`), haptics, clipboard, and network status.~~
+- ~~A QR code is generated for rally posters and invitations (`react-native-qrcode-svg`).~~
 
 ### 6.2 Architecture
 
-Application logic is kept apart from screens, in `src/domain`:
+**None of 6.2 exists in this repository.** ~~Application logic is kept apart from screens, in `src/domain`:~~
 
 - **Sessions** (`session.ts`): create, join, leave, claim a position, ready check, start sequence, record a shot, retake.
 - **Coverage ring** (`ring.ts`): divides the site into 4, 8 or 12 slices and reports which are held, which are empty and whether the ring is closed. A "blind spot" demonstration marks the southern side as uncovered.
@@ -182,7 +208,7 @@ Application logic is kept apart from screens, in `src/domain`:
 - **Geography** (`geo.ts`): distances and bearings, used to place people on the radar and to check the user is inside the landmark radius.
 - **Landmarks** (`landmarks.ts`): the places available to capture, now including the University Clock Tower. _Its coordinates are approximate and must be replaced with the surveyed position._
 
-Services (`src/services`) wrap photos, sessions, connectivity and reconstruction. Domain logic has unit tests (`src/domain/__tests__`) for geography, the ring, sessions, sync scoring and miscellaneous helpers. The suite currently passes: 5 test suites, 35 tests.
+~~Services (`src/services`) wrap photos, sessions, connectivity and reconstruction. Domain logic has unit tests (`src/domain/__tests__`) for geography, the ring, sessions, sync scoring and miscellaneous helpers. The suite currently passes: 5 test suites, 35 tests.~~ There are no tests in this repository.
 
 ### 6.3 What is simulated
 
@@ -190,12 +216,12 @@ We want to be clear about the boundary between prototype and product:
 
 - **Reconstruction is stubbed.** Upload and model generation drive the processing screen but nothing is sent anywhere and no 3D model is produced. A real pipeline (storage, structure-from-motion, or Gaussian splatting) would implement the same interface.
 - **Other participants are simulated.** Demo sessions and peers let one device walk through the whole flow.
-- **A demo-location switch** places the user about 120 m from a landmark so sessions appear without travelling.
+- ~~**A demo-location switch** places the user about 120 m from a landmark so sessions appear without travelling.~~
 - **Voice and social posting are designed in Figma** but are not connected to real services in the app.
 
 ### 6.4 Difference from the Assignment 2 capture model
 
-Assignment 2 described a capture _window_ in which people photograph freely for a few minutes. The app implements a stricter variant: participants claim positions on a coverage ring, then fire a synchronised shutter sequence, and a sync score reflects steadiness and timing. The Figma prototype keeps the window model for the live-call screens. `[INSERT: state which model we are presenting and justify it, or note it as a design decision still under evaluation.]`
+Assignment 2 described a capture _window_ in which people photograph freely for a few minutes. ~~The app implements a stricter variant: participants claim positions on a coverage ring, then fire a synchronised shutter sequence, and a sync score reflects steadiness and timing.~~ (Not implemented in this repository.) The Figma prototype keeps the window model for the live-call screens. `[INSERT: state which model we are presenting and justify it, or note it as a design decision still under evaluation.]`
 
 ---
 
