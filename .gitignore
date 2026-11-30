@@ -55,6 +55,12 @@ example
 docs/evaluation/sessions/audio/
 .artifact-deck/
 
+# Team chat exports contain names and phone numbers
+docs/team whatsapp.txt
+
+# Raw questionnaire export holds free-text backgrounds
+docs/evaluation/data/raw/
+
 # Course materials - university copyright, repo is public.
 # Everything stays on disk for citation; only our own README is tracked.
 docs/course-materials/*
