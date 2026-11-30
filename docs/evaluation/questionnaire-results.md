@@ -30,7 +30,7 @@ All six rows are shown in every table. Summary figures are given on two bases so
 | Basis | n | Mean | SD | Lowest | Highest |
 | --- | --- | --- | --- | --- | --- |
 | All six rows | 6 | 57.1 | 23.4 | 35.0 | 92.5 |
-| Independent only (PQ-3, PQ-4, PQ-5, PQ-7) | 4 | 66.2 | 23.8 | 42.5 | 92.5 |
+| Independent only (PQ-3, PQ-4, PQ-5, PQ-7) | 4 | 66.3 (66.25) | 23.8 | 42.5 | 92.5 |
 | PQ-3, PQ-4, PQ-5 only | 3 | 71.7 | 26.0 | 42.5 | 92.5 |
 
 The published average is about 68. The scores range from 35.0 to 92.5, so no basis gives a tight mean. Report the individual scores and the range.

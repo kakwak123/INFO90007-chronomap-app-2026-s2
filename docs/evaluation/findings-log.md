@@ -72,7 +72,7 @@ All six rows are in `questionnaire-results.md` with two bases. Below: the indepe
 | PQ-4 | 92.5 | 5 | 5 | 3 | 3 | 3 | 5 | Phone | None |
 | PQ-5 | 42.5 | 2 | 2 | 2 | 4 | 2 | 4 | Phone | None |
 | PQ-7 | 50.0 | 5 | 5 | 5 | 5 | 5 | 4 | Phone | None |
-| **Mean (n = 4)** | 66.2 | 3.8 | 3.8 | 3.0 | 4.0 | 3.0 | 4.2 | | |
+| **Mean (n = 4)** | 66.25 | 3.75 | 3.75 | 3.00 | 4.00 | 3.00 | 4.25 | | |
 
 SUS standard deviation 23.8, range 42.5 to 92.5. PQ-7's score (50.0) comes from a pattern that looks like straight-lining, so treat it with care. Across all six rows the mean is 57.1 (SD 23.4).
 
@@ -80,7 +80,11 @@ SUS per-item means, independent rows (scored 0 to 4, higher is better):
 
 | Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mean | 2.5 | 2.2 | 2.8 | 2.2 | 3.5 | 3.0 | 2.8 | 2.8 | 2.5 | 2.2 |
+| Mean | 2.50 | 2.25 | 2.75 | 2.25 | 3.50 | 3.00 | 2.75 | 2.75 | 2.50 | 2.25 |
+
+Means above are exact (each is a multiple of 0.25 with n = 4), recomputed from
+`data/questionnaire-responses-anonymised.csv`. An earlier version rounded them to one decimal
+half to even, which turned 66.25 into 66.2, 4.25 into 4.2 and 2.25 into 2.2 but 2.75 into 2.8.
 
 ## Open-answer themes
 
