@@ -4,7 +4,7 @@ A record of the requests, corrections and decisions the team made while moving t
 
 **How to read this.** An AI assistant (Claude, through Claude Code and the Figma integration) carried out the edits. Every row below starts from something a team member asked for, corrected, rejected or chose. Entries marked `[TEAM TO CONFIRM]` need a team member to add detail or check the wording before this goes in the Assignment 3 submission.
 
-Related file: `docs/INFO90007_Assignment_3_ChronoMap_3D.md` (the report), where this log can be cited as Appendix B and in the AI Use Statement.
+Related file: `docs/INFO90007_Assignment_3_ChronoMap_3D.md` (the first report draft, since superseded by `docs/INFO90007_Assignment_3_Report.md`), where this log can be cited as Appendix B and in the AI Use Statement.
 
 ---
 
@@ -47,7 +47,7 @@ Type: **Direction** (new work asked for), **Correction** (something was wrong), 
 | 16  | "Check box is funny in screen 7"                                                                                   | Correction             | Tick icon re-centred in the checkbox                                                                                          |
 | 17  | "Screen 8 is overloading"                                                                                          | Correction             | Quorum and window paired side by side; two notices merged into one card; copy trimmed                                         |
 | 18  | "You can just 4" (screenshot of the quorum field)                                                                  | Correction             | Quorum value shortened to "4"; label shortened so it no longer collides                                                       |
-| 19  | "Base the profile screen on the app prototype's profile screen, make it there"                                     | Direction              | Profile (screen 19) built from `src/app/(tabs)/you.tsx`                                                                       |
+| 19  | "Base the profile screen on the app prototype's profile screen, make it there"                                     | Direction              | Profile (screen 19) built from `src/app/(tabs)/you.tsx`. *Note 30 Nov: that file is not in this repository at any commit; the profile route here is `src/app/profile.tsx`* |
 | 20  | "This profile screen is too long"                                                                                  | Correction             | Resized to 844 px like other screens and tightened spacing                                                                    |
 | 21  | "What about sharing it to social media for the artifact created"                                                   | Direction              | Share exhibit screen (20) with preview, format, caption, targets and privacy controls                                         |
 | 22  | Context: the app recreates real places; this is Assignment 3 prep. Asked for a full markdown document              | Direction              | Assignment 3 report draft written, with placeholders for real data                                                            |
@@ -57,8 +57,8 @@ Type: **Direction** (new work asked for), **Correction** (something was wrong), 
 | 26  | "Sort the pages well in the structure"                                                                             | Direction              | Screens grouped into labelled sections by flow, on both pages                                                                 |
 | 27  | "Don't use a white background"                                                                                     | Constraint             | Section backgrounds changed to warm neutrals                                                                                  |
 | 28  | "The image of the amphitheatre is incorrect" (supplied a real photo)                                               | Correction             | AI render of a stone ruin replaced by the team's photo                                                                        |
-| 29  | Supplied a clock tower photo: "use that instead for photo taking". Chose "make it the capture location everywhere" | Direction / Decision   | Location, imagery, app landmark list and report switched to the University clock tower                                        |
-| 30  | "Can we remove Royal Melbourne Hospital, it is not really a place for people to be filming"                        | Correction             | Replaced across Figma and the app. Kept once as the moderation-queue example of a flagged restricted area `[TEAM TO CONFIRM]` |
+| 29  | Supplied a clock tower photo: "use that instead for photo taking". Chose "make it the capture location everywhere" | Direction / Decision   | Location, imagery, app landmark list and report switched to the University clock tower. *Note 30 Nov: not in this repository's app; no file in `src/` mentions the clock tower* |
+| 30  | "Can we remove Royal Melbourne Hospital, it is not really a place for people to be filming"                        | Correction             | Replaced across Figma and the app. Kept once as the moderation-queue example of a flagged restricted area `[TEAM TO CONFIRM]`. *Note 30 Nov: in this repository's app it was never removed; it is still the main location in 9 files under `src/`* |
 | 31  | "Tap the user and options come down to flag them, and make the flag red" (screenshot of screens 14 and 15)         | Direction              | Participant dropdown (14a) and red flagged state (14b) added                                                                  |
 | 32  | "Keep a record of all the human requests, from AI-generated to human design"                                       | Direction              | This document                                                                                                                 |
 
@@ -72,7 +72,7 @@ This is the clearest evidence that decisions were human-led.
 | -------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------- |
 | Edge-to-edge cards on every screen, including the rules notices (screen 7) | "Cards are nice for 7… it's like notices"     | Reverted for notices; edge-to-edge kept for lists |
 | AI-generated stone amphitheatre render as the artifact image               | "Image of the amphitheatre is incorrect"      | Replaced with a real photo, then the clock tower  |
-| Hospital as a capture location                                             | "Not really a place for people to be filming" | Removed from demo content and the app             |
+| Hospital as a capture location                                             | "Not really a place for people to be filming" | Removed from the Figma demo content; still in this repository's app (see row 30) |
 | Quorum shown as "4 people on site"                                         | "You can just 4"                              | Shortened                                         |
 | Long profile and crowded create-session screens                            | "Too long", "overloading"                     | Shortened and simplified                          |
 | White section backgrounds on the canvas                                    | "Don't use a white background"                | Warm neutral                                      |

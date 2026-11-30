@@ -177,8 +177,13 @@ open answer, in [`evaluation/participant-results.md`](evaluation/participant-res
 
 ### PT3 and PT4
 
-Mentioned only once in the report, agreeing with PT-2 that quick replies were wanted: "something
-that I can press that will be better."
+Mentioned only once in the report, agreeing with PT-2 that quick replies were wanted. The line the
+report quotes for this, "something that I can press that will be better", is not in PT-2's
+transcript: it is a misquote of the 29 Oct session ("maybe there's a button that I can press that
+will be better", `evaluation/sessions/PT-8-2026-10-29-transcript.md`, 3:21). PT-2's own words,
+asked to choose: "quick replies because um for the voice ones um there could be some
+misunderstandings" (`evaluation/sessions/PT-2-2026-10-30-transcript.md`, debrief 1:07). Dhiraj's
+notes for his PT3 and PT4 are in `evaluation/think-aloud-notes.md`.
 
 ### PQ-1 to PQ-5 (31 Oct, questionnaire)
 
@@ -216,11 +221,15 @@ to find them.
 2. **Two of five think-aloud sessions ran on a laptop**, not a phone (PT-1 and PT-5). The design
    assumes somebody standing at a landmark holding a phone one-handed.
 
-3. **PT-3 and PT-4 have no recorded data at all**, not even a date, yet they count towards the
-   ten. The moderator's written notes are not in the repository or in Drive.
+3. **PT-3 and PT-4 have no recorded demographics**, not even a date, yet they count towards the
+   ten. Dhiraj's written notes (his labels PT3 and PT4) are copied into
+   `evaluation/think-aloud-notes.md` from the team Google Doc.
 
-4. **PQ-1 and PQ-2 were entered from spoken debriefs**, not completed by the respondents, and
-   **PQ-7 straight-lined** every item. Both are counted; both need a sentence.
+4. **PQ-1 and PQ-2 are not independent responses**: their open answers quote the PT-1 and PT-2
+   transcripts and follow the analyst reading in `evaluation/pt1-pt2-questionnaire-reading.md`,
+   and no record says how their ratings were produced (see `evaluation/participants.md`). An
+   earlier version of this item said they were entered from spoken debriefs, which no record
+   supports. **PQ-7 straight-lined** every item. Both are counted; both need a sentence.
 
 Per-participant evidence for all of this is in
 [`evaluation/participant-results.md`](evaluation/participant-results.md).
