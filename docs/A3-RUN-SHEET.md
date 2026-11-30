@@ -11,7 +11,7 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
 | Deadline                            | When                   | Who                              |
 | ----------------------------------- | ---------------------- | -------------------------------- |
 | Report PDF + Figma link, via Canvas | **Mon 2 Nov, 11:59pm** | one member submits for the group |
-| Individual oral assessment          | Thu 5 Nov, 3pm         | everyone, bring student ID       |
+| Individual oral assessment          | Thu 5 Nov, 3:00pm, Melbourne Connect L5 Room 5211 | everyone, bring student ID |
 | FeedbackFruits peer review          | Sun 9 Nov              | everyone, individually           |
 
 ---

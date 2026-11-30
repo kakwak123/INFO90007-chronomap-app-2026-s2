@@ -61,6 +61,26 @@ Type: **Direction** (new work asked for), **Correction** (something was wrong), 
 | 30  | "Can we remove Royal Melbourne Hospital, it is not really a place for people to be filming"                        | Correction             | Replaced across Figma and the app. Kept once as the moderation-queue example of a flagged restricted area `[TEAM TO CONFIRM]`. *Note 30 Nov: in this repository's app it was never removed; it is still the main location in 9 files under `src/`* |
 | 31  | "Tap the user and options come down to flag them, and make the flag red" (screenshot of screens 14 and 15)         | Direction              | Participant dropdown (14a) and red flagged state (14b) added                                                                  |
 | 32  | "Keep a record of all the human requests, from AI-generated to human design"                                       | Direction              | This document                                                                                                                 |
+| 33  | **29 Oct.** Yong demonstrated that you join a session as a participant and the next screen tells you you are the host | Correction | Identified as a wiring error rather than a design flaw, so it could not be reported as an evaluation finding. Fixed before any session ran |
+| 34  | **29 Oct.** Dhiraj proposed splitting the prototype into two entry points, host and participant, rejoining at the shared outcome screens. Agreed by Yong and Ashlesha | Decision | 09H host rally and 09P participant rally created. The host-only Start capture control removed from the participant view |
+| 35  | **29 Oct.** Yong: give participants the best chance of succeeding at the tasks as they are | Constraint | Task 1 made completable at all. The clock tower added to the Live near you list on 02 and linked to the participant rally |
+| 36  | **29 Oct.** Yong reviewed the participant flow and asked what the Hold steady button was for, and for back-to-home buttons on the share and artifact screens | Feedback | Flow confirmed otherwise sound. Raised before sessions rather than discovered during one |
+| 37  | **29 Oct.** PT-5 named a landmark when asked which station they had been assigned, and abandoned task 2 | Correction | Station renamed to position across Figma, the tester pack, the assessor pack and the study kit. Became finding F8 |
+| 38  | **31 Oct.** Dhiraj allocated participant codes across the team so two people would not use the same code | Decision | PT and PQ prefixes adopted to keep the observation and querying halves apart in the data |
+| 39  | **1 Nov.** Decided to count the 29 Oct pilot session as PT-5 rather than exclude it, reversing the 31 Oct call | Decision | Counted, with its two limitations stated in the report: a 3:40 partial run against a 25 minute protocol, and an earlier build and task sheet |
+| 40  | **1 Nov.** Decided to count all six questionnaire responses, including the one that answered 4 or 5 to every item | Decision | Counted and disclosed. The report gives the mean without it, 58.5, so a reader can see the effect |
+| 41  | **1 Nov.** Decided to disclose that PQ-1 and PQ-2 were entered by a team member from spoken debriefs rather than drop them | Decision | Both counted and flagged. The report gives the mean for the four unmediated responses, 66.3, alongside the headline 57.1 |
+| 42  | **1 Nov.** Decided not to treat F7, reluctance to gather with strangers, as a design problem | Decision | Deferred and reported as a concept risk. No screen change removes it, and claiming a fix would have been false |
+| 43  | **1 Nov.** Asked whether scroll affordances should be added after one participant said the interface needs scrolling | Decision | Measured on six screens. Only one hides anything, 63px, and its fold already falls mid-card. Rejected as invented clutter on screens already criticised as busy |
+| 44  | **1 Nov.** Shared a visual reference and chose: take its structure, not its surface. The project's own design rules win | Constraint | Six principles added to CLAUDE.md. The reference's violet, capsule buttons and drop shadows explicitly not adopted |
+| 45  | **1 Nov.** Fix all findings | Direction | Version 2 built: 01 v2, 02 v2, 14 v2 and 14c v2. F6 closed in place on 11, 14 and 15. F9 upgraded from Defer to Fix |
+| 46  | **1 Nov.** Rejected stacking explanatory cards above screen headers in the before and after comparison | Correction | Added copy merged into existing content instead. Two comparisons rebuilt |
+| 47  | **1 Nov.** Asked whether the prototype actually meets the four design frameworks claimed in section 2.3 | Decision | Audited. Two held. Recognition rather than recall did not, so a position line was added to the filming screens. WCAG rechecked pair by pair |
+| 48  | **1 Nov.** Decided not to darken the brand amber despite it failing contrast at 2.47:1 | Decision | Left as a fill behind dark text, which WCAG does not govern. A separate darker token added for amber that has to be read |
+| 49  | **1 Nov.** Decided not to darken the hairline border token to fix the radar dot | Decision | The token draws 25 decorative borders and 10 meaningful dots. Split in two rather than bending one to the other |
+| 50  | **1 Nov.** Dhiraj reported that the designs in sections G, E and C looked broken | Correction | Three faults found and repaired. Section G had been deleted by a concurrent editing session and was rebuilt |
+| 51  | **1 Nov.** Dhiraj pointed out the handout routes contribution through FeedbackFruits, so a contribution section was not needed | Decision | Section removed from the report |
+| 52  | **1 Nov.** Asked for the one-tap reply chips to actually respond, since F2 recorded them as dead | Direction | Chips on 15 wired to the callout-acknowledged screen. A reply-sent screen built for 14 v2. Recorded that screen 14 never had chips at all |
 
 ---
 
@@ -71,6 +91,9 @@ This is the clearest evidence that decisions were human-led.
 | Assistant proposal                                                         | Team response                                 | Result                                            |
 | -------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------- |
 | Edge-to-edge cards on every screen, including the rules notices (screen 7) | "Cards are nice for 7… it's like notices"     | Reverted for notices; edge-to-edge kept for lists |
+| Stacked an explanatory card above the screen in the before and after comparison | "This doesn't look that good... maybe we can place it bottom or merge it together" | Copy merged into existing content; two comparisons rebuilt |
+| Proposed applying a visual reference's surface treatment to the screens | "My CLAUDE.md wins, but I think some good design principle can come from them" | Structure adopted, surface rejected. Six principles written into CLAUDE.md |
+| Recorded a contrast token as passing after measuring it against one background only | Caught when the first screen built with it was rendered and checked | Token darkened until it clears on every ground it can sit on, not just one |
 | AI-generated stone amphitheatre render as the artifact image               | "Image of the amphitheatre is incorrect"      | Replaced with a real photo, then the clock tower  |
 | Hospital as a capture location                                             | "Not really a place for people to be filming" | Removed from the Figma demo content; still in this repository's app (see row 30) |
 | Quorum shown as "4 people on site"                                         | "You can just 4"                              | Shortened                                         |
@@ -94,7 +117,11 @@ This is the clearest evidence that decisions were human-led.
 ## 5. Open items
 
 - Image #15 (screens 14 and 15, clock tower, flag in the header): shared without a stated request. `[TEAM TO CONFIRM: what should change on these screens?]`
-- Add dates and the name of the team member who made each decision. `[TEAM TO CONFIRM]`
+- Entries 1 to 32 still need dates and the name of the team member who made each decision.
+  Entries 33 onward carry dates, and name the person where the record supports it.
+  `[TEAM TO CONFIRM]`
+- Whether PQ-7 is an external respondent or a team member. The participant record says external;
+  this has to be settled before submission, not after. `[TEAM TO CONFIRM]`
 - The clock tower and amphitheatre photographs were supplied by the team. `[TEAM TO CONFIRM: source and licence.]`
 - Placeholder AI imagery that remains (for example the Royal Exhibition Building photo and the map texture) is still to be replaced with real photographs.
 
@@ -103,6 +130,8 @@ This is the clearest evidence that decisions were human-led.
 ## 6. Evaluation-phase decisions (29 to 31 Oct 2026)
 
 Decisions taken while preparing and running the evaluation. This log is still open: add a row for each new decision.
+
+**Merge note (30 Nov 2026).** This section and section 2 were written on two parallel lines of work on 1 Nov and were combined when `add-design-system-rules` was merged into `main`. Rows 33 to 45 here are numbered independently of rows 33 to 52 in section 2. Where the two disagree (whether the 29 Oct session is PT-5 or PT-8, and how PQ-1 and PQ-2 were produced and whether they count), the question is still open: see `docs/evaluation/participants.md`.
 
 | #   | Decision                                                                                                              | Source                      | Result                                                                                                                     |
 | --- | --------------------------------------------------------------------------------------------------------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
