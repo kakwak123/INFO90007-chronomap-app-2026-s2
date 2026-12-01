@@ -59,12 +59,17 @@ highest scorer misread the control, so this is an icon problem, not comprehensio
 **Evidence.** F2 is recorded against **screens 14 and 15**, severity 3, from PT-1: the one-tap
 replies did nothing when tapped. The reply chips have been added to `14 v2` but **not to 15**, so
 half the finding is still open. This is the single most requested thing in the whole evaluation:
-four of five think-aloud participants asked for a press-rather-than-speak option, and four of six
+three of five think-aloud participants preferred a press-rather-than-speak option (PT-5, PT-2 and
+PT3d; PT4d would use voice with people they know, and PT-1 declined to answer), and four of six
 questionnaire respondents scored voice comfort at 2.
 
 PT-5: *"voice channel makes it a lot easier... but in public I think maybe there's a button that I
-can press that will be better."* PT-2, echoed by PT-3 and PT-4: *"something that I can press that
-will be better."*
+can press that will be better."* PT-2, asked to choose: *"quick replies because um for the voice
+ones um there could be some misunderstandings"* (debrief 1:07).
+
+*Corrected 2 Dec 2026 (AGY audit): this said "four of five" and quoted "something that I can press that will be better"
+as PT-2's, echoed by PT-3 and PT-4. That line is not in PT-2's transcript; it misquotes PT-5's line
+above (`sessions/PT-8-2026-10-29-transcript.md`, 3:21). See `v2-changes.md`.*
 
 **Changes.**
 
@@ -83,7 +88,8 @@ condition rather than a feeling: *"If I'm reasonably reassured that any security
 would probably be a regular user."*
 
 C5, trust that faces and exact locations are protected, is tied for the **lowest** custom item at
-3.00, and PQ-2 scored it the minimum possible.
+2.67 across all six respondents (3.00 without PQ-1 and PQ-2), and PQ-2 scored it the minimum
+possible. *(Corrected 2 Dec 2026 (AGY audit): this gave 3.00, the n = 4 mean, next to a PQ-2 rating.)*
 
 The share panel now carries this wording, but the rules screen is where somebody reads the promise
 **before** they join, which is when it matters.
@@ -139,7 +145,8 @@ should say so.
 ## 13 Voice channel: join the call (`64:516`) - make the opt-out visible
 
 **Evidence.** C3, comfort joining the voice channel, is tied for the **lowest** custom item at
-3.00. Four of six respondents scored it 2; only PQ-7, the straight-line responder, scored it above
+2.67 across all six respondents (3.00 without PQ-1 and PQ-2; Corrected 2 Dec 2026 (AGY audit): this gave only 3.00, the
+n = 4 mean, next to a count over six). Four of six respondents scored it 2; only PQ-7, the straight-line responder, scored it above
 3.
 
 PQ-5: *"I would not be comfortable either sharing my location or turning on my microphone and

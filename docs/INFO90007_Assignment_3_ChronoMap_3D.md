@@ -125,7 +125,7 @@ The share screen (20) supports the "I helped create this" motivator described in
 
 ### 3.4 Profile
 
-The profile (19) was based on the app's profile screen. It shows a name and role, three stats (models, average sync, hosted), badges (Room Host, S-Rank, Blind-spot closer, Flash mob starter, Priority rendering), recent captures and settings, including a demo-location switch and links back to the tutorial and community rules.
+*(Not true of this repository, noted 2 Dec 2026: `src/app/profile.tsx` shows four stats (sessions, hosted, photos, rating), the badges Golden hour, First host, Hard to sync, Gap filler and Winter set, and no settings or demo-location switch.)* The profile (19) was based on the app's profile screen. It shows a name and role, three stats (models, average sync, hosted), badges (Room Host, S-Rank, Blind-spot closer, Flash mob starter, Priority rendering), recent captures and settings, including a demo-location switch and links back to the tutorial and community rules.
 
 ---
 
@@ -278,7 +278,7 @@ Changes already made during development (before or alongside testing): contrast 
 
 ## 10. Conclusion
 
-The high-fidelity prototype turns the Assignment 2 concept into a complete, testable experience: people find a place, gather on site, coordinate by voice, capture together, receive a 3D artifact and share it. A working app implements the capture logic, and an accessibility-checked design system gives it a distinct identity suited to heritage places. `[INSERT: one or two sentences summarising what the evaluation showed and what we would change next.]`
+The high-fidelity prototype turns the Assignment 2 concept into a complete, testable experience: people find a place, gather on site, coordinate by voice, capture together, receive a 3D artifact and share it. ~~A working app implements the capture logic,~~ (Not true, noted 2 Dec 2026: the app in `src/app` is a visual-only click-through with no capture logic.) and an accessibility-checked design system gives it a distinct identity suited to heritage places. `[INSERT: one or two sentences summarising what the evaluation showed and what we would change next.]`
 
 ---
 

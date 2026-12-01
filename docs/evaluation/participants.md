@@ -87,6 +87,13 @@ count rather than treating PT-5 as the lone exception.
 
 ### PT-3 and PT-4 are empty
 
+*Note added 2 Dec 2026 (AGY audit):* the message of merge commit `8715f3f` says "PT-3 and PT-4
+now carry their date, 31 Oct 2026, confirmed by the moderator". That change is on the
+`add-design-system-rules` branch (commit `cd8e79b`, which also marks age and duration as
+provisional) but did not reach main: the table above still reads `[awaiting notes]`.
+`contribution.md` does record Dhiraj's two sessions as 31 Oct. The date is left as it is here
+until the team confirms it; the commit message should not be read as describing this file.
+
 No age, background, device, duration or even date, anywhere. The report says they are "reported
 from the moderator's written notes". Dhiraj's write-ups of his two sessions (labelled PT3 and PT4
 in his notes, recode pending) are copied into [`think-aloud-notes.md`](think-aloud-notes.md) from

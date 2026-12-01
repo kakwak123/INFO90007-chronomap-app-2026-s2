@@ -26,12 +26,16 @@ export const C = {
 
   amber: '#E0892E',
   amberSoft: '#FBEEDC',
-  // `amber` is 2.47:1 on the paper ground, so it is a fill only: it sits behind dark text and
-  // never carries any. Where amber itself has to be read - an icon, a word, a number - use this
-  // darker cast instead. It clears 4.5:1 on every ground in the system, not just the paper
-  // one: the first value chosen passed on `bg` and failed at 4.19 on `surfaceAlt`, which is
+  // `amber` is 2.47:1 on the paper ground, so it is meant as a fill only. Where amber itself has
+  // to be read - an icon, a word, a number - use this darker cast instead. It clears 4.5:1 on every
+  // ground in the system, not just the paper one: the first value chosen passed on `bg` and failed at 4.19 on `surfaceAlt`, which is
   // exactly where the first thing built with it landed. Darkening `amber` itself was rejected
   // because it is the brand colour and appears on every screen.
+  //
+  // Not yet true of the code (noted 2 Dec 2026): kit.tsx still draws amber text and icons on
+  // `amberSoft` (2.36:1, the accent tone and amber Thumb) and white on `amber` (2.70:1, the amber
+  // Btn, Avatar and the capture screen). `amberInk`, `thin`, `location` and `locationSoft` are
+  // defined here but not used anywhere in `src/` yet.
   amberInk: '#955B1E',
 
   success: '#2E7D5B',

@@ -2,9 +2,13 @@
 """Render the assessor pack as standalone cards, one PNG per card.
 
 `pack-assessor.md` is a run sheet. As a wall of Markdown it is unreadable in the report, and
-that is how it currently reaches the appendix. This cuts it into nine self-contained cards, each
-one thing a moderator does, and renders each to its own image so they can be placed individually
-or as a grid.
+that is how it currently reaches the appendix. This summarises it as nine self-contained cards,
+each one thing a moderator does, and renders each to its own image so they can be placed
+individually or as a grid.
+
+The script does not read `pack-assessor.md`. The card text below is a hand-written summary of
+it, so check it against the pack whenever the pack changes. (Corrected 2 Dec 2026: this used to
+say the script "cuts" the pack into cards, and the T3 and T4 criteria had drifted from the pack.)
 
 The styling is the app's own: the warm paper ground, the archival blue ink, hairline borders
 rather than shadows, and amber used once, for the cautions, because in ChronoMap amber means
@@ -229,10 +233,11 @@ CARDS = [
              "Can say which position they have and where it is, <b>and</b> signal ready by any "
              "means. Record which method they chose rather than prompting for the mic"],
             ['<span class="code">T3</span>',
-             "Use a quick reply to respond, <b>and</b> correctly name the side that still needs "
-             "photos"],
+             "Physically make the move <b>and</b> acknowledge the host with any control. The "
+             "which-side probe afterwards is recorded, not scored"],
             ['<span class="code">T4</span>',
-             "Reach the share screen with exact location off and a story format selected"],
+             "Reach <span class=\"code\">20c</span> Shared: location hidden. Ending on "
+             "<span class=\"code\">20d</span> means the exact location was shared: score F"],
             ['<span class="code">T5</span>', "Open the participant menu and flag the person"],
         ], widths=["14%", "86%"]),
         note="<b>T2 and T3 are the ones to watch.</b> They test whether the coordination design "

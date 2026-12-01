@@ -21,7 +21,8 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
 **Done since 29 Oct**
 
 - Prototype fixed so all five tasks can be completed: timed advance on 09P and 14, no-timer copy 14c,
-  automatic upload on 16 and 17, location toggle and shared end states (20b to 20d), souvenir and score
+  automatic upload on 16 and 17, location toggle and shared end states (Corrected 2 Dec 2026 (AGY audit): this said "20b to 20d";
+  `evaluation/figma-state-of-record.md` (1 Nov, checked in the live file) says screens 20b, 20c and 20d do not exist under those names; the share states are on `20 Share exhibit` and the `Share panel` component), souvenir and score
   screen (18a), "Hold steady" removed, plain wording for the coverage line. Record in
   `evaluation/task-completability.md`.
 - Figma v1 frozen as a separate copy ("ChronoMap 3D Prototype - v1 (evaluated)"); the original file is now
@@ -38,6 +39,8 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
 
 - **Evaluation is thin.** Two of ten participants, and the PT-1 and PT-2 recordings are short (1 to 4 minutes),
   so confirm they count as full think-aloud sessions. Zero questionnaire responses.
+  *(Stale, noted 2 Dec 2026: this bullet predates the PT3, PT4 and questionnaire entries listed under
+  "Done" above. The current counts are in `evaluation/participants.md`.)*
 - **Report evaluation sections 3.4 and 3.5 are empty** in the draft; check Overleaf for the real state.
 - **Version 2** of the prototype is not decided. Only changes motivated by findings count (see 3.5 note below).
 
