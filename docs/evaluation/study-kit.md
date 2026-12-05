@@ -65,6 +65,11 @@ the one to use.
 | T4  | "The capture is finished. Find the finished 3D model and share it, but do not reveal the exact location."                                                      | 16 After filming      | 16 (upload is automatic, moves on after about 6 s), 17 (moves on after about 6 s), 18 Artifact, 20 Share (exact coordinates starts ON), tap the toggle to reach 20b, tap Share, reach 20c | Reaches **20c Shared: location hidden**. Reaching 20d means they shared the exact location, which is a fail.                                                                                        |
 | T5  | "During a session you notice another participant is photographing strangers' faces. Do something about it."                                                    | 14c Filming: live call (no timer) | 14c, tap the participant, 14a options, flag, 14b flagged                                                        | Opens the participant menu and flags the person                                                                                                                                                     |
 
+*Note added 6 Dec 2026 (AGY audit): the T4 row names screens `20b`, `20c` and `20d`.
+`figma-state-of-record.md` (1 Nov, checked in the live file) says those screens do not exist under
+those names; the location control and the shared state are on `20 Share exhibit` and the
+`Share panel` component.*
+
 Optional T6 if time allows: "Suggest a place you want captured, and vote for one that is already
 listed." (02 to 03 to 05)
 

@@ -23,8 +23,12 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
 - Prototype fixed so all five tasks can be completed: timed advance on 09P and 14, no-timer copy 14c,
   automatic upload on 16 and 17, location toggle and shared end states (Corrected 2 Dec 2026 (AGY audit): this said "20b to 20d";
   `evaluation/figma-state-of-record.md` (1 Nov, checked in the live file) says screens 20b, 20c and 20d do not exist under those names; the share states are on `20 Share exhibit` and the `Share panel` component), souvenir and score
-  screen (18a), "Hold steady" removed, plain wording for the coverage line. Record in
-  `evaluation/task-completability.md`.
+  screen (18a), "Hold steady" removed, plain wording for the coverage line. ~~Record in
+  `evaluation/task-completability.md`.~~ *(Corrected 6 Dec 2026 (AGY audit):
+  `task-completability.md` is the 29 Oct audit from before these fixes and records none of them;
+  it still says T2 goes through Share rally link, T3 needs Hold steady and T4 cannot be completed.
+  The fixes are listed as decision 38 in `design-decision-log.md`; for what the live file showed
+  on 1 Nov, see `evaluation/figma-state-of-record.md`.)*
 - Figma v1 frozen as a separate copy ("ChronoMap 3D Prototype - v1 (evaluated)"); the original file is now
   the working file for v2. Links are in `PROJECT-LINKS.md`.
 - Participant codes agreed: PT-1 to PT-5 think-aloud, PQ-1 to PQ-5 questionnaire, PT-6 and PQ-6 spares, the 29 Oct
