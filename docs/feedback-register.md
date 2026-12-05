@@ -15,11 +15,15 @@ and is the person who will most likely mark A3.
 
 | Criterion | Score |
 | --- | --- |
-| Problem and proposed solution | 4 / 5 |
+| Problem and proposed solution | 3 / 5 |
 | Developing user interfaces | **2.5 / 5** |
 | Use of community heuristics | 3 / 5 |
 | Overall quality of the report | 4 / 5 |
 | Complexity and creativity | **2.5 / 5** |
+
+*Corrected 2 Dec 2026 (AGY audit):* the first row said 4 / 5, which made the rows add to 16. The verbatim record in
+`A2-FEEDBACK.md` gives **3** / 5, so the five rows add to **15 / 25**, while the same record gives
+the overall as **64%** (16 / 25). The two do not agree; check the rubric panel in the LMS before quoting either.
 
 Her ten inline comments reduce to this, in rough order of how often she repeated it:
 

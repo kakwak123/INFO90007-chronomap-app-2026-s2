@@ -284,7 +284,7 @@ Assignment 2 assumed participants would "talk to each other". The prototype desi
 
 #### 3.3.3 The capture window and coverage (synchronicity, cooperation)
 
-`[DECIDE: which capture model the report presents. A2 and the Figma prototype use a free capture window with a manual shutter and a timer; the exploratory app used a synchronised shutter with a sync score. Recommended: present the window model, consistent with A2 and the prototype, and mention the synchronised shutter as an alternative considered and why it was not chosen (harder to coordinate, more failure cases).]`
+`[DECIDE: which capture model the report presents. A2 and the Figma prototype use a free capture window with a manual shutter and a timer; the exploratory app used a synchronised shutter with a sync score (Corrected 2 Dec 2026 (AGY audit): no such app or logic exists in this repository at any commit; the capture screen in `src/app/capture.tsx` only navigates to processing. Do not present it as built). Recommended: present the window model, consistent with A2 and the prototype, and mention the synchronised shutter as an alternative considered and why it was not chosen (harder to coordinate, more failure cases).]`
 
 `[FILL / rewrite from A2 §3.3.2-3.3.3: the window keeps every photo close in time; redundancy across participants handles moving pedestrians and blocked views; the radar divides the site into stations and marks thin sides; window length trades consistency against coverage.]`
 

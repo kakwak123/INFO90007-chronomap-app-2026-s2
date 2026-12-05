@@ -35,20 +35,21 @@ Every number here comes from the submitted report. If the report and this file e
 
 | | |
 | --- | --- |
-| Participants | **12**: 6 think-aloud (PT-1 to PT-6), 6 questionnaire (PQ-1 to PQ-5, PQ-7) |
-| Required | 10, five per technique. We met it with one spare each side |
+| Participants | 6 think-aloud (PT-1 to PT-6), 6 questionnaire rows (PQ-1 to PQ-5, PQ-7). *Corrected 2 Dec 2026 (AGY audit): this said 12 distinct people. PQ-1 and PQ-2 follow PT-1's and PT-2's transcripts and the analyst reading, so the repository does not show them to be two more people; 12 holds only if the team can show it (`evaluation/participants.md`)* |
+| Required | 10, five per technique. *Corrected 2 Dec 2026 (AGY audit): this said "met it with one spare each side". The questionnaire side reaches 5 only by counting PQ-1 and PQ-2; without them it has 4, one short* |
 | SUS mean | **57.1**, below the published benchmark of 68 |
 | SUS spread | **35 to 92.5**, standard deviation 23.4 |
-| Without the two debrief-entered responses | 66.3 |
+| Without PQ-1 and PQ-2 | 66.3 |
 | Findings | **11**, F1 to F11 |
 | Severity 4 (worst) | **F8** station wording, **F10** could not find the finished model |
-| Not fixed | **F7** (concept risk), **F9** (seen once, off the task path) |
+| Not fixed | **F7** (concept risk), **F9** (seen once, off the task path). *2 Dec 2026: F9 may already be fixed in screen 22; see the F9 row in Section 4 and check the live file before saying "not fixed".* |
 | Changes made in version 2 | 7 |
 | Lowest custom items | voice comfort **2.67**, privacy trust **2.67** |
 | Highest custom items | radar clarity **3.50**, reward **3.50** |
 
-**Three traps.** It is **12**, not 13 or 14. There is **no PT-7**. **PQ-7 is not any of us** - the
-report states that no participant was a member of the team.
+**Three traps.** Do not say 12 as a settled count (see the correction above). There is **no PT-7**. **PQ-7:** the participant record says
+external, but `design-decision-log.md` still marks it `[TEAM TO CONFIRM]`. Do not assert it until the
+team has confirmed who PQ-7 is. *(Corrected 2 Dec 2026 (AGY audit): this said "PQ-7 is not any of us" as settled fact.)*
 
 **Why there is no PQ-6.** Codes were allocated to moderators in blocks before sessions started,
 P1 to P10, to cover the minimum of ten. Some were spares that never got used. We did not renumber
@@ -65,7 +66,9 @@ carefully.
 - **3 of us moderated**, each running the people we had recruited ourselves: three, two, one.
 - **One moderator per session**, not two.
 - 4 sessions audio-recorded with consent; 2 written up from notes.
-- Questionnaire ran asynchronously, no moderator; 4 completed alone, PQ-1 and PQ-2 in person.
+- Questionnaire ran asynchronously, no moderator; 4 completed alone (PQ-3, PQ-4, PQ-5, PQ-7). How PQ-1
+  and PQ-2 were entered is not recorded anywhere in the repository. *(Corrected 2 Dec 2026 (AGY audit): this said "PQ-1 and
+  PQ-2 in person", which no record supports.)*
 - Other participants in every session were **staged**, not real.
 
 > **Careful.** Our assessor pack prescribes *two* people per session, one moderating and one on
@@ -123,7 +126,7 @@ pretending it was one condition.
 | **F4** | Task 3's wording was unclear. A **test fault**, ours not the design's |
 | **F6** | Radar dots and colours meant nothing without context |
 | **F7** | Reluctance to join strangers. **Deferred** - no screen fixes it |
-| **F9** | Sharing a model and requesting a new capture look alike. **Deferred** - seen once, off the task path |
+| **F9** | Sharing a model and requesting a new capture look alike. **Deferred** - seen once, off the task path. *Note added 2 Dec 2026: `evaluation/figma-state-of-record.md` says screen 22 already separates them (Share primary, Request a recapture secondary), and the decision log says F9 was moved to Fix. Check the live file before saying "not fixed".* |
 | **F11** | After flagging someone, no sign of what the flag did |
 
 **The pattern worth naming:** F10 and F2 sit in the same stretch of the journey, between
@@ -193,7 +196,8 @@ it. Guessing is worse than an honest gap.
 **How do you know version 2 worked?**
 - **We do not.** Nothing in version 2 has been retested.
 - The evidence is design reasoning, not data.
-- First thing to retest: the station-to-position rename.
+- First thing to retest: the version 2 screens. The "position" wording itself was met by PT-1, PT-2
+  and the 1 Nov session. *(Corrected 2 Dec 2026 (AGY audit): this named the rename as untested.)*
 
 **What is the biggest reason this fails in the real world?**
 - Willingness. Strangers turning up and taking direction.
@@ -223,7 +227,7 @@ it. Guessing is worse than an honest gap.
 
 | They might ask | The honest answer |
 | --- | --- |
-| Were two responses really questionnaires? | No. PQ-1 and PQ-2 were entered by a team member from spoken answers. Counted, flagged, 66.3 without them. Without them the querying half would have been **one short of five** |
+| Were two responses really questionnaires? | Not as independent responses. Their quoted phrases are PT-1's and PT-2's transcript words, the wording around them follows the analyst reading that says it must not be entered as data, and no recording asks a SUS or C1-C6 question. Who entered them, and from what, is not recorded; only the team can say. Counted, flagged, 66.3 without them. Without them the querying half is **one short of five**. *(Corrected 2 Dec 2026 (AGY audit): this said they were "entered by a team member from spoken answers", which no record supports; see `evaluation/participants.md`.)* |
 | Why keep a straight-line response? | PQ-7 answered 4 or 5 to everything. Excluding responses you dislike is worse practice than disclosing them |
 | A 3:40 session counts? | PT-5 reached tasks 1 and 2 only. It is also our most productive session: **F8 and F3 both came from it** |
 | Laptops? | **3 of 6**. The design assumes one-handed outdoor phone use, so that is untested |

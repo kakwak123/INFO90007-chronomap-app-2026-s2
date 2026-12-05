@@ -585,9 +585,11 @@ Street Station as a place. **Task 2 was not completed.**
 Already fixed: renamed to "position" across the prototype, task sheets and report, and the
 landmark ending in "Station" was removed from the discovery list.
 
-**Still outstanding:** the replacement word has never been tested with anyone. PT-5 is the only
-participant who met the briefing wording at all, and they met the broken version. Retest the
-briefing in version 2 rather than assuming "position" works.
+**Tested since the rename:** PT-1 and PT-2 (30 Oct) and the 1 Nov session all worked from the
+"position" wording ("find your position and tell the host you are ready" in both 30 Oct
+transcripts), and the 1 Nov session read it with no confusion (see above). What has not been
+retested is the version 2 briefing screen. *(Corrected 2 Dec 2026 (AGY audit): this said the replacement word had never
+been tested with anyone, which the committed transcripts contradict.)*
 
 ---
 
@@ -708,8 +710,9 @@ Section 3.5.
 
 ### Added 1 Nov: F14, the finished model cannot be found after capture
 
-The 1 Nov session reached task 4 on the current prototype, after the share screens (20b to 20d)
-were wired, and still failed: "i cannot see the 3d model" **[1:28]**. After tapping Stop capture
+The 1 Nov session reached task 4 on the current prototype, after the share states were wired
+(Corrected 2 Dec 2026 (AGY audit): this said "share screens (20b to 20d)"; `figma-state-of-record.md` says no screens
+exist under those names), and still failed: "i cannot see the 3d model" **[1:28]**. After tapping Stop capture
 the participant went back and searched, and gave up. So the loop in version 1 is fixed, but the
 route from the end of capture to the finished model is not findable. Severity 3, one participant,
 and it ended the task.
@@ -878,7 +881,7 @@ Ordered by weight of evidence, not by effort.
 | 5 | 11, 14 | Radar legend, amber dot named in words | F6, still open; PQ-2 | Improvement |
 | 6 | 09P | A real onward control | Wiring defect | Correction |
 | 7 | 26, 14a | Flag icon or label; one canonical flagging route | PQ-4, the highest scorer | Improvement |
-| 8 | 10, 11 | Retest "position" with a participant | Never tested since the rename | Verification |
+| 8 | 10, 11 | Retest the version 2 briefing with a participant | "Position" was met by PT-1, PT-2 and the 1 Nov session (corrected 2 Dec 2026; this said never tested) | Verification |
 | 9 | All | Scroll affordance audit | PQ-4 | Improvement |
 | 10 | 22 | Separate share from request-a-capture | F9, one participant, off task path | Improvement |
 | 11 | 14 end, 18 | Direct route from Stop capture to the finished model; check Present mode first | F14 sev 3, 1 Nov session, ended task 4 | Correction + improvement |
@@ -943,14 +946,21 @@ Eleven foreground and ground pairs were measured against the thresholds that act
 indicators). Decorative colour has no threshold. Ten of the eleven now pass. The eleventh is a
 deliberate exception, recorded below with its reasoning.
 
+*Corrected 2 Dec 2026 (AGY audit):* recomputed with the WCAG 2.1 relative-luminance formula, `text/dim` `#676B75` on
+`bg/surfaceAlt` `#EDEBE6` is **4.48:1**, so it still fails 4.5:1 and "ten of the eleven" is not
+supported as written. `state/live` `#C34437` is 4.58 on `bg/base` but **4.20** on `liveSoft`,
+which is where the app's live tone puts it. In `src/`, `amber` is still used as text and icon
+colour on `amberSoft` (2.36:1) and behind white text (2.70:1), and none of `thin`, `amberInk`,
+`location` or `locationSoft` is used yet; the token values were added, not applied.
+
 Each failing colour was walked toward black until it cleared its ratio, which keeps the hue and
 so keeps the design recognisable. No hue was changed and no new colour family was introduced.
 
 | Token | Before | After | Ground | Threshold | Ratio |
 | --- | --- | --- | --- | --- | --- |
-| `text/dim` | `#6B6F7A` | `#676B75` | `bg/surfaceAlt` | 4.5 text | 4.22 to **4.50** |
-| `state/live` | `#D94C3D` | `#C34437` | `bg/base` | 4.5 text | 3.81 to **4.56** |
-| `accent/location` | `#007AFF` | `#0071ED` | `bg/surface` | 4.5 text | 4.02 to **4.56** |
+| `text/dim` | `#6B6F7A` | `#676B75` | `bg/surfaceAlt` | 4.5 text | 4.22 to **4.48**, still fails (corrected 2 Dec 2026; this said 4.50) |
+| `state/live` | `#D94C3D` | `#C34437` | `bg/base` | 4.5 text | 3.81 to **4.58** (corrected 2 Dec 2026; this said 4.56. On `liveSoft` it is 4.20, see the note above) |
+| `accent/location` | `#007AFF` | `#0071ED` | `bg/surface` | 4.5 text | 4.02 to **4.58** (corrected 2 Dec 2026; this said 4.56) |
 | `accent/amberInk` | *(new)* | `#955B1E` | every ground | 4.5 text | **4.65** |
 | `state/thin` | *(new)* | `#908D87` | `bg/base` | 3.0 non-text | **3.02** |
 | `line/strong` | `#C3BFB6` | *unchanged* | `bg/base` | none | 1.68 |
