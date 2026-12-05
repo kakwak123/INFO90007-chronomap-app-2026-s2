@@ -27,7 +27,8 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
   `evaluation/task-completability.md`.~~ *(Corrected 6 Dec 2026 (AGY audit):
   `task-completability.md` is the 29 Oct audit from before these fixes and records none of them;
   it still says T2 goes through Share rally link, T3 needs Hold steady and T4 cannot be completed.
-  The fixes are listed as decision 38 in `design-decision-log.md`; for what the live file showed
+  The fixes are listed as decisions 38 to 41 in section 6 of `design-decision-log.md` (section 2
+  has its own, unrelated row 38); for what the live file showed
   on 1 Nov, see `evaluation/figma-state-of-record.md`.)*
 - Figma v1 frozen as a separate copy ("ChronoMap 3D Prototype - v1 (evaluated)"); the original file is now
   the working file for v2. Links are in `PROJECT-LINKS.md`.
