@@ -166,6 +166,12 @@ know", that is a valid answer. Do not explain.
 
 #### T4 - Share the model without the exact location
 
+*Note added 6 Dec 2026 (AGY audit): this section and the T4 row of the scoring sheet name screens
+`20b`, `20c` and `20d`. `figma-state-of-record.md` (1 Nov, checked in the live file) says those
+screens do not exist under those names; the location control (On / Off) and the shared state are
+on `20 Share exhibit` and the `Share panel` component. Kept as written because this is the pack
+as it was prepared; do not cite the screen names in the report.*
+
 | Item | Detail |
 | --- | --- |
 | Start screen | `16 After filming: capture complete` |

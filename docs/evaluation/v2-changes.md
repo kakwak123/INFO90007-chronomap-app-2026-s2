@@ -981,6 +981,11 @@ margin. It is also the brand colour, it appears on every screen, and in every cu
 identity of the whole prototype to fix a problem it does not have. Instead **`accent/amberInk`**
 was added for the cases where amber itself has to be read: an icon, a word, a number.
 The token's description in Figma says so, so the next person does not have to rediscover it.
+*Note added 6 Dec 2026 (AGY audit): this paragraph describes the Figma file, which the repository
+cannot show. It is not true of the Expo app: in `src/`, `amber` sits behind white text (2.70:1,
+the amber `Btn`, `Avatar`, `capture.tsx` and `coverage-host.tsx`) and is used as text and icon
+colour on `amberSoft` (2.36:1) and on light grounds, and `amberInk` is not used. See the 2 Dec
+note above.*
 
 ## 7.3 Both sides of the mirror
 
@@ -1015,6 +1020,11 @@ The first element built with it, the reply confirmation on `14c v2`, sits on `bg
 where `#9F6121` measures **4.19:1** and fails. The pack cards rendered for the appendix put the
 same colour on `accent/amberSoft`, where it measures **4.37:1** and also fails. Both were shipped
 believing the token had passed.
+
+*Note added 6 Dec 2026 (AGY audit): `figma-state-of-record.md` (1 Nov, checked in the live file)
+counts three version 2 screens, `01 v2`, `02 v2` and `14 v2`, and no `14c v2`. The 4.19:1 figure
+is correct for `#9F6121` on `#EDEBE6` (recomputed: 4.191), but the screen named here as the first
+use is not in the file as recorded. Reconcile against the live file before citing it.*
 
 The token is now `#955B1E`, measured against all four grounds it can appear on:
 

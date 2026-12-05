@@ -214,7 +214,7 @@ The prototype also exists as a runnable mobile app in this repository, so the in
 
 We want to be clear about the boundary between prototype and product:
 
-- **Reconstruction is stubbed.** Upload and model generation drive the processing screen but nothing is sent anywhere and no 3D model is produced. A real pipeline (storage, structure-from-motion, or Gaussian splatting) would implement the same interface.
+- **Reconstruction is ~~stubbed~~ not implemented.** ~~Upload and model generation drive the processing screen but~~ Nothing is sent anywhere and no 3D model is produced. ~~A real pipeline (storage, structure-from-motion, or Gaussian splatting) would implement the same interface.~~ *(Corrected 6 Dec 2026 (AGY audit): there is no upload or reconstruction code and no interface to implement. `src/app/processing.tsx` is a static screen: a hardcoded step list, a progress bar fixed at 62% and a button to `/results`.)*
 - **Other participants are simulated.** Demo sessions and peers let one device walk through the whole flow.
 - ~~**A demo-location switch** places the user about 120 m from a landmark so sessions appear without travelling.~~
 - **Voice and social posting are designed in Figma** but are not connected to real services in the app.

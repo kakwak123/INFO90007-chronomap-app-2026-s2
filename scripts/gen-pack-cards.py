@@ -9,6 +9,10 @@ individually or as a grid.
 The script does not read `pack-assessor.md`. The card text below is a hand-written summary of
 it, so check it against the pack whenever the pack changes. (Corrected 2 Dec 2026: this used to
 say the script "cuts" the pack into cards, and the T3 and T4 criteria had drifted from the pack.)
+(Corrected 6 Dec 2026, AGY audit: the 2 Dec fix copied the pack's T4 criterion, which names
+screens `20c` and `20d`. `docs/evaluation/figma-state-of-record.md` (1 Nov, checked in the live
+file) says screens 20b, 20c and 20d do not exist; the location control and the shared state are
+on `20 Share exhibit` and the `Share panel` component. Card 5 now names those instead.)
 
 The styling is the app's own: the warm paper ground, the archival blue ink, hairline borders
 rather than shadows, and amber used once, for the cautions, because in ChronoMap amber means
@@ -236,8 +240,9 @@ CARDS = [
              "Physically make the move <b>and</b> acknowledge the host with any control. The "
              "which-side probe afterwards is recorded, not scored"],
             ['<span class="code">T4</span>',
-             "Reach <span class=\"code\">20c</span> Shared: location hidden. Ending on "
-             "<span class=\"code\">20d</span> means the exact location was shared: score F"],
+             "Reach the shared state on <span class=\"code\">20 Share exhibit</span> with "
+             "Location set to Off. Sharing with Location On means the exact location was "
+             "shared: score F"],
             ['<span class="code">T5</span>', "Open the participant menu and flag the person"],
         ], widths=["14%", "86%"]),
         note="<b>T2 and T3 are the ones to watch.</b> They test whether the coordination design "
