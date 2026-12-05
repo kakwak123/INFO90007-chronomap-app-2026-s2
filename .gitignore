@@ -68,3 +68,7 @@ docs/course-materials/*
 
 # Lecture transcripts - same copyright concern, for anything added from here on.
 docs/lecture-transcripts/*.txt
+
+# Python bytecode
+__pycache__/
+*.pyc

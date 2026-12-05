@@ -42,7 +42,7 @@ Every number here comes from the submitted report. If the report and this file e
 | Without PQ-1 and PQ-2 | 66.3 |
 | Findings | **11**, F1 to F11 |
 | Severity 4 (worst) | **F8** station wording, **F10** could not find the finished model |
-| Not fixed | **F7** (concept risk), **F9** (seen once, off the task path) |
+| Not fixed | **F7** (concept risk), **F9** (seen once, off the task path). *2 Dec 2026: F9 may already be fixed in screen 22; see the F9 row in Section 4 and check the live file before saying "not fixed".* |
 | Changes made in version 2 | 7 |
 | Lowest custom items | voice comfort **2.67**, privacy trust **2.67** |
 | Highest custom items | radar clarity **3.50**, reward **3.50** |
