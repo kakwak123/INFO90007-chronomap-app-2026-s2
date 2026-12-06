@@ -400,7 +400,9 @@ C1 is "I understood what ChronoMap 3D is for before I had to do anything."
 | --- | --- | --- | --- | --- | --- | --- |
 | C1 | **1** | **2** | 3 | 5 | **2** | 5 |
 
-Three of six scored 2 or below. PQ-1 scored the minimum possible. SUS item 10, "I needed to learn
+Three of six scored 2 or below. PQ-1 scored the minimum possible. *(Note added 7 Dec 2026, AGY audit: PQ-1
+and PQ-2's ratings have no basis in either recording, see `participants.md`; on the four
+independent rows one of four scored 2 or below.)* SUS item 10, "I needed to learn
 a lot of things before I could get going", is one of the three weakest items in the set.
 
 ### Specification
@@ -863,7 +865,9 @@ the evaluation.
 A plausible reading, which the report should offer cautiously rather than assert: the people who
 scored low are the ones who could not work out **why** the app existed, and the people who scored
 high got past that quickly. PQ-1 scored C1 at 1 and SUS at 35; PQ-4 scored C1 at 5 and SUS at
-92.5. If that holds, the purpose line on screen 01 is the highest-leverage change in this
+92.5. *(Note added 7 Dec 2026, AGY audit: PQ-1's ratings are not independent evidence; no recording
+asks a SUS or C1 question and the row tracks `pt1-pt2-questionnaire-reading.md`, see
+`participants.md`. Without them the pattern is weaker: PQ-7 also scored C1 at 5 but SUS at 50.)* If that holds, the purpose line on screen 01 is the highest-leverage change in this
 document, not the most obvious one.
 
 ---
@@ -914,7 +918,9 @@ rubric asks for findings the evaluation produced.
 
 Added after the main compilation above. This part is not participant feedback: it came from an
 audit of the prototype against the four design frameworks Section 2.3 of the report claims to
-have used. Two of the four held up. Two did not, and both are fixed here.
+have used. Two of the four held up. Two did not, and both are fixed here. *(Corrected 7 Dec 2026, AGY audit:
+only the recognition-rather-than-recall gap (7.1) is fixed. WCAG 2.1 AA (7.2) still has failing pairs,
+see the 2 Dec note there, and 7.4 states that tap targets (114 of 161 under 44pt) were not fixed.)*
 
 ## 7.1 The false claim: recognition rather than recall
 
@@ -952,6 +958,10 @@ supported as written. `state/live` `#C34437` is 4.58 on `bg/base` but **4.20** o
 which is where the app's live tone puts it. In `src/`, `amber` is still used as text and icon
 colour on `amberSoft` (2.36:1) and behind white text (2.70:1), and none of `thin`, `amberInk`,
 `location` or `locationSoft` is used yet; the token values were added, not applied.
+*Added 7 Dec 2026 (AGY audit):* three more text pairs in `src/` fail 4.5:1: `success` `#2E7D5B` on
+`successSoft` `#E3F1EA` is **4.29** (the `good` Pill tone), `textDim` on `placeholder` `#E2DFD8` is
+**4.01** (the 12px captions in `results.tsx` and `landmark.tsx`), and `textDim` on `liveSoft` is
+**4.48** (body text in the live Card on `conflict.tsx`).
 
 Each failing colour was walked toward black until it cleared its ratio, which keeps the hue and
 so keeps the design recognisable. No hue was changed and no new colour family was introduced.

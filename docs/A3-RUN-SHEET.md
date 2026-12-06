@@ -34,6 +34,9 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
   the working file for v2. Links are in `PROJECT-LINKS.md`.
 - Participant codes agreed: PT-1 to PT-5 think-aloud, PQ-1 to PQ-5 questionnaire, PT-6 and PQ-6 spares, the 29 Oct
   session counted as PT-8 (earlier prototype, partial run). Allocation is in `evaluation/participants.md`.
+  *(Corrected 7 Dec 2026 (AGY audit): `evaluation/participants.md` has no allocation by recruiter, lists no
+  PT-6 or PQ-6 spares ("No PQ-6 exists"), and codes the 29 Oct session as PT-5, not PT-8; its "Code clash to
+  resolve" section records the two schemes.)*
 - Questionnaire built as a Google Form with a responses sheet (links in `PROJECT-LINKS.md`).
 - Task sheet, tester pack and assessor pack rewritten (T3 background scene, run cards, scoring sheet) and PDFs rebuilt.
 - Two think-aloud sessions recorded (PT-1, PT-2). Local transcripts are in `evaluation/sessions/`.
@@ -129,7 +132,8 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
 | **Dhiraj**   | Think-aloud PT-4, questionnaire distribution, SUS tallies, market comparison in the report         |
 | **Ashlesha** | Think-aloud PT-5, recruitment coordination, references and figures, peer-review reminders          |
 
-Recruiter allocation by code is in `evaluation/participants.md`.
+~~Recruiter allocation by code is in `evaluation/participants.md`.~~ *(Corrected 7 Dec 2026 (AGY audit): it is not;
+no file in this repository records which recruiter had which code.)*
 
 ---
 
