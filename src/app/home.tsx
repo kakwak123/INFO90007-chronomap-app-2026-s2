@@ -1,9 +1,9 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
-import { Avatar, Btn, Card, H, Label, NavBar, Pill, Screen, Tabs, Thumb } from '@/ui/kit';
+import { Avatar, Btn, Card, H, Label, NavBar, Pill, Rows, Screen, Tabs, Txt } from '@/ui/kit';
 import { EVENTS, REQUESTS, SESSIONS } from '@/ui/mock';
 import { C, R } from '@/ui/theme';
 
@@ -25,25 +25,25 @@ export default function Home() {
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
         <H>ChronoMap 3D</H>
         <View style={{ flex: 1 }} />
-        <Pressable onPress={() => router.push('/notifications')} hitSlop={10}>
+        <Pressable onPress={() => router.push('/notifications')} hitSlop={10} accessibilityRole="button" accessibilityLabel="Notifications" style={({ pressed }) => ({ opacity: pressed ? 0.5 : 1 })}>
           <Ionicons name="notifications-outline" size={22} color={C.text} />
         </Pressable>
-        <Pressable onPress={() => router.push('/about')} hitSlop={10}>
+        <Pressable onPress={() => router.push('/about')} hitSlop={10} accessibilityRole="button" accessibilityLabel="About ChronoMap 3D" style={({ pressed }) => ({ opacity: pressed ? 0.5 : 1 })}>
           <Ionicons name="information-circle-outline" size={22} color={C.text} />
         </Pressable>
       </View>
 
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: C.surface, borderWidth: 1, borderColor: C.border, borderRadius: R.sm + 2, paddingHorizontal: 14, height: 48 }}>
         <Ionicons name="search" size={18} color={C.textDim} />
-        <Text style={{ color: C.textDim, fontSize: 15 }}>Search landmarks…</Text>
+        <Txt style={{ color: C.textDim, fontSize: 15 }}>Search landmarks…</Txt>
       </View>
 
       {/* The crowd, made visible. This is the first thing the demo video shows. */}
       <Card tone="amber" style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-        <Ionicons name="people" size={26} color={C.amber} />
+        <Ionicons name="people" size={26} color={C.amberInk} />
         <View style={{ flex: 1 }}>
-          <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>3 people are here right now</Text>
-          <Text style={{ color: C.textDim, fontSize: 13, marginTop: 2 }}>2 of them want the bluestone arch captured</Text>
+          <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>3 people are here right now</Txt>
+          <Txt style={{ color: C.textDim, fontSize: 13, marginTop: 2 }}>2 of them want the bluestone arch captured</Txt>
         </View>
         <Btn label="Host" small onPress={() => toRules('/create')} />
       </Card>
@@ -53,20 +53,23 @@ export default function Home() {
       {tab === 'nearby' && (
         <>
           <Label>Live near you</Label>
-          {SESSIONS.map((x) => (
-            <Card key={x.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <Thumb />
-              <View style={{ flex: 1, gap: 2 }}>
-                <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{x.name}</Text>
-                <Text style={{ color: C.textDim, fontSize: 13 }}>{x.detail}</Text>
+          <Rows>
+            {SESSIONS.map((x) => (
+              <View key={x.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                <View style={{ flex: 1, gap: 4 }}>
+                  <Txt style={{ color: C.text, fontWeight: '700', fontSize: 16 }}>{x.name}</Txt>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                    <Pill text={x.tag} tone={x.tone} />
+                    <Txt style={{ color: C.textDim, fontSize: 13 }}>{x.detail}</Txt>
+                  </View>
+                </View>
+                <Btn label="Join" small variant="secondary" onPress={() => toRules('/rally')} />
               </View>
-              <Pill text={x.tag} tone={x.tone} />
-              <Btn label="Join" small variant="secondary" onPress={() => toRules('/rally')} />
-            </Card>
-          ))}
+            ))}
+          </Rows>
           <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Ionicons name="qr-code-outline" size={20} color={C.textDim} />
-            <Text style={{ color: C.textDim, fontSize: 13, flex: 1 }}>Have a 4-letter code or QR?</Text>
+            <Txt style={{ color: C.textDim, fontSize: 13, flex: 1 }}>Have a 4-letter code or QR?</Txt>
             <Btn label="Enter" small onPress={() => toRules('/rally')} />
           </Card>
         </>
@@ -77,41 +80,42 @@ export default function Home() {
           <View style={{ flexDirection: 'row', alignItems: 'center' }}>
             <Label>Places the community wants</Label>
             <View style={{ flex: 1 }} />
-            <Text style={{ color: C.textDim, fontSize: 12 }}>Nearest first</Text>
+            <Txt style={{ color: C.textDim, fontSize: 12 }}>Nearest first</Txt>
           </View>
+          <Rows>
           {REQUESTS.map((r) => (
-            <Card key={r.id} style={{ gap: 10 }}>
-              <Pressable onPress={() => router.push('/request-detail')} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-                <Thumb icon="location-outline" />
+            <View key={r.id} style={{ gap: 10 }}>
+              <Pressable onPress={() => router.push('/request-detail')} accessibilityRole="button" style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, opacity: pressed ? 0.6 : 1 })}>
                 <View style={{ flex: 1, gap: 2 }}>
-                  <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{r.name}</Text>
-                  <Text style={{ color: C.textDim, fontSize: 13 }}>{r.detail}</Text>
+                  <Txt style={{ color: C.text, fontWeight: '700', fontSize: 16 }}>{r.name}</Txt>
+                  <Txt style={{ color: C.textDim, fontSize: 13 }}>{r.detail}</Txt>
                 </View>
                 <Ionicons name="chevron-forward" size={18} color={C.textDim} />
               </Pressable>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                 <Pill text={r.needs} tone="accent" />
                 <Ionicons name="thumbs-up-outline" size={14} color={C.textDim} />
-                <Text style={{ color: C.textDim, fontSize: 12 }}>{r.votes} want this</Text>
+                <Txt style={{ color: C.textDim, fontSize: 12 }}>{r.votes} want this</Txt>
                 <View style={{ flex: 1 }} />
                 <Btn label="I'm in" small variant="secondary" />
               </View>
-            </Card>
+            </View>
           ))}
+          </Rows>
         </>
       )}
 
       {tab === 'events' && (
         <>
           <Label>Planned visits you can join</Label>
+          <Rows>
           {EVENTS.map((e) => (
-            <Card key={e.id} style={{ gap: 10 }}>
+            <View key={e.id} style={{ gap: 10 }}>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-                <Thumb icon="calendar-outline" />
                 <View style={{ flex: 1, gap: 2 }}>
-                  <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{e.name}</Text>
-                  <Text style={{ color: C.textDim, fontSize: 13 }}>{e.when}</Text>
-                  <Text style={{ color: C.textDim, fontSize: 13 }}>{e.who}</Text>
+                  <Txt style={{ color: C.text, fontWeight: '700', fontSize: 16 }}>{e.name}</Txt>
+                  <Txt style={{ color: C.textDim, fontSize: 13 }}>{e.when}</Txt>
+                  <Txt style={{ color: C.textDim, fontSize: 13 }}>{e.who}</Txt>
                 </View>
               </View>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
@@ -126,8 +130,9 @@ export default function Home() {
                 <View style={{ flex: 1 }} />
                 <Btn label="I'm in" small />
               </View>
-            </Card>
+            </View>
           ))}
+          </Rows>
           <Btn label="Plan a visit" icon="add" variant="secondary" onPress={() => toRules('/create')} />
         </>
       )}
