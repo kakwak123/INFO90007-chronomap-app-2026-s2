@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
-import { Avatar, Btn, Card, Label, Note, P, Screen } from '@/ui/kit';
+import { Avatar, Btn, Card, Label, Note, P, Screen, Txt } from '@/ui/kit';
 import { REPORT_REASONS } from '@/ui/mock';
 import { C, R } from '@/ui/theme';
 
@@ -22,8 +22,8 @@ export default function Report() {
       <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
         <Avatar initial="K" size={40} />
         <View style={{ flex: 1, gap: 2 }}>
-          <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>@kira</Text>
-          <Text style={{ color: C.textDim, fontSize: 12 }}>In this session · 2 captures total</Text>
+          <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>@kira</Txt>
+          <Txt style={{ color: C.textDim, fontSize: 12 }}>In this session · 2 captures total</Txt>
         </View>
       </Card>
 
@@ -50,7 +50,7 @@ export default function Report() {
               borderColor: on ? C.live : C.border,
             }}>
             <Ionicons name={r.icon} size={20} color={on ? C.live : C.textDim} />
-            <Text style={{ color: C.text, fontSize: 15, flex: 1 }}>{r.label}</Text>
+            <Txt style={{ color: C.text, fontSize: 15, flex: 1 }}>{r.label}</Txt>
             {on ? <Ionicons name="checkmark-circle" size={20} color={C.live} /> : null}
           </Pressable>
         );
