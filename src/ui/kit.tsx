@@ -101,7 +101,7 @@ export function Screen({
               hitSlop={12}
               accessibilityRole="button"
               accessibilityLabel="Go back"
-              style={(st: PressState) => [s.iconBtn, st.pressed && { backgroundColor: dark ? 'rgba(255,255,255,0.16)' : C.surfaceAlt }, ring(st)]}>
+              style={(st: PressState) => [s.iconBtn, (st.pressed || st.hovered) && { backgroundColor: dark ? 'rgba(255,255,255,0.16)' : C.surfaceAlt }, ring(st)]}>
               <Ionicons name="arrow-back" size={22} color={fg} />
             </Pressable>
           ) : (
@@ -494,7 +494,7 @@ export function NavBar({ active }: { active: number }) {
             onPress={() => router.push(n.href as '/home')}
             accessibilityRole="button"
             accessibilityState={{ selected: i === active }}
-            style={(st: PressState) => [{ flex: 1, alignItems: 'center', gap: 4, paddingTop: 9 }, st.pressed && { backgroundColor: C.surfaceAlt }, ring(st)]}>
+            style={(st: PressState) => [{ flex: 1, alignItems: 'center', gap: 4, paddingTop: 9 }, (st.pressed || st.hovered) && { backgroundColor: C.surfaceAlt }, ring(st)]}>
             <View style={{ position: 'absolute', top: 0, width: 28, height: 2, backgroundColor: i === active ? C.ink : 'transparent' }} />
             <Ionicons name={n.icon} size={22} color={col} />
             <Txt style={{ color: col, fontSize: 12, fontWeight: i === active ? '700' : '400' }}>{n.label}</Txt>
