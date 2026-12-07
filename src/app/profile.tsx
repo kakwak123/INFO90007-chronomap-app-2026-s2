@@ -1,9 +1,8 @@
-import { Ionicons } from '@expo/vector-icons';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Avatar, H, Label, NavBar, Note, Pill, Screen, Stat } from '@/ui/kit';
+import { Avatar, H, Label, ModelStage, NavBar, Note, Pill, Screen, Stat, Txt } from '@/ui/kit';
 import { BADGES, SOUVENIRS } from '@/ui/mock';
-import { C, R } from '@/ui/theme';
+import { C } from '@/ui/theme';
 
 /**
  * A2 feedback, verbatim: "So there's a profile for users? The final iteration should contain
@@ -49,11 +48,9 @@ export default function Profile() {
       <View style={{ flexDirection: 'row', gap: 10 }}>
         {SOUVENIRS.map((s) => (
           <View key={s.name} style={{ flex: 1, gap: 6 }}>
-            <View style={{ height: 86, borderRadius: R.sm + 2, backgroundColor: C.placeholder, alignItems: 'center', justifyContent: 'center' }}>
-              <Ionicons name="cube-outline" size={32} color={C.textDim} />
-            </View>
-            <Text style={{ color: C.text, fontSize: 12, fontWeight: '600' }}>{s.name}</Text>
-            <Text style={{ color: C.textDim, fontSize: 12 }}>{s.cond}</Text>
+            <ModelStage height={96} />
+            <Txt style={{ color: C.text, fontSize: 13, lineHeight: 17, fontWeight: '700' }}>{s.name}</Txt>
+            <Txt style={{ color: C.textDim, fontSize: 13 }}>{s.cond}</Txt>
           </View>
         ))}
       </View>

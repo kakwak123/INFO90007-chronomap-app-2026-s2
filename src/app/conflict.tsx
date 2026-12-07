@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Btn, Card, P, Pill, Screen, type IconName, type Tone } from '@/ui/kit';
+import { Btn, Card, type IconName, P, Pill, Screen, type Tone, Txt } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
 /**
@@ -51,10 +51,10 @@ export default function Conflict() {
       <Card tone="live" style={{ flexDirection: 'row', gap: 12 }}>
         <Ionicons name="warning" size={24} color={C.live} />
         <View style={{ flex: 1, gap: 3 }}>
-          <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>Another group is already capturing here</Text>
-          <Text style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>
+          <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>Another group is already capturing here</Txt>
+          <Txt style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>
             @kira opened a session 2 minutes ago for the same facade, in the same light.
-          </Text>
+          </Txt>
         </View>
       </Card>
 
@@ -65,12 +65,12 @@ export default function Conflict() {
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Ionicons name={o.icon} size={20} color={C.ink} />
             <View style={{ flex: 1, gap: 1 }}>
-              <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{o.title}</Text>
-              <Text style={{ color: C.textDim, fontSize: 12 }}>{o.sub}</Text>
+              <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{o.title}</Txt>
+              <Txt style={{ color: C.textDim, fontSize: 12 }}>{o.sub}</Txt>
             </View>
             <Pill text={o.tag} tone={o.tone} />
           </View>
-          <Text style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>{o.body}</Text>
+          <Txt style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>{o.body}</Txt>
         </Card>
       ))}
     </Screen>

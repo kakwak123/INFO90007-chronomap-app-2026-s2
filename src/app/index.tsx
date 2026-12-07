@@ -1,10 +1,10 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Btn, H, P, Screen } from '@/ui/kit';
-import { C, R } from '@/ui/theme';
+import { Btn, H, P, Screen, Txt } from '@/ui/kit';
+import { C } from '@/ui/theme';
 
 const STEPS = [
   {
@@ -39,18 +39,19 @@ export default function Welcome() {
       scroll={false}
       right={<Btn label="Skip" variant="ghost" small onPress={() => router.replace('/home')} />}
       footer={<Btn label={last ? 'Get started' : 'Next'} onPress={() => (last ? router.replace('/home') : setI(i + 1))} />}>
-      <Text style={{ color: C.textDim, fontWeight: '700', letterSpacing: 1, fontSize: 11 }}>HOW CHRONOMAP WORKS</Text>
-      <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', gap: 20 }}>
-        <View style={{ width: '100%', height: 240, borderRadius: R.lg + 2, backgroundColor: C.inkSoft, alignItems: 'center', justifyContent: 'center' }}>
-          <Ionicons name={step.icon} size={92} color={C.ink} />
-        </View>
-        <H style={{ textAlign: 'center' }}>{step.title}</H>
-        <P style={{ textAlign: 'center' }}>{step.body}</P>
-        <View style={{ flexDirection: 'row', gap: 8 }}>
-          {STEPS.map((_, k) => (
-            <View key={k} style={{ width: k === i ? 24 : 8, height: 8, borderRadius: 4, backgroundColor: k === i ? C.ink : C.borderStrong }} />
-          ))}
-        </View>
+      {/* Four steps in order, so the progress is a ruled track rather than carousel dots. */}
+      <View style={{ flexDirection: 'row', gap: 6 }}>
+        {STEPS.map((_, k) => (
+          <View key={k} style={{ flex: 1, height: 3, borderRadius: 2, backgroundColor: k <= i ? C.ink : C.placeholder }} />
+        ))}
+      </View>
+      <View style={{ flex: 1, justifyContent: 'flex-end', gap: 14, paddingBottom: 28 }}>
+        <Ionicons name={step.icon} size={56} color={C.ink} />
+        <Txt style={{ color: C.textDim, fontWeight: '700', fontSize: 14, marginTop: 10 }}>
+          How ChronoMap works, step {i + 1} of {STEPS.length}
+        </Txt>
+        <H style={{ fontSize: 36, lineHeight: 40, letterSpacing: -0.5 }}>{step.title}</H>
+        <P style={{ fontSize: 17, lineHeight: 26 }}>{step.body}</P>
       </View>
     </Screen>
   );

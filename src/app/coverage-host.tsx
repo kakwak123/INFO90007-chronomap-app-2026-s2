@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
-import { Avatar, Btn, Card, Label, Radar, Screen, Stat } from '@/ui/kit';
+import { Avatar, Btn, Label, Radar, Rows, Screen, Stat, Txt } from '@/ui/kit';
 import { HOST_DOTS, HOST_PEOPLE, NUDGES } from '@/ui/mock';
 import { C, R } from '@/ui/theme';
 
@@ -16,8 +16,8 @@ export default function CoverageHost() {
         <>
           <Pressable
             style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10, height: 52, borderRadius: R.md, backgroundColor: C.amber }}>
-            <Ionicons name="mic" size={20} color={C.onInk} />
-            <Text style={{ color: C.onInk, fontSize: 16, fontWeight: '700' }}>Hold to talk to all 4</Text>
+            <Ionicons name="mic" size={20} color={C.text} />
+            <Txt style={{ color: C.text, fontSize: 16, fontWeight: '700' }}>Hold to talk to all 4</Txt>
           </Pressable>
           <Btn label="End window early" variant="secondary" onPress={() => router.replace('/processing')} />
         </>
@@ -33,16 +33,18 @@ export default function CoverageHost() {
       </View>
 
       <Label>Needs a nudge</Label>
+      <Rows>
       {NUDGES.map((n) => (
-        <Card key={n.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10 }}>
+        <View key={n.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
           <Avatar initial={n.initial} size={30} />
           <View style={{ flex: 1, gap: 1 }}>
-            <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{n.handle}</Text>
-            <Text style={{ color: C.textDim, fontSize: 12 }}>{n.detail}</Text>
+            <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{n.handle}</Txt>
+            <Txt style={{ color: C.textDim, fontSize: 12 }}>{n.detail}</Txt>
           </View>
           <Btn label={n.action} small />
-        </Card>
+        </View>
       ))}
+      </Rows>
     </Screen>
   );
 }

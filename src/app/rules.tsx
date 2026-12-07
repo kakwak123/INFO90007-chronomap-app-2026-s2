@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router, useLocalSearchParams } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Btn, Note, P, Screen } from '@/ui/kit';
+import { Btn, Note, P, Screen, Txt } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
 export default function Rules() {
@@ -30,7 +30,7 @@ export default function Rules() {
       </Note>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
         <Ionicons name="checkbox" size={24} color={C.ink} />
-        <Text style={{ color: C.text, flex: 1, fontSize: 14 }}>I have read and agree to the community rules.</Text>
+        <Txt style={{ color: C.text, flex: 1, fontSize: 14 }}>I have read and agree to the community rules.</Txt>
       </View>
     </Screen>
   );
