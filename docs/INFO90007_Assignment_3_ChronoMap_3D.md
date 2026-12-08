@@ -189,7 +189,7 @@ This extends Table 1 of Assignment 2 with heuristics the new screens address.
 > this repository. Struck-through text was never true here. The app in `src/app` is a visual-only
 > click-through of the Figma screens with hardcoded data, no device features and no tests.
 
-The prototype also exists as a runnable mobile app in this repository, so the interactions in the Figma prototype are exercised in code.
+The prototype also exists as a runnable mobile app in this repository, so the interactions in the Figma prototype are exercised in code. *(Corrected 7 Dec 2026 (AGY audit): not as written. Most controls in `src/app` are static: the share toggles, the report options, the create-session fields and the rules checkbox do not respond, and the location is still Royal Melbourne Hospital rather than the clock tower. Beyond navigation, only the onboarding steps, the home tabs and the participant picker on `coverage.tsx` hold any state.)*
 
 ### 6.1 Stack
 
@@ -215,7 +215,7 @@ The prototype also exists as a runnable mobile app in this repository, so the in
 We want to be clear about the boundary between prototype and product:
 
 - **Reconstruction is ~~stubbed~~ not implemented.** ~~Upload and model generation drive the processing screen but~~ Nothing is sent anywhere and no 3D model is produced. ~~A real pipeline (storage, structure-from-motion, or Gaussian splatting) would implement the same interface.~~ *(Corrected 6 Dec 2026 (AGY audit): there is no upload or reconstruction code and no interface to implement. `src/app/processing.tsx` is a static screen: a hardcoded step list, a progress bar fixed at 62% and a button to `/results`.)*
-- **Other participants are simulated.** Demo sessions and peers let one device walk through the whole flow.
+- **Other participants are ~~simulated~~ shown as fixed mock data.** ~~Demo sessions and peers let one device walk through the whole flow.~~ *(Corrected 7 Dec 2026 (AGY audit): nothing is simulated. `src/app/rally.tsx` shows a fixed 2 of 4 from `src/ui/mock.ts` and its Start capture button is hardcoded `disabled`, so the natural path stops at the rally; Share rally link leads to `share.tsx`, whose Copy link has no handler. Briefing, capture, processing and results are reachable only from the screen index in `about.tsx`.)*
 - ~~**A demo-location switch** places the user about 120 m from a landmark so sessions appear without travelling.~~
 - **Voice and social posting are designed in Figma** but are not connected to real services in the app.
 

@@ -13,7 +13,12 @@ PT-6 is his spare) and must be recoded before the report uses them.** Think-alou
 transcripts. PQ-1 and PQ-2 are excluded as not independent (see `questionnaire-results.md`). The transcripts are machine-made
 and not yet checked against the audio. Severity and decisions are proposals for the team to agree.
 F2 and F8 are fixes to the prototype made before or during testing: write them up under "changes made", not as problems users
-found about the design.
+found about the design. *(Corrected 7 Dec 2026 (AGY audit): F2 was not fixed during testing; its "Change made in v2" is still
+unfilled and `v2-screen-spec.md` (1 Nov) says the chips were added to `14 v2` only, not to `15`. F8 was fixed after PT-8, who
+hit it on 29 Oct and is counted as a session, so it was not "before the sessions". Also stale against
+`figma-state-of-record.md` (1 Nov): F1 and F2 have `01 v2` and `14 v2`, F10's report icon was changed on 18 and 22, and F12's
+scroll check was measured and deliberately left unchanged. The evidence matrix below has no PQ-7 column; PQ-7 supports no
+problem row, only the positive row.)*
 
 | ID | Problem (one sentence, specific) | Screen # | Task | Evidence (quote or what was observed) | Participants (codes) | Severity | Heuristic (Nielsen # / community card) | Decision and reason | Change made in v2 | Before/after figure |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
@@ -24,7 +29,7 @@ found about the design.
 | F5 | Sharing was unclear: who receives it, and where the exact-location control is | 18, 20 | T4 | PT-1: "share the model to who, when and how". PT-2: "What model?" | PT-1, PT-2 | 3 | #6 Recognition rather than recall | Fix: location toggle and shared end states; retest | Location toggle and shared state added. *Corrected 2 Dec 2026 (AGY audit): this said "20b, 20c, 20d added"; `evaluation/figma-state-of-record.md` (1 Nov, checked in the live file) says screens 20b, 20c and 20d do not exist under those names; the share states are on `20 Share exhibit` and the `Share panel` component* | `[FILL]` |
 | F6 | The radar and the position wording are hard to read: people did not know which dot was theirs or where to go | 11, 14, 15 | T2, T3 | PT-2: "several dots... I had no context". PT3d: guessed the transparent icon was theirs and missed the instruction with the arrow. PT4d: guessed the wrong spot even after reading north east. PQ-5: unsure where they were | PT-1, PT-2, PT3d, PT4d, PQ-5 | 3 | #2 Match with the real world; #6 Recognition rather than recall | Open (team decision): mark "you" clearly and add a legend. *Note added 6 Dec 2026 (AGY audit): `figma-state-of-record.md` (1 Nov, checked in the live file) says F6 is fixed on `11` and `14 v2`; this row is stale.* | `[FILL]` | `[FILL]` |
 | F7 | Reluctance to join strangers: safety worries, wanting anonymity, no clear benefit | 07, 08 | Debrief | PT-1: "not even paid". PT-2: "some safety hazards". PT3d: would join only if anonymous. PT4d: friends, strangers only if safety is reassuring. PQ-5: not comfortable sharing location or microphone. PQ-4: needs reassurance on tracking | PT-8, PT-1, PT-2, PT3d, PT4d, PQ-4, PQ-5 | 2 | Community heuristics: trust and safety | Defer: a risk to the concept. Discuss it in the Discussion and show the safety screens | none | none |
-| F8 | "Station" collided with a railway station name, so a landmark was named instead of a position | 10, 11 | T2 | PT-8: "[Flinders] street station is where I am" | PT-8 | 3 | #2 Match with the real world | Fix: renamed position, before the sessions | "station" became "position" | `[FILL]` |
+| F8 | "Station" collided with a railway station name, so a landmark was named instead of a position | 10, 11 | T2 | PT-8: "[Flinders] street station is where I am" | PT-8 | 3 | #2 Match with the real world | Fix: renamed position, before the sessions (corrected 7 Dec 2026, AGY audit: after PT-8, who hit it on 29 Oct) | "station" became "position" | `[FILL]` |
 | F9 | For an already captured landmark, sharing a model and requesting a new capture look alike | 22 | none | PT-8: "that doesn't make sense because I need to capture it right" | PT-8 | 2 | #4 Consistency and standards | Defer: not on a task path, seen once. *Note added 6 Dec 2026 (AGY audit): `figma-state-of-record.md` (1 Nov) says screen 22 already has Share as primary and Request a recapture as secondary, so F9 was fixed; this row is stale.* | none | none |
 | F10 | Reporting a person is hard to find or misread: people used the general report page instead of the person-specific one, did not know how to report a stranger, and took the flag icon for a bookmark | 14, 14a, 23, 26 | T5 | PT3d and PT4d used the general report flow. PT4d: how do you report someone you do not know by name. PQ-4: the flag icon was taken for a bookmark | PT3d, PT4d, PQ-4 | 3 | #4 Consistency and standards; #6 Recognition rather than recall; #3 User control and freedom | Open (team decision): point the flag in the call to the person-specific flow and label it "Report" | `[FILL]` | `[FILL]` |
 | F11 | It is unclear whether the microphone is on or off | 13, 14 | T3 | PT3d: confused whether their microphone was on | PT3d | 2 | #1 Visibility of system status | Open: show the mic state clearly | `[FILL]` | `[FILL]` |
@@ -36,7 +41,7 @@ found about the design.
 ### Positive and mixed evidence (not problems)
 
 - The badge was welcomed: PT4d had a happy reaction to the Golden hour badge; PQ-3 said the app seems fun; C6 (badge as motivation) is the highest questionnaire item, mean 4.25 on the four independent rows (corrected 6 Dec 2026 (AGY audit): this said 4.3, which is the mean without PQ-7).
-- Quick replies are preferred with strangers and voice with people they know (PT-2, PT3d, PT4d, and PT-8), which supports the one-tap design.
+- Quick replies are preferred with strangers and voice with people they know (PT-2, PT3d, PT4d, and PT-8), which supports the one-tap design. *(Corrected 7 Dec 2026 (AGY audit): PT4d's notes in `think-aloud-notes.md` say only "voice channel with people I know, hesitant with strangers" and do not mention quick replies or tapping, so PT4d does not support a tap preference; `v2-changes.md` also leaves PT4 out.)*
 
 ## Evidence matrix: problem by participant
 
@@ -95,6 +100,6 @@ half to even, which turned 66.25 into 66.2, 4.25 into 4.2 and 2.25 into 2.2 but 
 | Reporting is confusing | PQ-4: the flag icon was taken for a bookmark | PQ-4, PT3d, PT4d | F10 |
 | Radar and position unclear | PT4d: guessed the wrong spot after reading north east | PT-2, PT3d, PT4d, PQ-5 | F6 |
 | Safety, anonymity and strangers | PQ-5: "not comfortable... sharing my location or turning on my microphone" | PT-8, PT-1, PT-2, PT3d, PT4d, PQ-4, PQ-5 | F7 |
-| Prefer a tap to speaking with strangers | PT3d: quick replies with strangers, voice only with familiar people | PT-8, PT-2, PT3d, PT4d | supports the one-tap design |
+| Prefer a tap to speaking with strangers | PT3d: quick replies with strangers, voice only with familiar people | PT-8, PT-2, PT3d, ~~PT4d~~ (corrected 7 Dec 2026, AGY audit: PT4d never mentions quick replies) | supports the one-tap design |
 | Too busy, too many buttons | PT-8: "there's too many buttons" | PT-8 | F3 |
 | Positive reaction to the badge and app | PT4d: surprised and happy at the badge; PQ-3: "The app seems fun to use"; PQ-7: "Nothing really confused me" | PT4d, PQ-3, PQ-7 | strength |

@@ -400,7 +400,9 @@ C1 is "I understood what ChronoMap 3D is for before I had to do anything."
 | --- | --- | --- | --- | --- | --- | --- |
 | C1 | **1** | **2** | 3 | 5 | **2** | 5 |
 
-Three of six scored 2 or below. PQ-1 scored the minimum possible. SUS item 10, "I needed to learn
+Three of six scored 2 or below. PQ-1 scored the minimum possible. *(Note added 7 Dec 2026, AGY audit: PQ-1
+and PQ-2's ratings have no basis in either recording, see `participants.md`; on the four
+independent rows one of four scored 2 or below.)* SUS item 10, "I needed to learn
 a lot of things before I could get going", is one of the three weakest items in the set.
 
 ### Specification
@@ -863,7 +865,9 @@ the evaluation.
 A plausible reading, which the report should offer cautiously rather than assert: the people who
 scored low are the ones who could not work out **why** the app existed, and the people who scored
 high got past that quickly. PQ-1 scored C1 at 1 and SUS at 35; PQ-4 scored C1 at 5 and SUS at
-92.5. If that holds, the purpose line on screen 01 is the highest-leverage change in this
+92.5. *(Note added 7 Dec 2026, AGY audit: PQ-1's ratings are not independent evidence; no recording
+asks a SUS or C1 question and the row tracks `pt1-pt2-questionnaire-reading.md`, see
+`participants.md`. Without them the pattern is weaker: PQ-7 also scored C1 at 5 but SUS at 50.)* If that holds, the purpose line on screen 01 is the highest-leverage change in this
 document, not the most obvious one.
 
 ---
@@ -914,7 +918,9 @@ rubric asks for findings the evaluation produced.
 
 Added after the main compilation above. This part is not participant feedback: it came from an
 audit of the prototype against the four design frameworks Section 2.3 of the report claims to
-have used. Two of the four held up. Two did not, and both are fixed here.
+have used. Two of the four held up. Two did not, and both are fixed here. *(Corrected 7 Dec 2026, AGY audit:
+only the recognition-rather-than-recall gap (7.1) is fixed. WCAG 2.1 AA (7.2) still has failing pairs,
+see the 2 Dec note there, and 7.4 states that tap targets (114 of 161 under 44pt) were not fixed.)*
 
 ## 7.1 The false claim: recognition rather than recall
 
@@ -952,6 +958,19 @@ supported as written. `state/live` `#C34437` is 4.58 on `bg/base` but **4.20** o
 which is where the app's live tone puts it. In `src/`, `amber` is still used as text and icon
 colour on `amberSoft` (2.36:1) and behind white text (2.70:1), and none of `thin`, `amberInk`,
 `location` or `locationSoft` is used yet; the token values were added, not applied.
+*Updated 9 Dec 2026 (AGY audit, rechecked against `main` at `bb787b5`, after PR #7):* the `src/`
+sentences of the 2 Dec note no longer hold in full. `amberInk` is now used (the `accent` tone, the
+amber `Thumb`, the amber `Btn` pressed state, and icons on `briefing.tsx`, `home.tsx`,
+`landmark.tsx`, `notifications.tsx` and `station.tsx`), `location` draws the focus ring in
+`kit.tsx`, and the amber pairs are fixed: `amberInk` on `amberSoft` is **4.84** and the amber `Btn`,
+amber `Avatar`, `capture.tsx` and `coverage-host.tsx` put `text` `#15171C` on `amber` (**6.65**)
+instead of white. `Note` and `Tabs` no longer sit on `surfaceAlt`. Only `thin` and `locationSoft`
+remain unused. The text pairs in `src/` that still fail 4.5:1 are: `success` `#2E7D5B` on
+`successSoft` `#E3F1EA`, **4.29** (the `good` Pill tone); `live` on `liveSoft`, **4.20** (the `live`
+Pill tone); `textDim` on `liveSoft`, **4.48** (body text in the live Card on `conflict.tsx`); and
+`textDim` on `surfaceAlt`, **4.48** (the disabled `Btn`, and the ghost `Btn` while pressed).
+`textDim` on `placeholder` `#E2DFD8` (4.01) now appears only as icon colour, where the 3:1 non-text
+threshold applies.
 
 Each failing colour was walked toward black until it cleared its ratio, which keeps the hue and
 so keeps the design recognisable. No hue was changed and no new colour family was introduced.
@@ -985,7 +1004,11 @@ The token's description in Figma says so, so the next person does not have to re
 cannot show. It is not true of the Expo app: in `src/`, `amber` sits behind white text (2.70:1,
 the amber `Btn`, `Avatar`, `capture.tsx` and `coverage-host.tsx`) and is used as text and icon
 colour on `amberSoft` (2.36:1) and on light grounds, and `amberInk` is not used. See the 2 Dec
-note above.*
+note above.* *Updated 9 Dec 2026: on `main` at `bb787b5` this is out of date. The app now follows
+the paragraph for text: `amber` sits behind dark `text` (6.65:1) and `amberInk` is used where
+amber has to be read. `amber` is still a meaningful non-text fill in three places (the Radar "me"
+dot, the `Bar` on `landmark.tsx` and the Host `LegendDot` on `briefing.tsx`), where it is 2.70:1
+on `surface` and 2.47:1 on `bg`, below 3:1. See the 9 Dec note in 7.2.*
 
 ## 7.3 Both sides of the mirror
 
