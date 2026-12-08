@@ -32,9 +32,8 @@ export const C = {
   // exactly where the first thing built with it landed. Darkening `amber` itself was rejected
   // because it is the brand colour and appears on every screen.
   //
-  // Not yet true of the code (noted 2 Dec 2026): kit.tsx still draws amber text and icons on
-  // `amberSoft` (2.36:1, the accent tone and amber Thumb) and white on `amber` (2.70:1, the amber
-  // Btn, Avatar and the capture screen). `amberInk`, `thin`, `location` and `locationSoft` are
+  // Checked 9 Dec 2026: the accent tone and amber Thumb draw this on `amberSoft` (4.84:1), and
+  // the amber Btn, Avatar and capture screen put `text` on `amber`. `thin` and `locationSoft` are
   // defined here but not used anywhere in `src/` yet.
   amberInk: '#955B1E',
 

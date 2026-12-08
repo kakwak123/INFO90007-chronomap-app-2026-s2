@@ -132,8 +132,11 @@ Overleaf (see `../latex/README.md`); `INFO90007_Assignment_3_Report.md` is a dra
 | **Dhiraj**   | Think-aloud PT-4, questionnaire distribution, SUS tallies, market comparison in the report         |
 | **Ashlesha** | Think-aloud PT-5, recruitment coordination, references and figures, peer-review reminders          |
 
-~~Recruiter allocation by code is in `evaluation/participants.md`.~~ *(Corrected 7 Dec 2026 (AGY audit): it is not;
-no file in this repository records which recruiter had which code.)*
+~~Recruiter allocation by code is in `evaluation/participants.md`.~~ *(Corrected 7 Dec 2026 (AGY audit), narrowed 9 Dec
+2026: `evaluation/participants.md` does not record recruiter allocation. The planned allocation is in section 3 of this
+run sheet and in the "Sessions at a glance" table of `evaluation/think-aloud-notes.md` (see also
+`evaluation/findings-log.md`), but the questionnaire response sheet records no recruiter for any PQ row, as
+`evaluation/teammate-records.md` notes, so which recruiter actually produced each PQ response is not recorded.)*
 
 ---
 

@@ -958,10 +958,19 @@ supported as written. `state/live` `#C34437` is 4.58 on `bg/base` but **4.20** o
 which is where the app's live tone puts it. In `src/`, `amber` is still used as text and icon
 colour on `amberSoft` (2.36:1) and behind white text (2.70:1), and none of `thin`, `amberInk`,
 `location` or `locationSoft` is used yet; the token values were added, not applied.
-*Added 7 Dec 2026 (AGY audit):* three more text pairs in `src/` fail 4.5:1: `success` `#2E7D5B` on
-`successSoft` `#E3F1EA` is **4.29** (the `good` Pill tone), `textDim` on `placeholder` `#E2DFD8` is
-**4.01** (the 12px captions in `results.tsx` and `landmark.tsx`), and `textDim` on `liveSoft` is
-**4.48** (body text in the live Card on `conflict.tsx`).
+*Updated 9 Dec 2026 (AGY audit, rechecked against `main` at `bb787b5`, after PR #7):* the `src/`
+sentences of the 2 Dec note no longer hold in full. `amberInk` is now used (the `accent` tone, the
+amber `Thumb`, the amber `Btn` pressed state, and icons on `briefing.tsx`, `home.tsx`,
+`landmark.tsx`, `notifications.tsx` and `station.tsx`), `location` draws the focus ring in
+`kit.tsx`, and the amber pairs are fixed: `amberInk` on `amberSoft` is **4.84** and the amber `Btn`,
+amber `Avatar`, `capture.tsx` and `coverage-host.tsx` put `text` `#15171C` on `amber` (**6.65**)
+instead of white. `Note` and `Tabs` no longer sit on `surfaceAlt`. Only `thin` and `locationSoft`
+remain unused. The text pairs in `src/` that still fail 4.5:1 are: `success` `#2E7D5B` on
+`successSoft` `#E3F1EA`, **4.29** (the `good` Pill tone); `live` on `liveSoft`, **4.20** (the `live`
+Pill tone); `textDim` on `liveSoft`, **4.48** (body text in the live Card on `conflict.tsx`); and
+`textDim` on `surfaceAlt`, **4.48** (the disabled `Btn`, and the ghost `Btn` while pressed).
+`textDim` on `placeholder` `#E2DFD8` (4.01) now appears only as icon colour, where the 3:1 non-text
+threshold applies.
 
 Each failing colour was walked toward black until it cleared its ratio, which keeps the hue and
 so keeps the design recognisable. No hue was changed and no new colour family was introduced.
@@ -995,7 +1004,11 @@ The token's description in Figma says so, so the next person does not have to re
 cannot show. It is not true of the Expo app: in `src/`, `amber` sits behind white text (2.70:1,
 the amber `Btn`, `Avatar`, `capture.tsx` and `coverage-host.tsx`) and is used as text and icon
 colour on `amberSoft` (2.36:1) and on light grounds, and `amberInk` is not used. See the 2 Dec
-note above.*
+note above.* *Updated 9 Dec 2026: on `main` at `bb787b5` this is out of date. The app now follows
+the paragraph for text: `amber` sits behind dark `text` (6.65:1) and `amberInk` is used where
+amber has to be read. `amber` is still a meaningful non-text fill in three places (the Radar "me"
+dot, the `Bar` on `landmark.tsx` and the Host `LegendDot` on `briefing.tsx`), where it is 2.70:1
+on `surface` and 2.47:1 on `bg`, below 3:1. See the 9 Dec note in 7.2.*
 
 ## 7.3 Both sides of the mirror
 
