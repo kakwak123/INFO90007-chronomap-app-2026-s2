@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Avatar, Btn, Card, Label, LegendDot, Pill, Radar, Screen } from '@/ui/kit';
+import { Avatar, Btn, Card, Label, LegendDot, Pill, Radar, Rows, Screen, Txt } from '@/ui/kit';
 import { HOST_DOTS, HOST_PEOPLE, STATIONS } from '@/ui/mock';
 import { C } from '@/ui/theme';
 
@@ -22,8 +22,8 @@ export default function Briefing() {
         </>
       }>
       <Card tone="amber" style={{ flexDirection: 'row', gap: 10, alignItems: 'center' }}>
-        <Ionicons name="radio-outline" size={20} color={C.amber} />
-        <Text style={{ color: C.text, fontSize: 13, flex: 1 }}>Tap a thin sector, then a person, to post them there.</Text>
+        <Ionicons name="radio-outline" size={20} color={C.amberInk} />
+        <Txt style={{ color: C.text, fontSize: 13, flex: 1 }}>Tap a thin sector, then a person, to post them there.</Txt>
       </Card>
 
       <View style={{ alignItems: 'center' }}>
@@ -37,14 +37,16 @@ export default function Briefing() {
       </View>
 
       <Label>Stations</Label>
+      <Rows>
       {STATIONS.map((p) => (
-        <Card key={p.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10 }}>
+        <View key={p.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
           <Avatar initial={p.initial} size={30} tone={p.host ? 'amber' : p.you ? 'filled' : 'default'} />
-          <Text style={{ color: C.text, fontWeight: '700', fontSize: 15, flex: 1 }}>{p.handle}</Text>
+          <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15, flex: 1 }}>{p.handle}</Txt>
           <Pill text={p.station} tone={p.tone} />
           <Ionicons name="chevron-forward" size={18} color={C.textDim} />
-        </Card>
+        </View>
       ))}
+      </Rows>
     </Screen>
   );
 }

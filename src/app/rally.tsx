@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Avatar, Bar, Btn, Card, Label, Pill, Screen } from '@/ui/kit';
+import { Avatar, Bar, Btn, Label, Pill, Rows, Screen, Txt } from '@/ui/kit';
 import { ON_SITE, ON_THE_WAY } from '@/ui/mock';
 import { C, R } from '@/ui/theme';
 
@@ -25,49 +25,56 @@ export default function Rally() {
           <Btn label="Share rally link" icon="share-outline" variant="secondary" onPress={() => router.push('/share')} />
         </>
       }>
-      <Card style={{ gap: 10 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-          <Text style={{ color: C.text, fontSize: 30, fontWeight: '800', letterSpacing: -0.6 }}>
+      {/* The count is the whole screen: everything else explains it or waits on it. */}
+      <View style={{ gap: 10, paddingTop: 4 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+          <Txt style={{ color: C.text, fontSize: 56, lineHeight: 58, fontWeight: '800', letterSpacing: -1.5 }}>
             {onSite} of {needed}
-          </Text>
-          <Text style={{ color: C.textDim, fontSize: 15 }}>on site</Text>
+          </Txt>
+          <Txt style={{ color: C.textDim, fontSize: 17, paddingBottom: 8 }}>on site</Txt>
           <View style={{ flex: 1 }} />
-          <Pill text="Expires 12:04" tone="live" />
+          <View style={{ paddingBottom: 10 }}>
+            <Pill text="Expires 12:04" tone="live" />
+          </View>
         </View>
         <Bar pct={onSite / needed} />
-        <Text style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>
+        <Txt style={{ color: C.textDim, fontSize: 14, lineHeight: 20 }}>
           Capture begins when {needed} people are inside the radius. Nobody is on a clock until then.
-        </Text>
-      </Card>
+        </Txt>
+      </View>
 
-      <View style={{ height: 96, borderRadius: R.lg - 2, backgroundColor: C.inkSoft, alignItems: 'center', justifyContent: 'center', gap: 6 }}>
-        <Ionicons name="location" size={30} color={C.ink} />
-        <Text style={{ color: C.ink, fontSize: 12, fontWeight: '600' }}>Everyone must be inside an 80 m radius</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: C.inkSoft, borderRadius: R.sm + 2, paddingHorizontal: 12, paddingVertical: 10 }}>
+        <Ionicons name="location" size={18} color={C.ink} />
+        <Txt style={{ color: C.ink, fontSize: 14, fontWeight: '600', flex: 1 }}>Everyone must be inside an 80 m radius</Txt>
       </View>
 
       <Label>On site · ready</Label>
-      {ON_SITE.map((p) => (
-        <Card key={p.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-          <Avatar initial={p.initial} size={34} tone={p.host ? 'amber' : 'filled'} />
-          <View style={{ flex: 1, gap: 2 }}>
-            <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{p.handle}</Text>
-            <Text style={{ color: C.textDim, fontSize: 13 }}>{p.detail}</Text>
+      <Rows>
+        {ON_SITE.map((p) => (
+          <View key={p.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Avatar initial={p.initial} size={34} tone={p.host ? 'amber' : 'filled'} />
+            <View style={{ flex: 1, gap: 2 }}>
+              <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{p.handle}</Txt>
+              <Txt style={{ color: C.textDim, fontSize: 13 }}>{p.detail}</Txt>
+            </View>
+            <Ionicons name="checkmark-circle" size={22} color={C.success} />
           </View>
-          <Ionicons name="checkmark-circle" size={22} color={C.success} />
-        </Card>
-      ))}
+        ))}
+      </Rows>
 
       <Label>On the way</Label>
-      {ON_THE_WAY.map((p) => (
-        <Card key={p.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, opacity: 0.65 }}>
-          <Avatar initial={p.initial} size={34} />
-          <View style={{ flex: 1, gap: 2 }}>
-            <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{p.handle}</Text>
-            <Text style={{ color: C.textDim, fontSize: 13 }}>{p.detail}</Text>
+      <Rows style={{ backgroundColor: 'transparent', borderStyle: 'dashed', borderColor: C.borderStrong }}>
+        {ON_THE_WAY.map((p) => (
+          <View key={p.handle} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Avatar initial={p.initial} size={34} />
+            <View style={{ flex: 1, gap: 2 }}>
+              <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{p.handle}</Txt>
+              <Txt style={{ color: C.textDim, fontSize: 13 }}>{p.detail}</Txt>
+            </View>
+            <Ionicons name="walk-outline" size={22} color={C.textDim} />
           </View>
-          <Ionicons name="walk-outline" size={22} color={C.textDim} />
-        </Card>
-      ))}
+        ))}
+      </Rows>
     </Screen>
   );
 }

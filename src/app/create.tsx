@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Btn, Field, Note, Screen } from '@/ui/kit';
+import { Btn, Field, Note, Screen, Txt } from '@/ui/kit';
 import { C } from '@/ui/theme';
 
 export default function Create() {
@@ -11,7 +11,7 @@ export default function Create() {
       <Field label="Location" value="Royal Melbourne Hospital" icon="location-outline" />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
         <Ionicons name="navigate-outline" size={14} color={C.ink} />
-        <Text style={{ color: C.ink, fontSize: 13, fontWeight: '700' }}>Use my current location</Text>
+        <Txt style={{ color: C.ink, fontSize: 13, fontWeight: '700' }}>Use my current location</Txt>
       </View>
       <Field label="Target" value="Bluestone arch, east entrance" icon="chevron-down" />
       <Field label="Condition to capture" value="Golden hour" icon="partly-sunny-outline" />

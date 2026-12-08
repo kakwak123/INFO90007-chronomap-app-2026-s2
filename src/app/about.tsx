@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
-import { Card, H, Label, P, Screen } from '@/ui/kit';
+import { Card, H, Label, P, Screen, Txt } from '@/ui/kit';
 import { C, R } from '@/ui/theme';
 
 /** Every screen, reachable in one tap - the shot list for the A3 demo video. */
@@ -52,14 +52,14 @@ export default function About() {
       </Card>
 
       <Label>All screens</Label>
-      <Text style={{ color: C.textDim, fontSize: 12 }}>Prototype navigation - every screen in the high-fidelity set.</Text>
+      <Txt style={{ color: C.textDim, fontSize: 12 }}>Prototype navigation - every screen in the high-fidelity set.</Txt>
       <View style={{ gap: 8 }}>
         {SCREENS.map((s) => (
           <Pressable
             key={s.label}
             onPress={() => router.push(s.route as '/home')}
             style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: C.surface, borderWidth: 1, borderColor: C.border, borderRadius: R.sm + 2, paddingHorizontal: 14, paddingVertical: 12 }}>
-            <Text style={{ color: C.text, fontSize: 14, flex: 1 }}>{s.label}</Text>
+            <Txt style={{ color: C.text, fontSize: 14, flex: 1 }}>{s.label}</Txt>
             <Ionicons name="chevron-forward" size={16} color={C.textDim} />
           </Pressable>
         ))}

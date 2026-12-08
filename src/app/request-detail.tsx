@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { Avatar, Btn, Card, Label, Pill, Screen, Stat } from '@/ui/kit';
+import { Avatar, Btn, Label, Pill, Rows, Screen, Stat, Txt } from '@/ui/kit';
 import { C, R } from '@/ui/theme';
 
 const THREAD = [
@@ -42,20 +42,22 @@ export default function RequestDetail() {
       <View style={{ flexDirection: 'row', alignItems: 'center' }}>
         <Label>Nearby discussion</Label>
         <View style={{ flex: 1 }} />
-        <Text style={{ color: C.textDim, fontSize: 12 }}>Sorted by distance</Text>
+        <Txt style={{ color: C.textDim, fontSize: 12 }}>Sorted by distance</Txt>
       </View>
+      <Rows>
       {THREAD.map((t) => (
-        <Card key={t.handle} style={{ flexDirection: 'row', gap: 12 }}>
+        <View key={t.handle} style={{ flexDirection: 'row', gap: 12 }}>
           <Avatar initial={t.i} size={34} />
           <View style={{ flex: 1, gap: 3 }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-              <Text style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{t.handle}</Text>
-              <Text style={{ color: C.textDim, fontSize: 12 }}>{t.dist}</Text>
+              <Txt style={{ color: C.text, fontWeight: '700', fontSize: 15 }}>{t.handle}</Txt>
+              <Txt style={{ color: C.textDim, fontSize: 12 }}>{t.dist}</Txt>
             </View>
-            <Text style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>{t.msg}</Text>
+            <Txt style={{ color: C.textDim, fontSize: 13, lineHeight: 19 }}>{t.msg}</Txt>
           </View>
-        </Card>
+        </View>
       ))}
+      </Rows>
     </Screen>
   );
 }
