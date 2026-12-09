@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 
@@ -15,9 +15,17 @@ const TABS: { key: Tab; label: string }[] = [
 ];
 
 const toRules = (next: string) => router.push({ pathname: '/rules', params: { next } });
+const isTab = (v: unknown): v is Tab => TABS.some((t) => t.key === v);
 
 export default function Home() {
-  const [tab, setTab] = useState<Tab>('nearby');
+  // The NavBar's Explore, Requests and Events items open Home on their own tab via `?tab=`.
+  const { tab: asked } = useLocalSearchParams<{ tab?: string }>();
+  const [tab, setTab] = useState<Tab>(isTab(asked) ? asked : 'nearby');
+  const [seen, setSeen] = useState(asked);
+  if (asked !== seen) {
+    setSeen(asked);
+    if (isTab(asked)) setTab(asked);
+  }
   const navIndex = tab === 'nearby' ? 0 : tab === 'requests' ? 1 : 2;
 
   return (
