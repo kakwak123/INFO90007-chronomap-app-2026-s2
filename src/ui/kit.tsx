@@ -466,10 +466,12 @@ export function Toggle({ on }: { on: boolean }) {
   );
 }
 
+// Explore, Requests and Events are the three tabs on Home, so each one names its tab. Without the
+// `tab` param all three opened Home on Nearby (found by the 10 Dec 2026 AGY audit).
 const NAV: { icon: IconName; label: string; href: string }[] = [
-  { icon: 'compass-outline', label: 'Explore', href: '/home' },
-  { icon: 'location-outline', label: 'Requests', href: '/home' },
-  { icon: 'calendar-outline', label: 'Events', href: '/home' },
+  { icon: 'compass-outline', label: 'Explore', href: '/home?tab=nearby' },
+  { icon: 'location-outline', label: 'Requests', href: '/home?tab=requests' },
+  { icon: 'calendar-outline', label: 'Events', href: '/home?tab=events' },
   { icon: 'person-outline', label: 'Profile', href: '/profile' },
 ];
 

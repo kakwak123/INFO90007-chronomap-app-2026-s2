@@ -168,7 +168,9 @@ evidence for the one-tap callouts, rather than an assertion that strangers find 
 
 Friends, not strangers. One data point, and possibly a transcription slip for "with my friends",
 but the entire concept rests on strangers cooperating. The questionnaire later said the same
-thing in different words (C2 scored 2 by three of six respondents), so it is probably real.
+thing in different words (C2 scored 2 by three of six respondents), so it is probably real. *(Note added 10 Dec 2026,
+AGY audit: two of those three are PQ-1 and PQ-2, whose ratings have no basis in either recording,
+see `participants.md`. On the four independent rows only PQ-5 scored C2 at 2, one of four.)*
 
 ## The 1 Nov session, 2:15, student (accounting), aged 22
 
@@ -639,7 +641,9 @@ PQ-2 (n = 4).
 | --- | --- | --- | --- | --- | --- | --- |
 | C3 | **2** | **2** | **2** | 3 | **2** | 5 |
 
-Four of six scored 2. Only PQ-7, the straight-line respondent, scored above 3.
+Four of six scored 2. Only PQ-7, the straight-line respondent, scored above 3. *(Note added 10 Dec
+2026, AGY audit: two of the four are PQ-1 and PQ-2, see `participants.md`; on the four independent
+rows two of four, PQ-3 and PQ-5, scored 2.)*
 
 PQ-2 on voice:
 
@@ -650,7 +654,8 @@ PQ-2 on voice:
 1. **Wire the one-tap replies.** Of the five think-aloud participants, three preferred a tap to
    speaking (PT-5 unprompted; PT-2 when asked; PT3 in Dhiraj's notes, with strangers), PT4 would
    use voice only with people they know, and PT-1 did not answer the question. Four of six
-   questionnaire respondents scored voice comfort (C3) at 2.
+   questionnaire respondents scored voice comfort (C3) at 2 (two of four on the independent rows;
+   note added 10 Dec 2026, AGY audit, PQ-1 and PQ-2 are not independent, see `participants.md`).
 2. Make the replies **visible during capture**, not behind a menu. The point is that somebody
    holding a camera can answer without stopping.
 3. **Reduce the capture and briefing screens to one primary action each** and demote the rest.
@@ -879,7 +884,7 @@ Ordered by weight of evidence, not by effort.
 | | Screens | Change | Evidence | Type |
 | --- | --- | --- | --- | --- |
 | 1 | 18, 20 | Location toggle, completion state, say who receives it | F5 sev 3; task 4 impossible in v1; C5 lowest | Correction + improvement |
-| 2 | 01, 02 | Purpose line, onboarding progress, state the payoff | F1 sev 3; 4 participants; C1 scored 1 and 2 | Improvement |
+| 2 | 01, 02 | Purpose line, onboarding progress, state the payoff | F1 sev 3; 4 participants; C1 scored 1 and 2 (the 1 is PQ-1, not independent; on the four independent rows only PQ-5 scored C1 below 3; note added 10 Dec 2026, AGY audit) | Improvement |
 | 3 | 14, 15 | Wire one-tap replies; one primary action per screen | F2 and F3 sev 3; 3 of 5 think-aloud preferred a tap; C3 lowest | Correction + improvement |
 | 4 | Rules, 20 | State the anonymisation standard concretely | PQ-4's named bar; C5 lowest | Improvement |
 | 5 | 11, 14 | Radar legend, amber dot named in words | F6, still open; PQ-2 | Improvement |
@@ -969,6 +974,12 @@ remain unused. The text pairs in `src/` that still fail 4.5:1 are: `success` `#2
 `successSoft` `#E3F1EA`, **4.29** (the `good` Pill tone); `live` on `liveSoft`, **4.20** (the `live`
 Pill tone); `textDim` on `liveSoft`, **4.48** (body text in the live Card on `conflict.tsx`); and
 `textDim` on `surfaceAlt`, **4.48** (the disabled `Btn`, and the ghost `Btn` while pressed).
+*Corrected 10 Dec 2026 (AGY audit, checked against `main` at `196dc2a`): that list was not every
+failing pair. `textDim` on `surfaceAlt` (4.48) also appears on the ghost `Btn` while hovered and on
+the inactive `NavBar` items while pressed or hovered. Non-text indicators that carry meaning and
+fail 3:1: the amber fill of the `Bar` on `landmark.tsx` against its `placeholder` track (**2.03**),
+and `borderStrong` on the "thin" `LegendDot` on `briefing.tsx` and `coverage.tsx` (1.68 on `bg`)
+and on the pending-step icon on `processing.tsx` (1.83 on `surface`).*
 `textDim` on `placeholder` `#E2DFD8` (4.01) now appears only as icon colour, where the 3:1 non-text
 threshold applies.
 
@@ -1008,7 +1019,9 @@ note above.* *Updated 9 Dec 2026: on `main` at `bb787b5` this is out of date. Th
 the paragraph for text: `amber` sits behind dark `text` (6.65:1) and `amberInk` is used where
 amber has to be read. `amber` is still a meaningful non-text fill in three places (the Radar "me"
 dot, the `Bar` on `landmark.tsx` and the Host `LegendDot` on `briefing.tsx`), where it is 2.70:1
-on `surface` and 2.47:1 on `bg`, below 3:1. See the 9 Dec note in 7.2.*
+on `surface` and 2.47:1 on `bg`, below 3:1. See the 9 Dec note in 7.2.* *Corrected 10 Dec 2026:
+the `Bar` fill sits on the `Bar`'s own `placeholder` track, where it is **2.03:1**; see the 10 Dec
+note in 7.2.*
 
 ## 7.3 Both sides of the mirror
 

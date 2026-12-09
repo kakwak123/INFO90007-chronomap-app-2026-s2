@@ -47,6 +47,10 @@ export const C = {
   // map application uses for "you are here", so it reads as self without needing a label.
   // Added after the evaluation: PQ-2 could describe the old amber marker accurately ("several
   // dots", "the yellow thing") and still not know it meant them. Not for any other purpose.
+  //
+  // Corrected 10 Dec 2026 (AGY audit): the above is the intent; it is not true of this app. In
+  // `src/`, `Radar` still draws the "me" dot in `amber`, and the only use of
+  // `location` is the keyboard focus ring (`FOCUS` in `kit.tsx`).
   location: '#0071ED',
   locationSoft: 'rgba(0,113,237,0.18)',
 };
