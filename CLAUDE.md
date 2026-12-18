@@ -15,8 +15,8 @@ No em dashes and no en dashes, anywhere: Markdown, code comments, UI copy, commi
 
 | | |
 | --- | --- |
-| Tokens in code | `src/ui/theme.ts` (33 lines) |
-| Primitives in code | `src/ui/kit.tsx` (377 lines, 19 primitives plus 4 types) |
+| Tokens in code | `src/ui/theme.ts` (71 lines) |
+| Primitives in code | `src/ui/kit.tsx` (523 lines, 22 primitives plus 4 types and the `FONTS` map) |
 | Screens | `src/app/*.tsx`, Expo Router, every file is a route |
 | Figma file key | `nGpbcLweFWROFc3oaonWrO` |
 | Figma page | `Page 1 - Hi Fi` |
@@ -26,11 +26,15 @@ No em dashes and no en dashes, anywhere: Markdown, code comments, UI copy, commi
 subordinate. Change one and you must change the other in the same piece of work, and say in your
 summary which side you changed.
 
+*Corrected 19 Dec 2026 (AGY audit, checked against `main` at `a4a81e7`): the line counts, the
+primitive list, the token count, the font note and the typography table in this file had fallen
+behind `kit.tsx` and `theme.ts`. They now state what the code does. Recount before quoting them.*
+
 ## Component rules
 
 - **Always compose from `src/ui/kit.tsx`.** Never write a raw `View` or `Text` for something the
   kit already covers.
-- Available primitives: `Screen`, `Btn`, `Card`, `H`, `H2`, `P`, `Label`, `Avatar`, `Pill`,
+- Available primitives: `Txt`, `Screen`, `Btn`, `Card`, `Rows`, `ModelStage`, `H`, `H2`, `P`, `Label`, `Avatar`, `Pill`,
   `Field`, `Thumb`, `Note`, `Tabs`, `Stat`, `Bar`, `Radar`, `LegendDot`, `Toggle`, `NavBar`,
   plus the `IconName`, `Tone`, `Dot` and `Who` types.
 - Every screen's root element is `<Screen>`. It owns safe-area insets, the header, the scroll
@@ -43,7 +47,8 @@ summary which side you changed.
 
 ## Styling rules
 
-- **Never hardcode a color.** Use `C.*` from `theme.ts`. The palette is 17 named tokens.
+- **Never hardcode a color.** Use `C.*` from `theme.ts`. The palette is 21 named tokens.
+  Two of them, `thin` and `locationSoft`, are defined but not used anywhere in `src/` yet.
 - Radii come from `R`: `sm` 8, `md` 12, `lg` 16, `xl` 22, `pill` 999.
 - Colors carry meaning, so do not repurpose them:
   - `C.amber` / `C.amberSoft` are reserved for **capture conditions and the host**. Nothing else.
@@ -61,11 +66,13 @@ summary which side you changed.
   10, 6, 14, 18 and 22 are not on the 4px scale at all. Do not claim the project uses a spacing
   scale. Prefer `S` for new code and say so when you use it, but do not silently rewrite existing
   screens as a side effect of an unrelated task.
-- **One raw hex remains:** `src/app/capture.tsx:37` uses `'#3A3E46'` for the viewfinder ground. If
+- **One raw hex remains:** `src/app/capture.tsx:49` uses `'#3A3E46'` for the viewfinder ground. If
   that shade is wanted permanently it belongs in `theme.ts` as a token.
-- **No custom font is loaded.** There is no `useFonts` call and no `fontFamily` in the kit; the app
-  renders in the system font. `src/components/themed-text.tsx` is leftover Expo scaffold and is not
-  part of the design system.
+- **The font is Archivo, loaded by the app.** `src/app/_layout.tsx` calls `useFonts(FONTS)` and
+  `Txt` in the kit picks the Archivo file from the `fontWeight` it is given (800 and up ExtraBold,
+  600 and 700 SemiBold, the rest Regular). Use `Txt`, never a raw `Text`, or the text falls back to
+  the system font. `src/components/themed-text.tsx` is leftover Expo scaffold and is not part of
+  the design system. (Corrected 19 Dec 2026: this bullet used to say no custom font was loaded.)
 
 ### Typography
 
@@ -73,14 +80,14 @@ There is no typography token object. The scale lives inline in the kit and these
 
 | Primitive | Size | Weight | Tracking |
 | --- | --- | --- | --- |
-| `H` | 24 | 800 | -0.4 |
-| `H2` | 19 | 700 | -0.2 |
+| `H` | 26, line height 30 | 800 | -0.2 |
+| `H2` | 19, line height 24 | 800 | 0 |
 | `P` | 15 | 400, line height 22 | - |
-| `Label` | 11 | 700 | +1, uppercase |
+| `Label` | 13, line height 18 | 700 | none, not uppercased |
 | Header title | 17 | 700 | - |
 | `Btn` | 16 | 700 | - |
 
-Tight negative tracking on headings is deliberate. Carry weight and size, not decoration.
+Tight negative tracking on `H` is deliberate. Carry weight and size, not decoration.
 
 ## Avoid the generic look
 
