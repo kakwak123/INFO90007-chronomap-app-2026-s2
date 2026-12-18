@@ -15,6 +15,12 @@ export const C = {
   // that token is a border colour at 1.68:1 and the radar was using it to say something, which
   // is a 3:1 job. Splitting the two kept 25 borders light and gave the 10 meaningful dots a
   // colour that can actually be seen.
+  //
+  // Corrected 19 Dec 2026 (AGY audit): the split above happened in the Figma file (25 stroke and
+  // 10 fill bindings, counted there). It has not happened in this app. Nothing in `src/` uses
+  // `thin`: `Radar` in `kit.tsx` still draws a thin side with a `borderStrong` ring (1.83:1 on
+  // `surface`), and the "thin" `LegendDot` on `briefing.tsx` and `coverage.tsx` is `borderStrong`
+  // too. Both are under the 3:1 this token was made to clear.
   thin: '#908D87',
 
   text: '#15171C',
@@ -35,6 +41,12 @@ export const C = {
   // Checked 9 Dec 2026: the accent tone and amber Thumb draw this on `amberSoft` (4.84:1), and
   // the amber Btn, Avatar and capture screen put `text` on `amber`. `thin` and `locationSoft` are
   // defined here but not used anywhere in `src/` yet.
+  //
+  // Corrected 19 Dec 2026 (AGY audit): "every ground in the system" is too wide. Recomputed with
+  // the WCAG 2.1 formula it is 5.54 on `surface`, 5.08 on `bg`, 4.84 on `amberSoft`, 4.76 on
+  // `successSoft`, 4.71 on `inkSoft` and 4.65 on `surfaceAlt` and `liveSoft`, but 4.16 on
+  // `placeholder`. Nothing in `src/` draws it on `placeholder` today, so nothing fails; do not
+  // put it there as text.
   amberInk: '#955B1E',
 
   success: '#2E7D5B',

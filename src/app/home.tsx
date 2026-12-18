@@ -105,6 +105,7 @@ export default function Home() {
                 <Ionicons name="thumbs-up-outline" size={14} color={C.textDim} />
                 <Txt style={{ color: C.textDim, fontSize: 12 }}>{r.votes} want this</Txt>
                 <View style={{ flex: 1 }} />
+                {/* Not wired: no onPress on this or the Events "I'm in" below, so both look live and do nothing (AGY audit, 19 Dec 2026). */}
                 <Btn label="I'm in" small variant="secondary" />
               </View>
             </View>

@@ -980,6 +980,13 @@ the inactive `NavBar` items while pressed or hovered. Non-text indicators that c
 fail 3:1: the amber fill of the `Bar` on `landmark.tsx` against its `placeholder` track (**2.03**),
 and `borderStrong` on the "thin" `LegendDot` on `briefing.tsx` and `coverage.tsx` (1.68 on `bg`)
 and on the pending-step icon on `processing.tsx` (1.83 on `surface`).*
+*Corrected 19 Dec 2026 (AGY audit, checked against `main` at `a4a81e7`): the 10 Dec list still left
+out the element this section started from. The radar's own "thin" dots (`Radar` in `kit.tsx`) are a
+`surface` fill with a 2px `borderStrong` ring on the `surface` disc, **1.83**, so they fail 3:1 in
+the app as well. `thin` `#908D87` would clear it (3.31 on `surface`) but is not applied.
+Separately, the text above says eleven pairs were measured while the report's section 2.3 says 16
+failing pairs were fixed and the table below has six rows; no record in this repository reconciles
+those counts (see 7.4).*
 `textDim` on `placeholder` `#E2DFD8` (4.01) now appears only as icon colour, where the 3:1 non-text
 threshold applies.
 
@@ -991,7 +998,7 @@ so keeps the design recognisable. No hue was changed and no new colour family wa
 | `text/dim` | `#6B6F7A` | `#676B75` | `bg/surfaceAlt` | 4.5 text | 4.22 to **4.48**, still fails (corrected 2 Dec 2026; this said 4.50) |
 | `state/live` | `#D94C3D` | `#C34437` | `bg/base` | 4.5 text | 3.81 to **4.58** (corrected 2 Dec 2026; this said 4.56. On `liveSoft` it is 4.20, see the note above) |
 | `accent/location` | `#007AFF` | `#0071ED` | `bg/surface` | 4.5 text | 4.02 to **4.58** (corrected 2 Dec 2026; this said 4.56) |
-| `accent/amberInk` | *(new)* | `#955B1E` | every ground | 4.5 text | **4.65** |
+| `accent/amberInk` | *(new)* | `#955B1E` | every ground | 4.5 text | **4.65** (corrected 19 Dec 2026: 4.65 is the lowest across the system grounds other than `placeholder`, reached on `surfaceAlt` and `liveSoft`; on `placeholder` `#E2DFD8` it is 4.16. In `src/` it is drawn as a foreground only on `amberSoft` (4.84) and `surface` (5.54), never on `surfaceAlt`, `liveSoft` or `placeholder`) |
 | `state/thin` | *(new)* | `#908D87` | `bg/base` | 3.0 non-text | **3.02** |
 | `line/strong` | `#C3BFB6` | *unchanged* | `bg/base` | none | 1.68 |
 
