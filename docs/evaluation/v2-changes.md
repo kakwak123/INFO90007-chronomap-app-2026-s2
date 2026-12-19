@@ -998,7 +998,7 @@ so keeps the design recognisable. No hue was changed and no new colour family wa
 | `text/dim` | `#6B6F7A` | `#676B75` | `bg/surfaceAlt` | 4.5 text | 4.22 to **4.48**, still fails (corrected 2 Dec 2026; this said 4.50) |
 | `state/live` | `#D94C3D` | `#C34437` | `bg/base` | 4.5 text | 3.81 to **4.58** (corrected 2 Dec 2026; this said 4.56. On `liveSoft` it is 4.20, see the note above) |
 | `accent/location` | `#007AFF` | `#0071ED` | `bg/surface` | 4.5 text | 4.02 to **4.58** (corrected 2 Dec 2026; this said 4.56) |
-| `accent/amberInk` | *(new)* | `#955B1E` | every ground | 4.5 text | **4.65** (corrected 19 Dec 2026: 4.65 is the lowest across the system grounds other than `placeholder`, reached on `surfaceAlt` and `liveSoft`; on `placeholder` `#E2DFD8` it is 4.16. In `src/` it is drawn as a foreground only on `amberSoft` (4.84) and `surface` (5.54), never on `surfaceAlt`, `liveSoft` or `placeholder`) |
+| `accent/amberInk` | *(new)* | `#955B1E` | every ground | 4.5 text | **4.65** (corrected 19 Dec 2026: 4.65 is the lowest across the system grounds other than `placeholder`, reached on `surfaceAlt` and `liveSoft`; on `placeholder` `#E2DFD8` it is 4.16. In `src/` it is drawn as a foreground only on `amberSoft` (4.84) and `surface` (5.54), never on `surfaceAlt`, `liveSoft` or `placeholder`. Added 20 Dec 2026: "system grounds" here means the opaque ones; the translucent `locationSoft` is 4.3 at best, blended over `surface`, and is not used in `src/`) |
 | `state/thin` | *(new)* | `#908D87` | `bg/base` | 3.0 non-text | **3.02** |
 | `line/strong` | `#C3BFB6` | *unchanged* | `bg/base` | none | 1.68 |
 
@@ -1069,7 +1069,7 @@ counts three version 2 screens, `01 v2`, `02 v2` and `14 v2`, and no `14c v2`. T
 is correct for `#9F6121` on `#EDEBE6` (recomputed: 4.191), but the screen named here as the first
 use is not in the file as recorded. Reconcile against the live file before citing it.*
 
-The token is now `#955B1E`, measured against all four grounds it can appear on:
+The token is now `#955B1E`, measured against four grounds:
 
 | Ground | Ratio |
 | --- | --- |
@@ -1077,6 +1077,17 @@ The token is now `#955B1E`, measured against all four grounds it can appear on:
 | `bg/base` | 5.08 |
 | `accent/amberSoft` | 4.84 |
 | `bg/surfaceAlt` | **4.65** |
+
+*Corrected 20 Dec 2026 (AGY audit): the sentence above the table used to read "measured against
+all four grounds it can appear on". Four grounds were measured, but the system has more.
+Recomputed with the WCAG 2.1 formula, `#955B1E` is also 4.76 on `successSoft`, 4.71 on `inkSoft`
+and 4.65 on `liveSoft`, and it is **4.16 on `placeholder` `#E2DFD8`, which fails**. The last soft
+tint, `locationSoft`, is `rgba(0,113,237,0.18)` and has no ratio of its own. Blended over each
+opaque ground it gives 4.3 over `surface`, 4.0 over `bg`, 3.7 to 3.8 over `surfaceAlt` and the
+four opaque soft tints, and 3.3 over `placeholder` (one decimal: the second moves with whether
+the blend is rounded to 8 bits first), so **it fails over every one**. Nothing in `src/` draws `#955B1E` on `placeholder`
+or uses `locationSoft` at all, so nothing fails today, but the token does not clear on every
+ground it could land on.*
 
 Worth carrying into the report's limitations rather than hiding: the audit in 7.2 was run
 pair by pair against the ground each colour happened to be on at the time, which is why this
