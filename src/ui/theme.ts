@@ -34,7 +34,7 @@ export const C = {
   amberSoft: '#FBEEDC',
   // `amber` is 2.47:1 on the paper ground, so it is meant as a fill only. Where amber itself has
   // to be read - an icon, a word, a number - use this darker cast instead. It clears 4.5:1 on every
-  // ground in the system, not just the paper one: the first value chosen passed on `bg` and failed at 4.19 on `surfaceAlt`, which is
+  // paper, surface and soft-tint ground except `placeholder` (4.16), not just the paper one: the first value chosen passed on `bg` and failed at 4.19 on `surfaceAlt`, which is
   // exactly where the first thing built with it landed. Darkening `amber` itself was rejected
   // because it is the brand colour and appears on every screen.
   //
@@ -42,8 +42,8 @@ export const C = {
   // the amber Btn, Avatar and capture screen put `text` on `amber`. `thin` and `locationSoft` are
   // defined here but not used anywhere in `src/` yet.
   //
-  // Corrected 19 Dec 2026 (AGY audit): "every ground in the system" is too wide. Recomputed with
-  // the WCAG 2.1 formula it is 5.54 on `surface`, 5.08 on `bg`, 4.84 on `amberSoft`, 4.76 on
+  // Corrected 19 and 20 Dec 2026 (AGY audit): the sentence above used to claim every ground with
+  // no exception, and was rewritten on 20 Dec. By the WCAG 2.1 formula it is 5.54 on `surface`, 5.08 on `bg`, 4.84 on `amberSoft`, 4.76 on
   // `successSoft`, 4.71 on `inkSoft` and 4.65 on `surfaceAlt` and `liveSoft`, but 4.16 on
   // `placeholder`. Nothing in `src/` draws it on `placeholder` today, so nothing fails; do not
   // put it there as text.

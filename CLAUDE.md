@@ -115,7 +115,10 @@ never the surface.
   that model appears should give it the most space and the best treatment on any screen in the
   app. Today `18 Artifact` shows a small box glyph where the finished model belongs, which makes
   the emotional peak of the product look like a placeholder. Fix that before polishing anything
-  else.
+  else. (Note added 20 Dec 2026, AGY audit: `18 Artifact` is the Figma frame, and that sentence
+  was not rechecked against the live file. In the app, `src/app/results.tsx:24` already renders
+  `<ModelStage height={300} bleed>`, dark and full bleed. What `ModelStage` draws is still a
+  stand-in, a `cube-outline` icon on a turntable, not a real 3D model.)
 - **Dark means you are looking at the thing itself.** `14 Filming` is already dark because the
   viewfinder is the subject. Extend that rule rather than inventing a second one: the model viewer
   goes dark and full bleed, chrome stays on `C.bg`. Darkness is a signal, not decoration, so do

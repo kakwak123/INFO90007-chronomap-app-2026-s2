@@ -1069,7 +1069,7 @@ counts three version 2 screens, `01 v2`, `02 v2` and `14 v2`, and no `14c v2`. T
 is correct for `#9F6121` on `#EDEBE6` (recomputed: 4.191), but the screen named here as the first
 use is not in the file as recorded. Reconcile against the live file before citing it.*
 
-The token is now `#955B1E`, measured against all four grounds it can appear on:
+The token is now `#955B1E`, measured against four grounds:
 
 | Ground | Ratio |
 | --- | --- |
@@ -1077,6 +1077,13 @@ The token is now `#955B1E`, measured against all four grounds it can appear on:
 | `bg/base` | 5.08 |
 | `accent/amberSoft` | 4.84 |
 | `bg/surfaceAlt` | **4.65** |
+
+*Corrected 20 Dec 2026 (AGY audit): the sentence above the table used to read "measured against
+all four grounds it can appear on". Four grounds were measured, but the system has more.
+Recomputed with the WCAG 2.1 formula, `#955B1E` is also 4.76 on `successSoft`, 4.71 on `inkSoft`
+and 4.65 on `liveSoft`, and it is **4.16 on `placeholder` `#E2DFD8`, which fails**. Nothing in
+`src/` draws it on `placeholder`, so nothing fails today, but the token does not clear on every
+ground it could land on.*
 
 Worth carrying into the report's limitations rather than hiding: the audit in 7.2 was run
 pair by pair against the ground each colour happened to be on at the time, which is why this
