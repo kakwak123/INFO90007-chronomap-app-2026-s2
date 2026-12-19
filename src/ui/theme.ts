@@ -33,9 +33,11 @@ export const C = {
   amber: '#E0892E',
   amberSoft: '#FBEEDC',
   // `amber` is 2.47:1 on the paper ground, so it is meant as a fill only. Where amber itself has
-  // to be read - an icon, a word, a number - use this darker cast instead. It clears 4.5:1 on every
-  // paper, surface and soft-tint ground except `placeholder` (4.16), not just the paper one: the first value chosen passed on `bg` and failed at 4.19 on `surfaceAlt`, which is
-  // exactly where the first thing built with it landed. Darkening `amber` itself was rejected
+  // to be read - an icon, a word, a number - use this darker cast instead. It clears 4.5:1 on
+  // `surface`, `bg`, `surfaceAlt` and the four opaque soft tints (`amberSoft`, `successSoft`,
+  // `inkSoft`, `liveSoft`), not just the paper one, and fails on `placeholder` (4.16) and on the
+  // translucent `locationSoft` (4.3 at best): the first value chosen passed on `bg` and failed at
+  // 4.19 on `surfaceAlt`, which is exactly where the first thing built with it landed. Darkening `amber` itself was rejected
   // because it is the brand colour and appears on every screen.
   //
   // Checked 9 Dec 2026: the accent tone and amber Thumb draw this on `amberSoft` (4.84:1), and
@@ -43,10 +45,14 @@ export const C = {
   // defined here but not used anywhere in `src/` yet.
   //
   // Corrected 19 and 20 Dec 2026 (AGY audit): the sentence above used to claim every ground with
-  // no exception, and was rewritten on 20 Dec. By the WCAG 2.1 formula it is 5.54 on `surface`, 5.08 on `bg`, 4.84 on `amberSoft`, 4.76 on
-  // `successSoft`, 4.71 on `inkSoft` and 4.65 on `surfaceAlt` and `liveSoft`, but 4.16 on
-  // `placeholder`. Nothing in `src/` draws it on `placeholder` today, so nothing fails; do not
-  // put it there as text.
+  // no exception, and was rewritten on 20 Dec. By the WCAG 2.1 formula it is 5.54 on `surface`,
+  // 5.08 on `bg`, 4.84 on `amberSoft`, 4.76 on `successSoft`, 4.71 on `inkSoft` and 4.65 on
+  // `surfaceAlt` and `liveSoft`, but 4.16 on `placeholder`. `locationSoft` is the one soft tint
+  // that is not opaque (`location` at 18% alpha), so it has no ratio of its own; blended over each
+  // opaque ground above it gives 4.3 over `surface`, 3.99 over `bg`, 3.83 over `amberSoft`, 3.77
+  // over `successSoft`, 3.74 over `inkSoft`, 3.68 over `surfaceAlt` and `liveSoft` and 3.33 over
+  // `placeholder`, so it fails over every one. Nothing in `src/` draws this on `placeholder` or
+  // uses `locationSoft` at all today, so nothing fails; do not put it on either as text.
   amberInk: '#955B1E',
 
   success: '#2E7D5B',
