@@ -49,10 +49,11 @@ export const C = {
   // 5.08 on `bg`, 4.84 on `amberSoft`, 4.76 on `successSoft`, 4.71 on `inkSoft` and 4.65 on
   // `surfaceAlt` and `liveSoft`, but 4.16 on `placeholder`. `locationSoft` is the one soft tint
   // that is not opaque (`location` at 18% alpha), so it has no ratio of its own; blended over each
-  // opaque ground above it gives 4.3 over `surface`, 3.99 over `bg`, 3.83 over `amberSoft`, 3.77
-  // over `successSoft`, 3.74 over `inkSoft`, 3.68 over `surfaceAlt` and `liveSoft` and 3.33 over
-  // `placeholder`, so it fails over every one. Nothing in `src/` draws this on `placeholder` or
-  // uses `locationSoft` at all today, so nothing fails; do not put it on either as text.
+  // opaque ground above it gives 4.3 over `surface`, 4.0 over `bg`, 3.7 to 3.8 over `surfaceAlt`
+  // and the four opaque soft tints, and 3.3 over `placeholder` (one decimal: the second moves
+  // with whether the blend is rounded to 8 bits first), so it fails over every one. Nothing in
+  // `src/` draws this on `placeholder` or uses `locationSoft` at all today, so nothing fails; do
+  // not put it on either as text.
   amberInk: '#955B1E',
 
   success: '#2E7D5B',

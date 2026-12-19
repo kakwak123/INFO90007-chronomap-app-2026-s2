@@ -1083,9 +1083,9 @@ all four grounds it can appear on". Four grounds were measured, but the system h
 Recomputed with the WCAG 2.1 formula, `#955B1E` is also 4.76 on `successSoft`, 4.71 on `inkSoft`
 and 4.65 on `liveSoft`, and it is **4.16 on `placeholder` `#E2DFD8`, which fails**. The last soft
 tint, `locationSoft`, is `rgba(0,113,237,0.18)` and has no ratio of its own. Blended over each
-opaque ground it gives 4.3 over `surface`, 3.99 over `bg`, 3.83 over `amberSoft`, 3.77 over
-`successSoft`, 3.74 over `inkSoft`, 3.68 over `surfaceAlt` and `liveSoft` and 3.33 over
-`placeholder`, so **it fails over every one**. Nothing in `src/` draws `#955B1E` on `placeholder`
+opaque ground it gives 4.3 over `surface`, 4.0 over `bg`, 3.7 to 3.8 over `surfaceAlt` and the
+four opaque soft tints, and 3.3 over `placeholder` (one decimal: the second moves with whether
+the blend is rounded to 8 bits first), so **it fails over every one**. Nothing in `src/` draws `#955B1E` on `placeholder`
 or uses `locationSoft` at all, so nothing fails today, but the token does not clear on every
 ground it could land on.*
 
